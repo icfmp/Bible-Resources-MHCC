@@ -1,0 +1,38 @@
+name: Prepare historical PDF chapter witness
+on:
+  push:
+    paths:
+      - '.github/workflows/pdf-witness.yml'
+      - 'scripts/pdf_witness.py'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: mhcc-import
+  cancel-in-progress: false
+jobs:
+  index-and-split:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install PyMuPDF==1.26.5
+      - name: Fetch complete public witness for local research only
+        run: |
+          curl -fL --retry 2 --max-time 120 'https://dir.sermon-online.com/english/MatthewHenry/Matthew_Henrys_Concise_Commentary_On_The_Bible.pdf' -o "$RUNNER_TEMP/witness.pdf"
+          sha256sum "$RUNNER_TEMP/witness.pdf"
+      - name: Verify all chapter boundaries
+        run: python scripts/pdf_witness.py index "$RUNNER_TEMP/witness.pdf" witnesses/pdf/index.json
+      - name: Split complete pages and compare text and raster to originals
+        run: python scripts/pdf_witness.py split "$RUNNER_TEMP/witness.pdf" witnesses/pdf/index.json "$RUNNER_TEMP/chapter-pdfs" witnesses/pdf/SPLIT_RECEIPT.json
+      - name: Retain only index and proof, never unapproved PDF bytes
+        run: |
+          set -euo pipefail
+          git add witnesses/pdf/index.json witnesses/pdf/SPLIT_RECEIPT.json
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Index historical PDF chapter page intervals and verify local extracts"
+          git push origin HEAD:main
