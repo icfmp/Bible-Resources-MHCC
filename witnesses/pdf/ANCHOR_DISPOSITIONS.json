@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "source_sha256": "74a5109582ba8aec6acf97c970ed048aa6d51227e5c24df8c8d899c4ef48623f",
+  "scope": "Navigation/index interpretation only. Preserve PDF bytes and source label as printed; no editorial correction.",
+  "reference_labels": [
+    {
+      "chapter": "2Chr.28",
+      "page": 548,
+      "label": "Chronicles 28:1",
+      "evidence": "PDF page index 547: CHAPTER 28, Ahaz in Judah; between 2 Chronicles 27 and 29. Missing book numeral in source."
+    },
+    {
+      "chapter": "Ps.15",
+      "page": 662,
+      "label": "Psalms 151",
+      "evidence": "PDF page index 661: CHAPTER 15; between Psalms 14 and 16. Source label lacks colon; unchanged in excerpt."
+    }
+  ]
+}
