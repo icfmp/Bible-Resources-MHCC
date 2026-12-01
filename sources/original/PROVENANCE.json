@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "provider": "CrossWire",
+  "module_id": "MHCC",
+  "version": "2.0",
+  "format": "compiled SWORD archive",
+  "source_url": "https://crosswire.org/ftpmirror/pub/sword/packages/rawzip/MHCC.zip",
+  "archive_sha256": "5599108faf01753864d51136a87f120d022e70867cc9df70206a0af3c3a5ef7d",
+  "identity_contract": "config/commentary-intake/mhcc-crosswire.json",
+  "archive_retained_in_repository": false,
+  "original_authoring_osis_recovered": false,
+  "license_claim": "Public Domain--Copy Freely (CrossWire declaration; see intake contract)",
+  "status": "provenance only; exact archive retrieval and retention pending; reconstructed classic OSIS is not an original source"
+}

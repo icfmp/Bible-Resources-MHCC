@@ -16,8 +16,8 @@
 | --- | --- |
 | Exact cleaned OSIS, SHA and provenance | [Cleaned source manifest](../CLEANUP_MANIFEST.json) |
 | Version, approved corrections and limits | [0.1.0 release record](releases/HMCC-Modern-0.1.0.md) |
-| Rights and technical edition identity | [Module metadata](../../../../../../modules/hmcc-modern/metadata.json) |
-| How modernization is reviewed generally | [Generic translation procedure](../../../../../../docs/workflows/COMMENTARY_TRANSLATION_FROM_CLEAN_SOURCE.md) |
+| Rights and technical edition identity | [Module metadata](../../../../modules/hmcc-modern/metadata.json) |
+| How modernization is reviewed generally | [Generic translation procedure](../../../../docs/TRANSLATION_WORKFLOW.md) |
 | Historical difficult decisions | [Short edition-specific decision record](HISTORICAL_PROTOCOL.md) |
 
 The 1,189 original modern-English Markdown manuscripts are preserved at [the exact pre-cleanup Git revision](https://github.com/icfmp/Bible-Resources/tree/c96bebf42d8e0eba62fa961f7f16a00806a50e2c/work/mhcc-modern/production/accepted), instead of being redundantly checked into the current tree. The pinned cleaned OSIS master is the current edition source of truth; signed SWORD metadata and release hashes have not been rewritten. The historical Markdown is evidence of authorship, not a byte-identical equivalent of the released OSIS.

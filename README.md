@@ -18,3 +18,7 @@ The byte-verified source, historical manuscripts and module import is complete. 
 - [PDF chapter navigation and reproducible local extracts](witnesses/pdf/README.md)
 - [Historical issue archive](archive/issues/INDEX.json)
 - [Source import receipt](migration/IMPORT_RECEIPT.json) and [Markdown receipt](migration/MARKDOWN_RECEIPT.json)
+
+## Source layout
+
+The maintained classic reconstructed OSIS is in `sources/cleaned/`. Modern English and French derivative masters and editorial records live with their current manuscripts under `editions/en/modern/` and `editions/fr/`. The upstream compiled SWORD archive is pinned in `sources/original/PROVENANCE.json`; the original authoring OSIS has not been recovered and the upstream archive bytes are not retained in this tree. Historical receipts and published metadata may retain former paths; see `migration/SOURCE_LAYOUT.json`. No source text or published package bytes were changed by this relocation.

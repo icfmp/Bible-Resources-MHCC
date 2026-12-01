@@ -14,7 +14,7 @@
   "previous_reconstructed_source_sha256": "6e692fe887b0952bda540599b99c2c39d4b71a9f3d8e32a443db405bf53da52e",
   "private_standard_compiler_roundtrip_passed": true,
   "publication_approved": true,
-  "reconstructed_source_file": "sources/cleaned/commentaries/en/mhcc-crosswire/mhcc.osis.xml",
+  "reconstructed_source_file": "sources/cleaned/mhcc.osis.xml",
   "reconstructed_source_sha256": "6b49161bb0602bc18ce6605062a168951a7a4a5ad86eabb3ed8cded7b1cea270",
   "reconstructed_source_size": 7159744,
   "resource_id": "mhcc-crosswire",
@@ -37,6 +37,6 @@
   "source_to_compiled_original_section_reference_index_passed": true,
   "source_to_compiled_reader_whitespace_normalized_unicode_punctuation_order_preserved": true,
   "status": "owner_authorized_for_release",
-  "structural_normalization_evidence": "sources/cleaned/commentaries/en/mhcc-crosswire/editorial/evidence/release-1.1.0/SOURCE_LEDGER.json",
+  "structural_normalization_evidence": "sources/cleaned/editorial/evidence/release-1.1.0/SOURCE_LEDGER.json",
   "type": "commentary"
 }

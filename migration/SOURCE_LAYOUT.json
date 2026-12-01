@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "prior_commit": "ee9b1504f7a3e42ac7008d4c8b05d42b86670f40",
+  "moves": {
+    "sources/cleaned/commentaries/en/mhcc-crosswire/": "sources/cleaned/",
+    "sources/cleaned/commentaries/en/hmcc-modern/": "editions/en/modern/",
+    "sources/cleaned/commentaries/fr/hmcc-french/": "editions/fr/"
+  },
+  "immutable_xml_blobs": {
+    "sources/cleaned/mhcc.osis.xml": "7dd57304329ad88b262106e33465a3bce062adc2",
+    "editions/en/modern/hmcc-modern.osis.xml": "92077cf4611fcb6574620801bab4e383775c66ca",
+    "editions/fr/hmcc-french.osis.xml": "1c935090fc1a6a61077d6aba1e2aa60c57aa365d"
+  },
+  "historical_receipts": "Historical paths belong to their recorded snapshots. Preserve historical proof and published package bytes.",
+  "original_archive_retained": false,
+  "publication": false
+}

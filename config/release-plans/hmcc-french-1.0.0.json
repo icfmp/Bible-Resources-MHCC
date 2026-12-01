@@ -8,7 +8,7 @@
   "editorial_path": "modules/hmcc-french/EDITORIAL.md",
   "evidence_path": "modules/hmcc-french/SOURCE_VALIDATION.json",
   "module_id": "hmcc-french",
-  "notes_path": "sources/cleaned/commentaries/fr/hmcc-french/editorial/releases/CCMH-1.0.0.md",
+  "notes_path": "editions/fr/editorial/releases/CCMH-1.0.0.md",
   "package_sha256": "79c396fb06591e0352c195e93cc840d4628ab9f698411440f2d2f914ebf291f8",
   "package_size_bytes": 3095541,
   "schema_version": 1,

@@ -8,7 +8,7 @@
   "editorial_path": "modules/hmcc-modern/EDITORIAL.md",
   "evidence_path": "modules/hmcc-modern/SOURCE_VALIDATION.json",
   "module_id": "hmcc-modern",
-  "notes_path": "sources/cleaned/commentaries/en/hmcc-modern/editorial/releases/HMCC-Modern-1.1.0.md",
+  "notes_path": "editions/en/modern/editorial/releases/HMCC-Modern-1.1.0.md",
   "package_sha256": "1464544bbd81204689d9c5570c1efcffc8a27e038a07374a5525bbbf7e1cbf1f",
   "package_size_bytes": 2782689,
   "schema_version": 1,
