@@ -16,7 +16,7 @@
 | --- | --- |
 | Exact cleaned OSIS, SHA and provenance | [Cleaned source manifest](../CLEANUP_MANIFEST.json) |
 | Version, approved corrections and limits | [0.1.0 release record](releases/HMCC-Modern-0.1.0.md) |
-| Rights and technical edition identity | [Module metadata](../../../../modules/hmccmodern/metadata.json) |
+| Rights and technical edition identity | [Module metadata](../../../../modules/mhcc-modern/metadata.json) |
 | How modernization is reviewed generally | [Generic translation procedure](../../../../docs/TRANSLATION_WORKFLOW.md) |
 | Historical difficult decisions | [Short edition-specific decision record](HISTORICAL_PROTOCOL.md) |
 

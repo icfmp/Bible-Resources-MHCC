@@ -3,8 +3,8 @@
   "prior_commit": "f305a78c2d53f5afd15ac225efb1bfd84212aceb",
   "directory_mapping": {
     "modules/mhcc-crosswire/": "modules/mhcc/",
-    "modules/hmcc-modern/": "modules/hmccmodern/",
-    "modules/hmcc-french/": "modules/ccmh/"
+    "modules/hmcc-modern/": "modules/mhcc-modern/",
+    "modules/hmcc-french/": "modules/mhcc-fr/"
   },
   "modules": [
     {
@@ -16,7 +16,7 @@
       "unchanged_payload_tree": "f1e160b3595747c1e01571448838b90f99a0ae72"
     },
     {
-      "directory": "modules/hmccmodern",
+      "directory": "modules/mhcc-modern",
       "sword_id": "HMCCModern",
       "version": "1.1.0",
       "central_resource_id": "hmcc-modern",
@@ -24,7 +24,7 @@
       "unchanged_payload_tree": "bf9090878dd6c344404174eac64ae1ead8c3c687"
     },
     {
-      "directory": "modules/ccmh",
+      "directory": "modules/mhcc-fr",
       "sword_id": "CCMH",
       "version": "1.0.0",
       "central_resource_id": "hmcc-french",
@@ -33,5 +33,10 @@
     }
   ],
   "historical_receipts": "Historical paths refer to their recorded snapshots. Published package and metadata unchanged.",
-  "publication": false
+  "publication": false,
+  "previous_relocation_commit": "8fd55da74f8b2b71eeeb83c0f64d2da8667fbe97",
+  "latest_directory_mapping": {
+    "modules/hmccmodern/": "modules/mhcc-modern/",
+    "modules/ccmh/": "modules/mhcc-fr/"
+  }
 }

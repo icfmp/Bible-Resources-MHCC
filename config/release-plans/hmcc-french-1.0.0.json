@@ -5,8 +5,8 @@
     "reviewed_by": "Bible Resources project owner — 2026-12-01",
     "source_rights": "CrossWire public-domain historical text; authorized modern English derivative and French translation; two public-domain historical expositions corroborated by StudyLight."
   },
-  "editorial_path": "modules/ccmh/EDITORIAL.md",
-  "evidence_path": "modules/ccmh/SOURCE_VALIDATION.json",
+  "editorial_path": "modules/mhcc-fr/EDITORIAL.md",
+  "evidence_path": "modules/mhcc-fr/SOURCE_VALIDATION.json",
   "module_id": "hmcc-french",
   "notes_path": "editions/fr/editorial/releases/CCMH-1.0.0.md",
   "package_sha256": "79c396fb06591e0352c195e93cc840d4628ab9f698411440f2d2f914ebf291f8",
