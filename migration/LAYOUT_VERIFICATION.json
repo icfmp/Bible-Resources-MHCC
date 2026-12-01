@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "editions": [
+    {
+      "edition": "en/classic",
+      "master": "sources/cleaned/mhcc.osis.xml",
+      "sha256": "6b49161bb0602bc18ce6605062a168951a7a4a5ad86eabb3ed8cded7b1cea270",
+      "chapters": 1189
+    },
+    {
+      "edition": "en/modern",
+      "master": "sources/derived/mhcc-modern.osis.xml",
+      "sha256": "a7bf458e04181258060ac866bdf95f53ffcad8c6d55ce50b9dea6dd292b39489",
+      "chapters": 1189
+    },
+    {
+      "edition": "fr",
+      "master": "sources/derived/mhcc-fr.osis.xml",
+      "sha256": "221dd18ac43f8c5133b6a0c8ec01a964f5f2b3c02e293f0ac85854ff52cb9065",
+      "chapters": 1189
+    }
+  ],
+  "resolved_config_paths": 54,
+  "original_file_hash_verified": false,
+  "live_catalogue_packages": [
+    {
+      "id": "hmcc-french",
+      "sword_id": "CCMH",
+      "version": "1.0.0",
+      "url": "https://icfmp.github.io/Bible-Resources/sword/packages/CCMH.zip",
+      "sha256": "79c396fb06591e0352c195e93cc840d4628ab9f698411440f2d2f914ebf291f8",
+      "bytes": 3095541
+    },
+    {
+      "id": "hmcc-modern",
+      "sword_id": "HMCCModern",
+      "version": "1.1.0",
+      "url": "https://icfmp.github.io/Bible-Resources/sword/packages/HMCCModern.zip",
+      "sha256": "1464544bbd81204689d9c5570c1efcffc8a27e038a07374a5525bbbf7e1cbf1f",
+      "bytes": 2782689
+    },
+    {
+      "id": "mhcc-crosswire",
+      "sword_id": "MHCC",
+      "version": "1.1.0",
+      "url": "https://icfmp.github.io/Bible-Resources/sword/packages/MHCC.zip",
+      "sha256": "b00fa7aab49dba32797ceedd0c022e9aaf8000153e9252f18560f715419a16b5",
+      "bytes": 2474870
+    }
+  ],
+  "publication": false,
+  "verification_run": 46743886166,
+  "verified_commit": "ffe8626143d36225bfc41a6df301c7e5a445bfd3"
+}
