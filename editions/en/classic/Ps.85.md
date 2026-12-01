@@ -1,0 +1,151 @@
+# Ps.85
+
+
+
+#### Ps.85
+
+
+
+ 
+
+ 
+
+
+
+#### Ps.85.1-Ps.85.7
+
+
+
+#### Ps.85.1-Ps.85.7
+
+
+
+
+
+
+
+
+
+### <!--s:0001-->Chapter 85<!--/s:0001-->
+
+ 
+
+
+
+ 
+
+ 
+
+
+
+ 
+
+### <!--s:0002-->Chapter Outline<!--/s:0002-->
+
+ 
+
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+
+<!--s:0003-->Prayers for the continuance of former mercies.<!--/s:0003-->
+
+
+
+<!--s:0004-->(1-7)<!--/s:0004-->
+
+
+
+ 
+
+ 
+
+
+
+ 
+
+ 
+
+ 
+
+
+
+<!--s:0005-->Trust in God's goodness.<!--/s:0005-->
+
+
+
+<!--s:0006-->(8-13)<!--/s:0006-->
+
+
+
+ 
+
+ 
+
+
+
+ 
+
+**<!--s:0007-->Verses 1-7<!--/s:0007-->** 
+
+ 
+
+
+
+ 
+
+
+
+<!--s:0008--> The sense of present afflictions should not do away the remembrance of former mercies. The favour of God is the fountain of happiness to nations, as well as to particular persons. When God forgives sin, he covers it; and when he covers the sin of his people, he covers it all. See what the pardon of sin is. In compassion to us, when Christ our Intercessor has stood before thee, thou hast turned away thine anger. When we are reconciled to God, then, and not till then, we may expect the comfort of his being reconciled to us. He shows mercy to those to whom he grants salvation; for salvation is of mere mercy. The Lord's people may expect sharp and tedious afflictions when they commit sin; but when they return to him with humble prayer, he will make them again to rejoice in him. <!--/s:0008-->
+
+ 
+
+
+
+
+
+
+
+#### Ps.85.8-Ps.85.13
+
+
+
+#### Ps.85.8-Ps.85.13
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+**<!--s:0009-->Verses 8-13<!--/s:0009-->** 
+
+ 
+
+
+
+ 
+
+
+
+<!--s:0010--> Sooner or later, God will speak peace to his people. If he do not command outward peace, yet he will suggest inward peace; speaking to their hearts by his Spirit. Peace is spoken only to those who turn from sin. All sin is folly, especially backsliding; it is the greatest folly to return to sin. Surely God's salvation is nigh, whatever our difficulties and distresses are. Also, his honour is secured, that glory may dwell in our land. And the truth of the promises is shown by the Divine mercy in sending the Redeemer. The Divine justice is now satisfied by the great atonement. Christ, the way, truth, and life, sprang out of the earth when he took our nature upon him, and Divine justice looked upon him well pleased and satisfied. For his sake all good things, especially his Holy Spirit, are given to those who ask him. Through Christ, the pardoned sinner becomes fruitful in good works, and by looking to and trusting in the Saviour's righteousness, finds his feet set in the way of his steps. Righteousness is a sure guide, both in meeting God, and in following him <!--/s:0010-->
+
+
+
+
+
+
