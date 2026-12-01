@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "shared_toolchain_commit": "3740be892e52bd285768d3f7ea9c885701e6853e",
+  "editions": [
+    {
+      "edition": "en/classic",
+      "source": "sources/cleaned/mhcc.osis.xml",
+      "source_sha256": "6b49161bb0602bc18ce6605062a168951a7a4a5ad86eabb3ed8cded7b1cea270",
+      "conf": "modules/mhcc/module.conf",
+      "conf_sha256": "75a994fe24752d3df9ae49d1ddec4d36a3ce0b7c788782370be631f16399f2e4",
+      "release_plan": "config/release-plans/mhcc-1.1.0.json",
+      "compiler_flags": [
+        "-z",
+        "z",
+        "-b",
+        "3"
+      ]
+    },
+    {
+      "edition": "en/modern",
+      "source": "sources/derived/mhcc-modern.osis.xml",
+      "source_sha256": "a7bf458e04181258060ac866bdf95f53ffcad8c6d55ce50b9dea6dd292b39489",
+      "conf": "modules/mhcc-modern/module.conf",
+      "conf_sha256": "ff42d8cb260a77e49b33b885deba8739c1f9542e198178f173852d78e65ed675",
+      "release_plan": "config/release-plans/hmcc-modern-1.1.0.json",
+      "compiler_flags": [
+        "-z",
+        "z",
+        "-b",
+        "3"
+      ]
+    },
+    {
+      "edition": "fr",
+      "source": "sources/derived/mhcc-fr.osis.xml",
+      "source_sha256": "221dd18ac43f8c5133b6a0c8ec01a964f5f2b3c02e293f0ac85854ff52cb9065",
+      "conf": "modules/mhcc-fr/module.conf",
+      "conf_sha256": "34cebc13bc9497dcd7a70a5b8cab260c447cc29b8cefccc49dc09137aa9bc17f",
+      "release_plan": "config/release-plans/hmcc-french-1.0.0.json",
+      "compiler_flags": [
+        "-z",
+        "z",
+        "-b",
+        "3"
+      ]
+    }
+  ]
+}
