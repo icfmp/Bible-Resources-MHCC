@@ -30,7 +30,7 @@ The three current OSIS masters are `sources/cleaned/mhcc.osis.xml`, `sources/der
 
 ## Historical witness
 
-The PDF full-file SHA-256 is pinned in witnesses/pdf/ANCHOR_DISPOSITIONS.json. Generate whole-page chapter extracts using scripts/pdf_witness.py; adjacent chapters may share the same source page. Keep exact page boundaries and source label anomalies in data, not silent text fixes. The re-typeset PDF has a public-domain statement for its writings; edition identity and rights of modern editorial components are not independently certified. Do not publish copied PDF bytes or excerpts until reviewed.
+The PDF full-file SHA-256 is pinned in witnesses/pdf/ANCHOR_DISPOSITIONS.json. Generate whole-page chapter extracts using scripts/pdf_witness.py; adjacent chapters may share the same source page. Keep exact page boundaries and source label anomalies in data, not silent text fixes. The re-typeset PDF has a public-domain statement for its writings; edition identity and rights of modern editorial components are not independently certified. The owner accepts the PDF as public-domain project material (2026-12-01). No further independent presentation-rights review is a migration prerequisite. This records the owner's determination, not a new independent legal certification; no additional publication is implied.
 
 ## Historical evidence and issues
 

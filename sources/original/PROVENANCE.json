@@ -10,11 +10,16 @@
   "archive_retained_in_repository": false,
   "original_authoring_osis_recovered": false,
   "license_claim": "Public Domain--Copy Freely (CrossWire declaration; see intake contract)",
-  "status": "provenance only; exact archive retrieval and retention pending; reconstructed classic OSIS is not an original source",
+  "status": "Exact historical stock archive not recovered; recovery waived by owner. Reconstructed OSIS remains identified as such.",
   "last_retrieval": {
     "workflow_run": 46741775205,
     "result": "checksum_mismatch",
     "accepted": false,
     "reason": "Current upstream URL returned bytes that do not match the pinned original archive. No replacement was retained."
+  },
+  "owner_scope_decision": {
+    "date": "2026-12-01",
+    "exact_historical_archive_recovery": "not_planned",
+    "reason": "Accepted reconstructed classical edition and derivative editions already completed and published; retain original identity evidence without pursuing failed recovery."
   }
 }

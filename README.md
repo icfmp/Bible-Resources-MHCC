@@ -12,7 +12,7 @@ Dedicated editorial workspace for MHCC classic English, modern English, French (
 
 ## Migration status
 
-The byte-verified source, historical manuscripts and module import is complete. Three current Markdown editions (3,567 chapters) passed complete parsed-XML inversion. Historical issue archive: 43 issues and 369 comments; open work is tracked in issues #2 and #3. The 1,189 historical PDF excerpts passed local page text/raster checks; the chapter PDFs are present in the public Git tree; modern presentation rights still require independent review. The full original and ZIP backup remain in an unpublished draft. Central distribution cutover and standalone SWORD release integration remain open in #1. No existing distribution assets have been deleted or replaced.
+The byte-verified source, historical manuscripts and module import is complete. Three current Markdown editions (3,567 chapters) passed complete parsed-XML inversion. Historical issue archive: 43 issues and 369 comments; open work is tracked in issues #2 and #3. The 1,189 historical PDF excerpts passed local page text/raster checks; the chapter PDFs are present in the public Git tree; the owner accepts the PDF as public-domain project material (2026-12-01); no further rights investigation is a migration gate. The full original and ZIP backup remain in an unpublished draft. Central distribution cutover and standalone SWORD release integration remain open in #1. No existing distribution assets have been deleted or replaced.
 
 - [Editorial workflow](docs/TRANSLATION_WORKFLOW.md)
 - [PDF chapter navigation and reproducible local extracts](witnesses/pdf/README.md)
@@ -21,7 +21,7 @@ The byte-verified source, historical manuscripts and module import is complete. 
 
 ## Source layout
 
-The maintained classic reconstructed OSIS is in `sources/cleaned/`. The current modern English and French OSIS masters are in `sources/derived/mhcc-modern.osis.xml` and `sources/derived/mhcc-fr.osis.xml`. Their Markdown manuscripts and editorial records remain in `editions/en/modern/` and `editions/fr/`. The upstream compiled SWORD archive is pinned in `sources/original/PROVENANCE.json`; the original authoring OSIS has not been recovered and the upstream archive bytes are not retained in this tree. Retrieval from the original URL failed the pinned SHA-256 comparison in run 46741775205; the differing archive was rejected. Historical receipts and published metadata may retain former paths; see `migration/SOURCE_LAYOUT.json`. No source text or published package bytes were changed by this relocation.
+The maintained classic reconstructed OSIS is in `sources/cleaned/`. The current modern English and French OSIS masters are in `sources/derived/mhcc-modern.osis.xml` and `sources/derived/mhcc-fr.osis.xml`. Their Markdown manuscripts and editorial records remain in `editions/en/modern/` and `editions/fr/`. The upstream compiled SWORD archive is pinned in `sources/original/PROVENANCE.json`; the original authoring OSIS has not been recovered and the upstream archive bytes are not retained in this tree. Retrieval from the original URL failed the pinned SHA-256 comparison in run 46741775205; the differing archive was rejected. Owner decision (2026-12-01): do not pursue exact stock archive recovery further. Historical receipts and published metadata may retain former paths; see `migration/SOURCE_LAYOUT.json`. No source text or published package bytes were changed by this relocation.
 
 ## Compiled modules
 
