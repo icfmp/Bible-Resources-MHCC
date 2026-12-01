@@ -35,6 +35,11 @@ def lines(doc):
                 out.append((p.number+1,i+1,s))
     return out
 def make_index(pdf,output):
+    dispositions = json.loads((Path(__file__).resolve().parents[1] / "witnesses/pdf/ANCHOR_DISPOSITIONS.json").read_text())
+    if dispositions["source_sha256"] != sha(pdf):
+        raise ValueError("Unreviewed PDF revision")
+    overrides = {(x["page"], x["label"]): x["chapter"] for x in dispositions["reference_labels"]}
+    used = set()
     with pymupdf.open(pdf) as doc:
         if len(doc)!=1736:
             raise ValueError(f"Unexpected PDF page count: {len(doc)}")
@@ -43,19 +48,27 @@ def make_index(pdf,output):
         observed=[]
         unknown=set()
         for i,(page,line,t) in enumerate(rows):
-            m=REF.fullmatch(t)
-            if not m:
-                continue
-            b=NAME.get(norm(m[1]))
-            if not b:
-                unknown.add(m[1])
-                continue
-            key=f"{b}.{int(m[2])}"
+            if (page,t) in overrides:
+                if (page,t) in used:
+                    raise ValueError("Nonunique reviewed label")
+                used.add((page,t))
+                key=overrides[(page,t)]
+            else:
+                m=REF.fullmatch(t)
+                if not m:
+                    continue
+                b=NAME.get(norm(m[1]))
+                if not b:
+                    unknown.add(m[1])
+                    continue
+                key=f"{b}.{int(m[2])}"
             if key not in EXPECTED:
                 continue
             if key not in anchors:
                 observed.append(key)
             anchors.setdefault(key,[]).append(i)
+        if used != set(overrides):
+            raise ValueError("Reviewed PDF labels missing")
         missing=[x for x in EXPECTED if x not in anchors]
         print(json.dumps({"chapters_with_anchors":len(anchors),"missing":missing,"unmapped_reference_book_labels":sorted(unknown),"canonical_order":observed==EXPECTED}))
         if missing or observed!=EXPECTED:
