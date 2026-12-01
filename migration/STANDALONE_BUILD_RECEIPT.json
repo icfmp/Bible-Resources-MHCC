@@ -1,0 +1,146 @@
+{
+  "schema": 1,
+  "mode": "baseline",
+  "shared_toolchain_commit": "3740be892e52bd285768d3f7ea9c885701e6853e",
+  "records": [
+    {
+      "edition": "en/classic",
+      "tag": "mhcc-1.1.0",
+      "sword_id": "MHCC",
+      "version": "1.1.0",
+      "source": "sources/cleaned/mhcc.osis.xml",
+      "source_sha256": "6b49161bb0602bc18ce6605062a168951a7a4a5ad86eabb3ed8cded7b1cea270",
+      "compiler_flags": [
+        "-z",
+        "z",
+        "-b",
+        "3"
+      ],
+      "conf_sha256": "75a994fe24752d3df9ae49d1ddec4d36a3ce0b7c788782370be631f16399f2e4",
+      "brnp_report_sha256": "91f147285ed7baa138b6ea7372d0db8fe8d0aae9b68f11e5bff92604b0e59e01",
+      "native": {
+        "raw_sha256": "87cb089b3e909a367cc13f45b1377bebbbdb2445e60397b2e75469a022c7cd5c",
+        "index_sha256": "5553b35147bf011bed57085099eb8aeb375d8540f2be258f6fea217468755ed9",
+        "index_summary": "S\t32360\t28742\t1255\t2",
+        "adjacent_links_sha256": "e87e83f9f3e2e07c1a59dc3b51965e7ac023311e9b068c38a6493bad7d87ae84",
+        "adjacent_links_summary": "S\t27551\t24694\t2857",
+        "member_sha256": {
+          "mods.d/mhcc.conf": "75a994fe24752d3df9ae49d1ddec4d36a3ce0b7c788782370be631f16399f2e4",
+          "modules/comments/zcom/mhcc/nt.czs": "05a95af44be1bc3c1c11fb2d09254ca0f43784df66e761b1a0b421da95474546",
+          "modules/comments/zcom/mhcc/nt.czv": "610460cb3a2a6b883ace6aa5b50670d756ac3e011d040065dce7b973bdabe4cc",
+          "modules/comments/zcom/mhcc/nt.czz": "db22219f459258c254550597d870792c5e9bdadf600f03eca7c9b987dd3ebd60",
+          "modules/comments/zcom/mhcc/ot.czs": "e79966ff5291ab237352eec295a7b725425571b09223fba19b781a33f0da3ed3",
+          "modules/comments/zcom/mhcc/ot.czv": "c4815b5fa4984d1e326ff3e4e5d8f848a2b8779fc6b67a49365fbf050a8a6bd4",
+          "modules/comments/zcom/mhcc/ot.czz": "e0beb7e3a8d70317d56e1ed10b95b7600970b61a29c6c3c05a0254fa87fb0a5a"
+        }
+      },
+      "package_name": "MHCC-1.1.0.zip",
+      "package_sha256": "b00fa7aab49dba32797ceedd0c022e9aaf8000153e9252f18560f715419a16b5",
+      "package_size_bytes": 2474870,
+      "publication": false,
+      "owner_release_approval_claimed": false,
+      "baseline_comparison": {
+        "raw_sha256": true,
+        "index_sha256": true,
+        "adjacent_links_sha256": true,
+        "member_sha256": true,
+        "package_sha256": true
+      },
+      "all_baseline_checks_passed": true
+    },
+    {
+      "edition": "en/modern",
+      "tag": "hmcc-modern-1.1.0",
+      "sword_id": "HMCCModern",
+      "version": "1.1.0",
+      "source": "sources/derived/mhcc-modern.osis.xml",
+      "source_sha256": "a7bf458e04181258060ac866bdf95f53ffcad8c6d55ce50b9dea6dd292b39489",
+      "compiler_flags": [
+        "-z",
+        "z",
+        "-b",
+        "3"
+      ],
+      "conf_sha256": "ff42d8cb260a77e49b33b885deba8739c1f9542e198178f173852d78e65ed675",
+      "brnp_report_sha256": "a845b8dd05d0e0eb4f2d018976239ad98bd4f9a2208c1b06fdbe4d0223d85ebd",
+      "native": {
+        "raw_sha256": "d880ba21297f4a7351aa80e81719435aedbef04eb0e92305e29b6397d2c5e87a",
+        "index_sha256": "621846a42b03318645f3729288e5d2142e8731337e8a1555d929f6dcb53b8e40",
+        "index_summary": "S\t32360\t28792\t1255\t2",
+        "adjacent_links_sha256": "d4a499b1ba70d58e6b52f0354df095710fe5f4bb53d462e34a73b9b51be66d58",
+        "adjacent_links_summary": "S\t27599\t24742\t2857",
+        "member_sha256": {
+          "mods.d/hmccmodern.conf": "ff42d8cb260a77e49b33b885deba8739c1f9542e198178f173852d78e65ed675",
+          "modules/comments/zcom/hmccmodern/nt.czs": "54e394b67427ef600c6d7282e62d29defba4e378fa93feae5a9d0057ae42e7f2",
+          "modules/comments/zcom/hmccmodern/nt.czv": "76a57ef77c93da63657003a6873f29aa37ce27f6d891d241d31b99a15b718d43",
+          "modules/comments/zcom/hmccmodern/nt.czz": "dd48c4c0b0971aac5dcd0ddf83777cb7f083d617103d2734fe6942e8b8ef6bc9",
+          "modules/comments/zcom/hmccmodern/ot.czs": "62ffda812c2f838bc3c8509b58f0da85c5bd2c7cba7a36288b438a6c391a49d9",
+          "modules/comments/zcom/hmccmodern/ot.czv": "1e21290191d70950139ade1ba00f61cfad33574355b02d2d5b167311ce0e754f",
+          "modules/comments/zcom/hmccmodern/ot.czz": "492926856bb7a270c63fe59d1a10abe5f32ffd59d679425773315c4fc66d2c10"
+        }
+      },
+      "package_name": "HMCCModern-1.1.0.zip",
+      "package_sha256": "1464544bbd81204689d9c5570c1efcffc8a27e038a07374a5525bbbf7e1cbf1f",
+      "package_size_bytes": 2782689,
+      "publication": false,
+      "owner_release_approval_claimed": false,
+      "baseline_comparison": {
+        "raw_sha256": true,
+        "index_sha256": true,
+        "adjacent_links_sha256": true,
+        "member_sha256": true,
+        "package_sha256": true
+      },
+      "all_baseline_checks_passed": true
+    },
+    {
+      "edition": "fr",
+      "tag": "hmcc-french-1.0.0",
+      "sword_id": "CCMH",
+      "version": "1.0.0",
+      "source": "sources/derived/mhcc-fr.osis.xml",
+      "source_sha256": "221dd18ac43f8c5133b6a0c8ec01a964f5f2b3c02e293f0ac85854ff52cb9065",
+      "compiler_flags": [
+        "-z",
+        "z",
+        "-b",
+        "3"
+      ],
+      "conf_sha256": "34cebc13bc9497dcd7a70a5b8cab260c447cc29b8cefccc49dc09137aa9bc17f",
+      "brnp_report_sha256": "22a919545d0447e1717f17653458b1bf33b87d692f2c4994cde30cc0325376dc",
+      "native": {
+        "raw_sha256": "7279d6d5f8731a9011ae987c21e73ce0f5f7d6426c4c26f8f853c78616552259",
+        "index_sha256": "996db1bb14b8c9f59d11807244a345b17ac48b397e4847eb4572a75b583385ae",
+        "index_summary": "S\t32360\t28792\t1255\t2",
+        "adjacent_links_sha256": "295b8c7927d4eb3bd5fc8c5a3678a1a12e824e3d871e2ad8d9114e11de01ff4c",
+        "adjacent_links_summary": "S\t27599\t24742\t2857",
+        "member_sha256": {
+          "mods.d/ccmh.conf": "34cebc13bc9497dcd7a70a5b8cab260c447cc29b8cefccc49dc09137aa9bc17f",
+          "modules/comments/zcom/ccmh/nt.czs": "1d5cf0a8c1763d522769e405442839771bcecef1d10a0bc619a4cc979433ff62",
+          "modules/comments/zcom/ccmh/nt.czv": "8b705e50aa7c1ab0bee81e89c8190e3af7e46e29846f1f2567c72008fa7a4389",
+          "modules/comments/zcom/ccmh/nt.czz": "702233f890de7e555cb6b1b555226d5f0243c714b10d61270735890655beca5e",
+          "modules/comments/zcom/ccmh/ot.czs": "939b667933cb63165e41d8f202258f5b53a538a5b98f8c42d7685ed8bd8cacbb",
+          "modules/comments/zcom/ccmh/ot.czv": "288f62c863e392d1ed6688aef9b3ffeabada889a0497d621e7e40dfb29ba8504",
+          "modules/comments/zcom/ccmh/ot.czz": "b68a4d623d833cf8ec82072557c99a79d59870d1206f8478fe446ab391049462"
+        }
+      },
+      "package_name": "CCMH-1.0.0.zip",
+      "package_sha256": "79c396fb06591e0352c195e93cc840d4628ab9f698411440f2d2f914ebf291f8",
+      "package_size_bytes": 3095541,
+      "publication": false,
+      "owner_release_approval_claimed": false,
+      "baseline_comparison": {
+        "raw_sha256": true,
+        "index_sha256": true,
+        "adjacent_links_sha256": true,
+        "member_sha256": true,
+        "package_sha256": true
+      },
+      "all_baseline_checks_passed": true
+    }
+  ],
+  "candidate_only": true,
+  "publication": false,
+  "verification_run": 46746873556,
+  "verified_commit": "13e1e3bd4b8a189aed994d85fc5042d68666ad83"
+}
