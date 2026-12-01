@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "chapter_count": 1189,
+  "bytes": 6990669,
+  "all_archive_member_hashes_equal": true,
+  "archive_receipt_sha256": "87e6b5b24b0ca1da45627b8df5cf39180c7352fec4add8db66a3000d32bca3d1",
+  "path_pattern": "witnesses/pdf/chapters/{osis}.pdf",
+  "source_original_retained_in_draft": true,
+  "run_id": "46730984903"
+}
