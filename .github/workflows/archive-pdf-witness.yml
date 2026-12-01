@@ -1,0 +1,108 @@
+name: Preserve independent MHCC historical witness archive
+on:
+  push:
+    paths:
+      - '.github/workflows/archive-pdf-witness.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: mhcc-witness-archive
+  cancel-in-progress: false
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install PyMuPDF==1.26.5
+      - name: Fetch pinned original and split all chapters
+        run: |
+          set -euo pipefail
+          curl -fL --retry 2 --max-time 180 'https://dir.sermon-online.com/english/MatthewHenry/Matthew_Henrys_Concise_Commentary_On_The_Bible.pdf' -o "$RUNNER_TEMP/MHCC-original.pdf"
+          echo '74a5109582ba8aec6acf97c970ed048aa6d51227e5c24df8c8d899c4ef48623f  '"$RUNNER_TEMP/MHCC-original.pdf" | sha256sum -c
+          python scripts/pdf_witness.py split "$RUNNER_TEMP/MHCC-original.pdf" witnesses/pdf/index.json "$RUNNER_TEMP/chapter-pdfs" "$RUNNER_TEMP/split.json"
+      - name: Archive chapter PDFs by book and verify exact members
+        run: |
+          python - <<'PY'
+          import hashlib,json,os,zipfile
+          from pathlib import Path
+          from collections import defaultdict
+          tmp=Path(os.environ["RUNNER_TEMP"])
+          source=tmp/"MHCC-original.pdf"
+          def sha(p):
+              with p.open("rb") as f:return hashlib.file_digest(f,"sha256").hexdigest()
+          idx=Path("witnesses/pdf/index.json")
+          data=json.loads(idx.read_text())
+          split=json.loads((tmp/"split.json").read_text())
+          assert split["chapters"]==1189 and split["page_render_and_text_equal"]
+          groups=defaultdict(list)
+          for r in data["chapters"]:groups[r["chapter"].split(".")[0]].append(r)
+          stage=tmp/"assets";stage.mkdir()
+          source.rename(stage/source.name)
+          source=stage/source.name
+          chapters={};archives={}
+          for book,rows in groups.items():
+              name="mhcc-"+book+".zip"
+              p=stage/name
+              with zipfile.ZipFile(p,"x",compression=zipfile.ZIP_DEFLATED) as z:
+                  for r in rows:
+                      key=r["chapter"];f=tmp/"chapter-pdfs"/(key+".pdf")
+                      z.write(f,f.name)
+                      chapters[key]={"archive":name,"member":f.name,"sha256":sha(f),"bytes":f.stat().st_size,"first_page":r["first_page"],"last_page":r["last_page"]}
+              with zipfile.ZipFile(p) as z:
+                  assert z.namelist()==[r["chapter"]+".pdf" for r in rows]
+                  for r in rows:
+                      with z.open(r["chapter"]+".pdf") as f:assert hashlib.file_digest(f,"sha256").hexdigest()==chapters[r["chapter"]]["sha256"]
+              archives[name]={"sha256":sha(p),"bytes":p.stat().st_size,"chapters":[r["chapter"] for r in rows]}
+          assert len(chapters)==1189 and len(archives)==66
+          manifest={"schema":1,"source":{"name":source.name,"sha256":sha(source),"bytes":source.stat().st_size,"pages":1736,"provenance":data["source_url"]},"index_sha256":sha(idx),"split_validation":split,"chapter_count":len(chapters),"archives":archives,"chapters":chapters,"publication":False,"rights_note":"Writings declared public domain by source; modern PDF presentation not independently cleared. Private draft preservation authorized by repository owner; no public distribution."}
+          (stage/"ARCHIVE_RECEIPT.json").write_text(json.dumps(manifest,indent=2)+"\n")
+          print(json.dumps({"chapters":len(chapters),"archives":len(archives),"source_bytes":source.stat().st_size,"archive_bytes":sum(x["bytes"] for x in archives.values())}))
+          PY
+      - name: Retain original and all chapter archives in private draft release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          tag="historical-witness-mhcc-${GITHUB_RUN_ID}"
+          id=$(gh api "repos/$GITHUB_REPOSITORY/releases?per_page=100" --paginate --slurp | jq -r --arg tag "$tag" '[.[][]|select(.tag_name==$tag and .draft)]|first|.id // empty')
+          if [ -z "$id" ]; then
+            id=$(gh api -X POST "repos/$GITHUB_REPOSITORY/releases" -f tag_name="$tag" -f target_commitish="$GITHUB_SHA" -F draft=true -f name="MHCC historical witness — independent archival copy" -f body="Private research preservation of the pinned source PDF and chapter extracts. No public release authorized." --jq .id)
+          fi
+          test "$(gh api "repos/$GITHUB_REPOSITORY/releases/$id" --jq .draft)" = true
+          gh release upload "$tag" "$RUNNER_TEMP"/assets/*.pdf "$RUNNER_TEMP"/assets/*.zip --repo "$GITHUB_REPOSITORY" --clobber
+          echo "$id" > "$RUNNER_TEMP/release-id"
+      - name: Verify server digests and retain inventory
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python - <<'PY'
+          import json,os,subprocess
+          from pathlib import Path
+          tmp=Path(os.environ["RUNNER_TEMP"]);repo=os.environ["GITHUB_REPOSITORY"];id=int((tmp/"release-id").read_text())
+          m=json.loads((tmp/"assets/ARCHIVE_RECEIPT.json").read_text())
+          release=json.loads(subprocess.check_output(["gh","api",f"repos/{repo}/releases/{id}"]))
+          assert release["draft"]
+          pages=json.loads(subprocess.check_output(["gh","api",f"repos/{repo}/releases/{id}/assets?per_page=100","--paginate","--slurp"]))
+          remote={a["name"]:a for page in pages for a in page}
+          expected={m["source"]["name"]:m["source"],**m["archives"]}
+          assert set(expected)<=set(remote)
+          for name,r in expected.items():
+              a=remote[name]
+              assert a["size"]==r["bytes"] and a["digest"]=="sha256:"+r["sha256"] and a["state"]=="uploaded"
+              r["asset_id"]=a["id"]
+          m.update(draft_release_id=id,draft_release_url=release["html_url"],remote_digests_verified=True,workflow_run=os.environ["GITHUB_RUN_ID"])
+          p=Path("witnesses/pdf/ARCHIVE_RECEIPT.json");p.write_text(json.dumps(m,indent=2)+"\n")
+          print(json.dumps({"release":id,"url":release["html_url"],"verified_assets":len(expected),"chapters":m["chapter_count"]}))
+          PY
+          tag="historical-witness-mhcc-${GITHUB_RUN_ID}"
+          gh release upload "$tag" witnesses/pdf/ARCHIVE_RECEIPT.json --repo "$GITHUB_REPOSITORY" --clobber
+          git add witnesses/pdf/ARCHIVE_RECEIPT.json
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if ! git diff --cached --quiet; then git commit -m "Retain independent MHCC witness archive inventory and verified digests"; git fetch origin main; git rebase origin/main; git push origin HEAD:main; fi
