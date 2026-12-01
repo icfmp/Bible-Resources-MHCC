@@ -1,0 +1,32 @@
+name: Verify and retain Markdown chapter editions
+on:
+  push:
+    paths:
+      - '.github/workflows/markdown.yml'
+      - 'scripts/chapter_markdown.py'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: mhcc-import
+  cancel-in-progress: false
+jobs:
+  export:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install lxml==5.4.0
+      - name: Export three current complete editions and verify exact parsed XML inverse
+        run: python scripts/chapter_markdown.py export
+      - name: Retain verified Markdown and receipts
+        run: |
+          set -euo pipefail
+          git add editions migration/MARKDOWN_RECEIPT.json
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Retain three source-pinned Markdown editions with verified inverse"
+          git push origin HEAD:main
