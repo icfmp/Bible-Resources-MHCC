@@ -20,3 +20,10 @@ jobs:
           python scripts/retrieve_historical_witness.py --chapter Gen.1 --cache "$RUNNER_TEMP/cache" --out "$RUNNER_TEMP/Gen.1.pdf"
           python scripts/retrieve_historical_witness.py --chapter Rev.22 --cache "$RUNNER_TEMP/cache" --out "$RUNNER_TEMP/Rev.22.pdf"
           python scripts/retrieve_historical_witness.py --chapter Gen.1 --cache "$RUNNER_TEMP/cache" --out "$RUNNER_TEMP/Gen.1.pdf"
+      - name: Verify direct local chapter lookup without GitHub API credentials
+        run: |
+          set -euo pipefail
+          env -u GH_TOKEN -u GITHUB_TOKEN python scripts/retrieve_historical_witness.py --chapter Gen.1 --out "$RUNNER_TEMP/direct-genesis.pdf"
+          env -u GH_TOKEN -u GITHUB_TOKEN python scripts/retrieve_historical_witness.py --chapter Rev.22 --out "$RUNNER_TEMP/direct-revelation.pdf"
+          cmp "$RUNNER_TEMP/direct-genesis.pdf" witnesses/pdf/chapters/Gen.1.pdf
+          cmp "$RUNNER_TEMP/direct-revelation.pdf" witnesses/pdf/chapters/Rev.22.pdf
