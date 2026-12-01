@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "records": [
+    {
+      "tag": "hmcc-french-1.0.0",
+      "sword_id": "CCMH",
+      "version": "1.0.0",
+      "url": "https://github.com/icfmp/Bible-Resources/releases/download/hmcc-french-1.0.0/CCMH-1.0.0.zip",
+      "package_sha256": "79c396fb06591e0352c195e93cc840d4628ab9f698411440f2d2f914ebf291f8",
+      "package_size_bytes": 3095541,
+      "member_sha256": {
+        "mods.d/ccmh.conf": "34cebc13bc9497dcd7a70a5b8cab260c447cc29b8cefccc49dc09137aa9bc17f",
+        "modules/comments/zcom/ccmh/nt.czs": "1d5cf0a8c1763d522769e405442839771bcecef1d10a0bc619a4cc979433ff62",
+        "modules/comments/zcom/ccmh/nt.czv": "8b705e50aa7c1ab0bee81e89c8190e3af7e46e29846f1f2567c72008fa7a4389",
+        "modules/comments/zcom/ccmh/nt.czz": "702233f890de7e555cb6b1b555226d5f0243c714b10d61270735890655beca5e",
+        "modules/comments/zcom/ccmh/ot.czs": "939b667933cb63165e41d8f202258f5b53a538a5b98f8c42d7685ed8bd8cacbb",
+        "modules/comments/zcom/ccmh/ot.czv": "288f62c863e392d1ed6688aef9b3ffeabada889a0497d621e7e40dfb29ba8504",
+        "modules/comments/zcom/ccmh/ot.czz": "b68a4d623d833cf8ec82072557c99a79d59870d1206f8478fe446ab391049462"
+      },
+      "release_plan": "config/release-plans/hmcc-french-1.0.0.json",
+      "local_payload": "modules/mhcc-fr/payload",
+      "local_members_equal": true
+    },
+    {
+      "tag": "hmcc-modern-1.1.0",
+      "sword_id": "HMCCModern",
+      "version": "1.1.0",
+      "url": "https://github.com/icfmp/Bible-Resources/releases/download/hmcc-modern-1.1.0/HMCCModern-1.1.0.zip",
+      "package_sha256": "1464544bbd81204689d9c5570c1efcffc8a27e038a07374a5525bbbf7e1cbf1f",
+      "package_size_bytes": 2782689,
+      "member_sha256": {
+        "mods.d/hmccmodern.conf": "ff42d8cb260a77e49b33b885deba8739c1f9542e198178f173852d78e65ed675",
+        "modules/comments/zcom/hmccmodern/nt.czs": "54e394b67427ef600c6d7282e62d29defba4e378fa93feae5a9d0057ae42e7f2",
+        "modules/comments/zcom/hmccmodern/nt.czv": "76a57ef77c93da63657003a6873f29aa37ce27f6d891d241d31b99a15b718d43",
+        "modules/comments/zcom/hmccmodern/nt.czz": "dd48c4c0b0971aac5dcd0ddf83777cb7f083d617103d2734fe6942e8b8ef6bc9",
+        "modules/comments/zcom/hmccmodern/ot.czs": "62ffda812c2f838bc3c8509b58f0da85c5bd2c7cba7a36288b438a6c391a49d9",
+        "modules/comments/zcom/hmccmodern/ot.czv": "1e21290191d70950139ade1ba00f61cfad33574355b02d2d5b167311ce0e754f",
+        "modules/comments/zcom/hmccmodern/ot.czz": "492926856bb7a270c63fe59d1a10abe5f32ffd59d679425773315c4fc66d2c10"
+      },
+      "release_plan": "config/release-plans/hmcc-modern-1.1.0.json",
+      "local_payload": "modules/mhcc-modern/payload",
+      "local_members_equal": true
+    },
+    {
+      "tag": "mhcc-1.1.0",
+      "sword_id": "MHCC",
+      "version": "1.1.0",
+      "url": "https://github.com/icfmp/Bible-Resources/releases/download/mhcc-1.1.0/MHCC-1.1.0.zip",
+      "package_sha256": "b00fa7aab49dba32797ceedd0c022e9aaf8000153e9252f18560f715419a16b5",
+      "package_size_bytes": 2474870,
+      "member_sha256": {
+        "mods.d/mhcc.conf": "75a994fe24752d3df9ae49d1ddec4d36a3ce0b7c788782370be631f16399f2e4",
+        "modules/comments/zcom/mhcc/nt.czs": "05a95af44be1bc3c1c11fb2d09254ca0f43784df66e761b1a0b421da95474546",
+        "modules/comments/zcom/mhcc/nt.czv": "610460cb3a2a6b883ace6aa5b50670d756ac3e011d040065dce7b973bdabe4cc",
+        "modules/comments/zcom/mhcc/nt.czz": "db22219f459258c254550597d870792c5e9bdadf600f03eca7c9b987dd3ebd60",
+        "modules/comments/zcom/mhcc/ot.czs": "e79966ff5291ab237352eec295a7b725425571b09223fba19b781a33f0da3ed3",
+        "modules/comments/zcom/mhcc/ot.czv": "c4815b5fa4984d1e326ff3e4e5d8f848a2b8779fc6b67a49365fbf050a8a6bd4",
+        "modules/comments/zcom/mhcc/ot.czz": "e0beb7e3a8d70317d56e1ed10b95b7600970b61a29c6c3c05a0254fa87fb0a5a"
+      },
+      "release_plan": "config/release-plans/mhcc-1.1.0.json",
+      "local_payload": "modules/mhcc/payload",
+      "local_members_equal": true
+    }
+  ],
+  "publication": false,
+  "verification_run": 46742007286,
+  "verified_against_commit": "644eaa0530ef17766d291201a744d48bc1959582"
+}
