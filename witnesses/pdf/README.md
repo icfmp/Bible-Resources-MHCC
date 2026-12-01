@@ -2,7 +2,7 @@
 
 [Open the complete PDF](https://dir.sermon-online.com/english/MatthewHenry/Matthew_Henrys_Concise_Commentary_On_The_Bible.pdf). Source SHA-256: `74a5109582ba8aec6acf97c970ed048aa6d51227e5c24df8c8d899c4ef48623f`. 1,736 physical pages. The 1,189 whole-page excerpts were generated and checked against the source text and rendered page pixels at 72 DPI (1,725 pages). No cropping or content edits. This particular PDF has no chapter-boundary page overlap; the splitter supports shared boundary pages for other editions. The preface and front matter remain in the full source, not individual chapter extracts.
 
-The full file and chapter extracts are not mirrored publicly while edition identity and PDF reproduction rights are under review. The source cover declares the writings public domain, not necessarily every modern editorial component. [Boundary index](index.json) · [Split receipt](SPLIT_RECEIPT.json) · [Navigation anomalies](ANCHOR_DISPOSITIONS.json).
+The exact full file and all 1,189 chapter PDFs are retained in [unpublished archival draft release 465332844](https://github.com/icfmp/Bible-Resources-MHCC/releases/tag/untagged-1d2494909d95aa4ab95b), with 66 book ZIPs and verified SHA-256 digests. See [ARCHIVE_RECEIPT.json](ARCHIVE_RECEIPT.json). The source cover declares the writings public domain; modern presentation rights are not independently cleared. Private archival preservation was authorized by the owner; public redistribution was not performed. [Boundary index](index.json) · [Split receipt](SPLIT_RECEIPT.json) · [Navigation anomalies](ANCHOR_DISPOSITIONS.json).
 
 ## Reproduce the complete local chapter collection
 
@@ -10,11 +10,11 @@ From the repository root:
 
 ```sh
 python -m pip install PyMuPDF==1.26.5
-curl -fL 'https://dir.sermon-online.com/english/MatthewHenry/Matthew_Henrys_Concise_Commentary_On_The_Bible.pdf' -o /tmp/mhcc-witness.pdf
+python scripts/retrieve_historical_witness.py --original --out /tmp/mhcc-witness.pdf
 python scripts/pdf_witness.py split /tmp/mhcc-witness.pdf witnesses/pdf/index.json /tmp/mhcc-chapter-pdfs /tmp/mhcc-split-receipt.json
 ```
 
-The script rejects a changed source hash and compares extracted pages' rendered pixels, dimensions and extracted text to the source. It creates one PDF named by OSIS chapter ID. Use the source page links below for quick reading without generating files. The links use one-based physical PDF page numbers.
+The script rejects a changed source hash and compares extracted pages' rendered pixels, dimensions and extracted text to the source. It creates one PDF named by OSIS chapter ID. For single-chapter retrieval from our archive, authenticate GitHub CLI with draft-release access and run `python scripts/retrieve_historical_witness.py --chapter Gen.1 --out /tmp/Gen.1.pdf`. The verified book ZIP is cached locally. Source links below are optional provenance/convenience, not a reconstruction dependency. The links use one-based physical PDF page numbers.
 
 ## Chapter links
 
