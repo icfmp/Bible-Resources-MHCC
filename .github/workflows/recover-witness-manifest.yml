@@ -1,0 +1,43 @@
+name: Recover already verified MHCC archive manifest
+on:
+  push:
+    paths:
+      - '.github/workflows/recover-witness-manifest.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  recover:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Recover immutable uploaded manifest and validate remote assets
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          import hashlib,json,os,subprocess
+          from pathlib import Path
+          repo=os.environ["GITHUB_REPOSITORY"];id=465332844
+          release=json.loads(subprocess.check_output(["gh","api",f"repos/{repo}/releases/{id}"]))
+          assert release["draft"]
+          pages=json.loads(subprocess.check_output(["gh","api",f"repos/{repo}/releases/{id}/assets?per_page=100","--paginate","--slurp"]))
+          remote={a["name"]:a for page in pages for a in page}
+          a=remote["ARCHIVE_RECEIPT.json"]
+          raw=subprocess.check_output(["gh","api","-H","Accept: application/octet-stream",f"repos/{repo}/releases/assets/{a['id']}"])
+          assert hashlib.sha256(raw).hexdigest()=="87e6b5b24b0ca1da45627b8df5cf39180c7352fec4add8db66a3000d32bca3d1"
+          m=json.loads(raw)
+          assert m["draft_release_id"]==id and m["chapter_count"]==1189 and len(m["archives"])==66 and m["remote_digests_verified"] and not m["publication"]
+          assert m["source"]["sha256"]=="74a5109582ba8aec6acf97c970ed048aa6d51227e5c24df8c8d899c4ef48623f"
+          for name,r in {m["source"]["name"]:m["source"],**m["archives"]}.items():
+              assert remote[name]["digest"]=="sha256:"+r["sha256"] and remote[name]["size"]==r["bytes"] and remote[name]["id"]==r["asset_id"]
+          Path("witnesses/pdf/ARCHIVE_RECEIPT.json").write_bytes(raw)
+          print(json.dumps({"chapters":1189,"archives":66,"source_bytes":m["source"]["bytes"],"archive_bytes":sum(x["bytes"] for x in m["archives"].values()),"asset_checks":67}))
+          PY
+          git add witnesses/pdf/ARCHIVE_RECEIPT.json
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if ! git diff --cached --quiet; then git commit -m "Recover verified MHCC archive manifest without regenerating PDFs"; git push origin HEAD:main; fi
