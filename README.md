@@ -12,4 +12,9 @@ Dedicated editorial workspace for MHCC classic English, modern English, French (
 
 ## Migration status
 
-Migration is staged. No existing public distribution assets will be deleted or replaced. See the migration workflow and receipts. Source release records remain pinned to their original commits in Bible-Resources.
+The byte-verified source, historical manuscripts and module import is complete. Three current Markdown editions (3,567 chapters) passed complete parsed-XML inversion. Historical issue archive: 43 issues and 369 comments; open work is tracked in issues #2 and #3. The 1,189 historical PDF excerpts passed local page text/raster checks; only the index and generator are public pending PDF reproduction rights review. Central distribution cutover and standalone SWORD release integration remain open in #1. No existing distribution assets have been deleted or replaced.
+
+- [Editorial workflow](docs/TRANSLATION_WORKFLOW.md)
+- [PDF chapter navigation and reproducible local extracts](witnesses/pdf/README.md)
+- [Historical issue archive](archive/issues/INDEX.json)
+- [Source import receipt](migration/IMPORT_RECEIPT.json) and [Markdown receipt](migration/MARKDOWN_RECEIPT.json)
