@@ -8,7 +8,7 @@
 | Modern English | 1.1.0 | editions/en/modern | icfmp/Bible-Resources#270 and #559 |
 | French CCMH | 1.0.0 | editions/fr | icfmp/Bible-Resources#587 |
 
-All three contain 1,189 chapters. French already has 2,378 completed translation/audit tasks in the imported progress ledger. Migration round-trip validation is not a new independent editorial audit. The original 1,189 historical modern Markdown manuscripts are archived at archive/historical-modern/work/mhcc-modern/production/accepted, not mixed with newer published text.
+All three contain 1,189 chapters. French already has 2,378 completed translation/audit tasks in the imported progress ledger. Migration round-trip validation is not a new independent editorial audit. The original 1,189 historical modern Markdown manuscripts are preserved at the [pinned migration snapshot](https://github.com/icfmp/Bible-Resources-MHCC/tree/6523221873a7feb71fdca8e52fed907d82a8080a/archive/historical-modern/work/mhcc-modern/production/accepted); the obsolete duplicate corpus has been removed from the current tree. Only `editions/` is the active chapter corpus. The historical import workflow and script are retired to prevent reintroducing obsolete manuscripts.
 
 ## Work by chapter and cohort
 
