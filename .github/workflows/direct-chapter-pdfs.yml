@@ -1,0 +1,55 @@
+name: Expose verified MHCC chapter PDFs directly in Git
+on:
+  push:
+    paths:
+      - '.github/workflows/direct-chapter-pdfs.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: mhcc-direct-pdfs
+  cancel-in-progress: false
+jobs:
+  expose:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Recover exact PDF members from own archive
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python - <<'PY'
+          import hashlib,json,os,sys,zipfile,tempfile,shutil
+          from pathlib import Path
+          sys.path.insert(0,"scripts")
+          from retrieve_historical_witness import download,sha
+          m=json.loads(Path("witnesses/pdf/ARCHIVE_RECEIPT.json").read_text())
+          assert m["remote_digests_verified"] and m["chapter_count"]==1189
+          repo=os.environ["GITHUB_REPOSITORY"]; release=m["draft_release_id"]
+          root=Path("witnesses/pdf/chapters")
+          root.mkdir(parents=True,exist_ok=True)
+          with tempfile.TemporaryDirectory() as tmp:
+              for name,a in m["archives"].items():
+                  path=Path(tmp)/name
+                  download(repo,release,name,a["sha256"],path)
+                  with zipfile.ZipFile(path) as z:
+                      assert set(z.namelist())=={m["chapters"][k]["member"] for k in a["chapters"]}
+                      for k in a["chapters"]:
+                          r=m["chapters"][k];p=root/(k+".pdf")
+                          with z.open(r["member"]) as f,p.open("wb") as out:shutil.copyfileobj(f,out)
+                          assert sha(p)==r["sha256"] and p.stat().st_size==r["bytes"]
+                  path.unlink()
+          assert {p.stem for p in root.glob("*.pdf")}==set(m["chapters"])
+          result={"schema":1,"chapter_count":1189,"bytes":sum(p.stat().st_size for p in root.glob("*.pdf")),"all_archive_member_hashes_equal":True,"archive_receipt_sha256":sha("witnesses/pdf/ARCHIVE_RECEIPT.json"),"path_pattern":"witnesses/pdf/chapters/{osis}.pdf","source_original_retained_in_draft":True,"run_id":os.environ["GITHUB_RUN_ID"]}
+          Path("witnesses/pdf/DIRECT_RECEIPT.json").write_text(json.dumps(result,indent=2)+"\n")
+          print(json.dumps(result))
+          PY
+      - name: Commit directly accessible exact chapter PDFs
+        run: |
+          set -euo pipefail
+          git add witnesses/pdf/chapters witnesses/pdf/DIRECT_RECEIPT.json
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if ! git diff --cached --quiet; then git commit -m "Expose 1189 verified MHCC chapter PDFs directly"; git fetch origin main; git rebase origin/main; git push origin HEAD:main; fi
