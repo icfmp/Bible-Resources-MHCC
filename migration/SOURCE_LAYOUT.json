@@ -8,10 +8,17 @@
   },
   "immutable_xml_blobs": {
     "sources/cleaned/mhcc.osis.xml": "7dd57304329ad88b262106e33465a3bce062adc2",
-    "editions/en/modern/hmcc-modern.osis.xml": "92077cf4611fcb6574620801bab4e383775c66ca",
-    "editions/fr/hmcc-french.osis.xml": "1c935090fc1a6a61077d6aba1e2aa60c57aa365d"
+    "sources/derived/mhcc-modern.osis.xml": "92077cf4611fcb6574620801bab4e383775c66ca",
+    "sources/derived/mhcc-fr.osis.xml": "1c935090fc1a6a61077d6aba1e2aa60c57aa365d"
   },
   "historical_receipts": "Historical paths belong to their recorded snapshots. Preserve historical proof and published package bytes.",
   "original_archive_retained": false,
-  "publication": false
+  "publication": false,
+  "latest_relocation": {
+    "prior_commit": "28b6b26cf3fcadeb7046d99089e9784f4ada6224",
+    "moves": {
+      "editions/fr/hmcc-french.osis.xml": "sources/derived/mhcc-fr.osis.xml",
+      "editions/en/modern/hmcc-modern.osis.xml": "sources/derived/mhcc-modern.osis.xml"
+    }
+  }
 }

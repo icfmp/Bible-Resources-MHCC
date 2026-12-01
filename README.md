@@ -21,7 +21,7 @@ The byte-verified source, historical manuscripts and module import is complete. 
 
 ## Source layout
 
-The maintained classic reconstructed OSIS is in `sources/cleaned/`. Modern English and French derivative masters and editorial records live with their current manuscripts under `editions/en/modern/` and `editions/fr/`. The upstream compiled SWORD archive is pinned in `sources/original/PROVENANCE.json`; the original authoring OSIS has not been recovered and the upstream archive bytes are not retained in this tree. Retrieval from the original URL failed the pinned SHA-256 comparison in run 46741775205; the differing archive was rejected. Historical receipts and published metadata may retain former paths; see `migration/SOURCE_LAYOUT.json`. No source text or published package bytes were changed by this relocation.
+The maintained classic reconstructed OSIS is in `sources/cleaned/`. The current modern English and French OSIS masters are in `sources/derived/mhcc-modern.osis.xml` and `sources/derived/mhcc-fr.osis.xml`. Their Markdown manuscripts and editorial records remain in `editions/en/modern/` and `editions/fr/`. The upstream compiled SWORD archive is pinned in `sources/original/PROVENANCE.json`; the original authoring OSIS has not been recovered and the upstream archive bytes are not retained in this tree. Retrieval from the original URL failed the pinned SHA-256 comparison in run 46741775205; the differing archive was rejected. Historical receipts and published metadata may retain former paths; see `migration/SOURCE_LAYOUT.json`. No source text or published package bytes were changed by this relocation.
 
 ## Compiled modules
 

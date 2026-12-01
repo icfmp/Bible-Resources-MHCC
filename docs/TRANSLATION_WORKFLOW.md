@@ -18,6 +18,8 @@ All three contain 1,189 chapters. French already has 2,378 completed translation
 4. Work by real cohorts. A cohort of 60 means 60 complete chapters before declaring completion. Load sources in smaller technical groups if needed; preserve one durable commit per completed cohort, with source pins, exact IDs, per-pass status, word/paragraph/reference counts, anomalies and next point of resume. Use low-level Git blobs and trees where appropriate. No pull request per cohort. A partial checkpoint is labeled as partial.
 5. The modern Markdown skeleton is the structure contract for a new translation. The original OSIS templates are immutable reconstruction input, not editable manuscripts. The current French edition has its own existing structure and receipt; never overwrite it with a new modern skeleton. A new language needs separately reviewed target metadata/header and non-chapter material.
 
+The three current OSIS masters are `sources/cleaned/mhcc.osis.xml`, `sources/derived/mhcc-modern.osis.xml`, and `sources/derived/mhcc-fr.osis.xml`. Historical witnesses remain in their documented evidence locations.
+
 ## Reconstruction and release
 
 - `python scripts/chapter_markdown.py export` projects the three frozen published masters and verifies complete exact parsed-XML inversion in memory. It refuses to overwrite an edited manuscript.

@@ -16,7 +16,7 @@
   "candidate": {
     "edition": "HMCC Modern 1.1.0",
     "language": "en",
-    "path": "editions/en/modern/hmcc-modern.osis.xml",
+    "path": "sources/derived/mhcc-modern.osis.xml",
     "sha256": "a7bf458e04181258060ac866bdf95f53ffcad8c6d55ce50b9dea6dd292b39489"
   },
   "language": "en",

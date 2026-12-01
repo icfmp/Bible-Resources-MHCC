@@ -18,8 +18,8 @@ KEY = re.compile(r"[1-4]?[A-Za-z][A-Za-z0-9]*\.[1-9][0-9]*")
 SLOT = re.compile(r"<!--s:(\d{4,})-->(.*?)<!--/s:\1-->", re.S)
 PINS = {
     "en/classic": ("sources/cleaned/mhcc.osis.xml", "6b49161bb0602bc18ce6605062a168951a7a4a5ad86eabb3ed8cded7b1cea270", "1.1.0"),
-    "en/modern": ("editions/en/modern/hmcc-modern.osis.xml", "a7bf458e04181258060ac866bdf95f53ffcad8c6d55ce50b9dea6dd292b39489", "1.1.0"),
-    "fr": ("editions/fr/hmcc-french.osis.xml", "221dd18ac43f8c5133b6a0c8ec01a964f5f2b3c02e293f0ac85854ff52cb9065", "1.0.0"),
+    "en/modern": ("sources/derived/mhcc-modern.osis.xml", "a7bf458e04181258060ac866bdf95f53ffcad8c6d55ce50b9dea6dd292b39489", "1.1.0"),
+    "fr": ("sources/derived/mhcc-fr.osis.xml", "221dd18ac43f8c5133b6a0c8ec01a964f5f2b3c02e293f0ac85854ff52cb9065", "1.0.0"),
 }
 def digest(data):
     return hashlib.sha256(data).hexdigest()

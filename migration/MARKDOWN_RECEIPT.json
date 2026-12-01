@@ -6007,7 +6007,7 @@
     },
     "en/modern": {
       "version": "1.1.0",
-      "template": "editions/en/modern/hmcc-modern.osis.xml",
+      "template": "sources/derived/mhcc-modern.osis.xml",
       "template_sha256": "a7bf458e04181258060ac866bdf95f53ffcad8c6d55ce50b9dea6dd292b39489",
       "chapters": [
         {
@@ -11987,7 +11987,7 @@
     },
     "fr": {
       "version": "1.0.0",
-      "template": "editions/fr/hmcc-french.osis.xml",
+      "template": "sources/derived/mhcc-fr.osis.xml",
       "template_sha256": "221dd18ac43f8c5133b6a0c8ec01a964f5f2b3c02e293f0ac85854ff52cb9065",
       "chapters": [
         {

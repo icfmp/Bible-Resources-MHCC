@@ -8,7 +8,7 @@
     "rights_evidence_url": "https://github.com/icfmp/Bible-Resources/issues/587#issuecomment-7296145562"
   },
   "candidate": {
-    "path": "editions/fr/hmcc-french.osis.xml",
+    "path": "sources/derived/mhcc-fr.osis.xml",
     "sha256": "221dd18ac43f8c5133b6a0c8ec01a964f5f2b3c02e293f0ac85854ff52cb9065"
   },
   "language": "fr",

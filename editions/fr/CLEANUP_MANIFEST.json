@@ -28,5 +28,6 @@
   "source_bytes": 6451443,
   "status": "exact_owner_authorized_translation_master",
   "translated_chapters": 1189,
-  "type": "commentary"
+  "type": "commentary",
+  "current_master_path": "sources/derived/mhcc-fr.osis.xml"
 }
