@@ -1,0 +1,64 @@
+{
+  "number": 604,
+  "title": "[HMCC Modern QA] Reconcile historical names and scope in chapter outlines",
+  "body": "## Goal\n\nExecution issue for the parent audit #601; related to #559 and #587. Review the 3 cases below, discovered during the French semantic reference audit. This is not a blanket authorization to change inherited editorial decisions.\n\n## Evidence\n\n- Frozen English source baseline: `c157b1db2b2b1457c76aa6fdfab0c0df80eca9fa`.\n- Classic MHCC 1.0.0 blob: `7ee8dc3fc0bb52dce4853e70170954a4fc4c8354`.\n- HMCC Modern 1.0.0 blob: `5a060fe516d9715e868f27e315be3981ac6eb215`.\n- [Completed reference occurrence and semantic review inventory](https://github.com/icfmp/Bible-Resources/blob/2865c0786962a514c668aee85e498af146592119/sources/cleaned/commentaries/fr/hmcc-french/editorial/REFERENCE_OCCURRENCE_INVENTORY.json).\n- [Review checkpoint on #587](https://github.com/icfmp/Bible-Resources/issues/587#issuecomment-7293519256).\n- [Residual reconciliation ledger](https://github.com/icfmp/Bible-Resources/blob/6bc1529189af8bac8a7e85114cac533c0c17b143/sources/cleaned/commentaries/fr/hmcc-french/editorial/RECONCILIATION_QUEUE.json).\n\n## C. Editorial outline names and historical scope (3 cases)\n\n- [x] 2 Kings 24 — modern heading names Jehoiachim, while 2 Kings 24:8–20 concerns Jehoiachin and the French uses Jojakin. Verify exact heading and witness before correction.\n- [x] Jeremiah 22 — inherited outline for verses 10–19 names Jehoiakim's captivity and Jeconiah's end. Verify names and passage scope against classic and biblical context.\n- [x] Ezekiel 19 — inherited outline identifies Jehoahaz and Jehoiakim. Verify historical identification and Henry's intended reading; distinguish authorial interpretation from an editorial naming error.\n\n## Acceptance criteria\n\n\n- Record an occurrence-level disposition for all cases in this issue: confirmed defect, intentional/inherited source decision, already tracked, or unresolved pending evidence.\n- Compare exact classic and modern OSIS, visible labels, active destinations, containing sections, note scope, and approved correction history. Consult a reliable historical concise witness when necessary; do not replace Henry's interpretation with a modern conjecture.\n- Distinguish shared classic-source defects from modern-only defects; open or link upstream/classic maintenance work where justified.\n- Apply confirmed changes only to the appropriate maintained candidate, with explicit provenance and reversible diffs; preserve frozen masters and historical releases.\n- Validate XML/OSIS, reference destinations and placement, and native SWORD readback, with representative reader checks. Obtain independent editorial review before release.\n- Link decisions back to #587 for propagation to French and future translations, and to #559 for modern maintenance. Wording/theological discrepancies remain in their separate queues (#596, #600 and related issues).\n- No publication without explicit owner approval.\n\n**1.1.0 checklist meaning:** checked denotes a recorded disposition, including accepted retention or transfer of unresolved historical evidence to #610; it does not assert every heading was changed or historically certified.",
+  "html_url": "https://github.com/icfmp/Bible-Resources/issues/604",
+  "state": "closed",
+  "state_reason": "completed",
+  "created_at": "2026-11-30T22:20:41Z",
+  "updated_at": "2026-12-01T16:11:45Z",
+  "closed_at": "2026-12-01T16:11:45Z",
+  "author": "icfmp",
+  "labels": [],
+  "comments": [
+    {
+      "id": 7293998960,
+      "html_url": "https://github.com/icfmp/Bible-Resources/issues/604#issuecomment-7293998960",
+      "body": "Final #587 comparison: 2Kgs.24 classic outline spells Jehoiachim but prose Jehoiachin; French Jojakin agrees with prose. Jer.22.10–19 classic outline names captivity of Jehoiakim and end of Jeconiah, yet corresponding prose names captive Shallum and death of Jehoiakim; French preserves inherited heading pending correction approval. Ezek.19.1–9 classic outline expressly names Jehoahaz and Jehoiakim, prose only generic kings; preserve historical identification until reviewed. No source modification.",
+      "created_at": "2026-11-30T22:33:18Z",
+      "updated_at": "2026-11-30T22:33:18Z",
+      "author": "icfmp"
+    },
+    {
+      "id": 7294809579,
+      "html_url": "https://github.com/icfmp/Bible-Resources/issues/604#issuecomment-7294809579",
+      "body": "Exact pinned classic and modern outlines confirmed: Jer.22.10–19 names Jehoiakim's captivity and Jeconiah's end, although classic exposition names captive Shallum and death of Jehoiakim; French original outline preserved pending explicit correction decision. Ezek.19's names are attested in classic outline, but generic prose does not establish a typo; retain inherited interpretation. Prior 2Kgs.24 French reconciliation unchanged. See #587 and https://github.com/icfmp/Bible-Resources/commit/bfd8ffa6d4c8fe6581c271f3df7b1b85cf60ef9c.",
+      "created_at": "2026-11-30T23:10:57Z",
+      "updated_at": "2026-11-30T23:10:57Z",
+      "author": "icfmp"
+    },
+    {
+      "id": 7302966016,
+      "html_url": "https://github.com/icfmp/Bible-Resources/issues/604#issuecomment-7302966016",
+      "body": "All three outline cases compared. R085 proposes internally supported Jehoiachin spelling in 2Kgs.24; Jer.22 outline conflict documented with proposed Shallum/Jehoiakim wording, not applied pending explicit approval. Ezek.19 historical identification retained (attested; no established typo). Full dispositions in https://github.com/icfmp/Bible-Resources/commit/d84eefdfe118c2bb48d067e9dbab11b813f0c7c8; new validation pending. No source master or release changed.",
+      "created_at": "2026-12-01T06:31:10Z",
+      "updated_at": "2026-12-01T06:31:10Z",
+      "author": "icfmp"
+    },
+    {
+      "id": 7302983750,
+      "html_url": "https://github.com/icfmp/Bible-Resources/issues/604#issuecomment-7302983750",
+      "body": "Cumulative validation of 85 exact candidate edits across 46 chapters passed in https://github.com/icfmp/Bible-Resources/actions/runs/46591017782. Receipt retained at https://github.com/icfmp/Bible-Resources/commit/0c8f63aa5761c196b0e88acf9d61ff643e146f7c. BRNP zero findings; all native source text/reference/note containment checks passed; no missing or extra verse addresses, unchanged section scopes and note identities. No independent review, GUI link certification, integration or publication claimed. R085 validated; Jer.22 proposed but not applied pending editorial approval; Ezek.19 retained.",
+      "created_at": "2026-12-01T06:32:06Z",
+      "updated_at": "2026-12-01T06:32:06Z",
+      "author": "icfmp"
+    },
+    {
+      "id": 7303359421,
+      "html_url": "https://github.com/icfmp/Bible-Resources/issues/604#issuecomment-7303359421",
+      "body": "Classic cleaned outline maintenance: #610, including 2 Kings 24, Jeremiah 22, Ezekiel 19 and the incomplete John 15 heading. Reuse the existing derivative dispositions and reversible evidence; unresolved cases remain unresolved.",
+      "created_at": "2026-12-01T06:51:19Z",
+      "updated_at": "2026-12-01T06:51:19Z",
+      "author": "icfmp"
+    },
+    {
+      "id": 7317173148,
+      "html_url": "https://github.com/icfmp/Bible-Resources/issues/604#issuecomment-7317173148",
+      "body": "Released in [HMCC Modern 1.1.0](https://github.com/icfmp/Bible-Resources/releases/tag/hmcc-modern-1.1.0) via #611 (main 1baa2600f637d852a24b7b8eed85d73267ebbe49). 1 exact reversible source edits assigned to this issue; cohort evidence: [4](https://github.com/icfmp/Bible-Resources/blob/1baa2600f637d852a24b7b8eed85d73267ebbe49/sources/cleaned/commentaries/en/hmcc-modern/editorial/evidence/modern-reconciliation/COHORT_004.json).\n\nR085 corrects Jehoiachin; Jeremiah 22 and Ezekiel 19 retained under the same accepted dispositions as the French edition. Further classic work tracked in #610.\n\n[Final live publication verification](https://github.com/icfmp/Bible-Resources/actions/runs/46686729215): 605 tests passed, official OSIS/BRNP and full native readback, public ZIP verified. Closing the accepted 1.1.0 reconciliation scope under the recorded owner authorization (https://github.com/icfmp/Bible-Resources/issues/596#issuecomment-7316733785). This does not claim independent exhaustive clause-by-clause collation or new historical witness certification. See #608–#610 for remaining classic investigations and #612 for actual packaged-reader click verification.",
+      "created_at": "2026-12-01T16:11:00Z",
+      "updated_at": "2026-12-01T16:11:00Z",
+      "author": "icfmp"
+    }
+  ],
+  "shared_central_tooling": false
+}

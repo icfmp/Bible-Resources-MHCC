@@ -1,0 +1,56 @@
+{
+  "number": 610,
+  "title": "[MHCC classic cleaned] Reconcile inherited chapter-outline names and incomplete heading",
+  "body": "## Scope\n`sources/cleaned/commentaries/en/mhcc-crosswire/mhcc.osis.xml` (published classic MHCC 1.0.0, Git blob `7ee8dc3fc0bb52dce4853e70170954a4fc4c8354`, SHA-256 `6e692fe887b0952bda540599b99c2c39d4b71a9f3d8e32a443db405bf53da52e`). This is the maintained, source-attested reconstructed cleaned OSIS, not the recovered original authoring OSIS. Preserve frozen historical releases and upstream stock archive.\n\nReuse [Modern source-context dispositions](https://github.com/icfmp/Bible-Resources/blob/d84eefdfe118c2bb48d067e9dbab11b813f0c7c8/sources/cleaned/commentaries/en/hmcc-modern/editorial/evidence/modern-reconciliation/REFERENCE_OUTLINE_DISPOSITIONS.json) from #604 and [historical worklist](https://github.com/icfmp/Bible-Resources/blob/main/sources/cleaned/commentaries/fr/hmcc-french/editorial/HISTORICAL_WITNESS_WORKLIST.json) from #587. Do not regenerate chapter outlines or replace Henry's historical interpretations with modern guesses.\n\n- [ ] 2Kgs.24.8–20 — classic outline `Jehoiachim captive in Babylon.` contradicts its own exposition naming Jehoiachin. The Modern candidate R085 proposes `Jehoiachin captive in Babylon.` and the French uses Jojakin. Verify actual classic exact anchor and backport the internally supported spelling with explicit erratum/provenance.\n- [ ] Jer.22.10–19 — classic outline names Jehoiakim's captivity and Jeconiah's end, while its exposition names captive Shallum and doomed Jehoiakim. Proposed corrected outline: `The captivity of Shallum, and the end of Jehoiakim.` Preserve original reading in evidence and obtain explicit editorial approval before changing; published French retains inherited outline, Modern candidate does not yet apply correction.\n- [ ] Ezek.19.1–9 — classic identifies Jehoahaz and Jehoiakim; source prose does not establish a typo. Retain the attested interpretation unless independent evidence justifies an erratum.\n- [ ] John.15 outline 18–25 — classic fragment `foretold.` remains incomplete in both derivatives. Retrieve exact missing heading from a reliable historical concise witness before restoring; do not generate a heading from the passage.\n\nKeep outline wording changes separate from biblical citation markup and chapter coverage. Link to #604/#601, and retain historical dossier identity for John.15.\n## Acceptance and propagation\n- Reuse the derivative evidence, not a new whole-corpus editorial audit. Authenticate actual current classic source and exact scoped occurrence before each change; distinguish already-corrected, confirmed markup defect, attested textual erratum, authorial interpretation and unresolved conjecture.\n- Keep historical readings and exact before/after reversible evidence, with original source provenance, editorial attribution and scope. No silent alteration; no per-edition renderer workaround.\n- Use existing classic reconstructed-OSIS/source-attested native rebuild and release checks, preserving original K/I/TOP entry ownership, section boundaries, native aliases and unrelated prose, links and notes. Update affected source/native proof and registry as appropriate. Validate official XSD/BRNP and full native corpus/readback; test representative actual reader passages, distinguish displayed links from activation. Do not treat modern container-chapter counts as classic native key counts.\n- Compare approved fixes with published CCMH 1.0.0 and HMCC Modern candidate: retain fixes already present, propagate only outstanding approved deltas, with exact source-version evidence. No automatic rewriting of derivatives or new full translation review. Update the linked Modern issues and #587 via traceable follow-up. Obtain explicit owner approval for substantive textual decisions and any new release; no publication authorized by this tracking issue.",
+  "html_url": "https://github.com/icfmp/Bible-Resources/issues/610",
+  "state": "closed",
+  "state_reason": "completed",
+  "created_at": "2026-12-01T06:50:56Z",
+  "updated_at": "2026-12-01T17:26:22Z",
+  "closed_at": "2026-12-01T17:26:22Z",
+  "author": "icfmp",
+  "labels": [],
+  "comments": [
+    {
+      "id": 7318380509,
+      "html_url": "https://github.com/icfmp/Bible-Resources/issues/610#issuecomment-7318380509",
+      "body": "C016 restores Jehoiachin; C027, C043, C046 and C057–C059 backport prior contextual outline wording and range corrections. Jeremiah 22 and Ezekiel 19 historical identifications remain as attested, and incomplete John 15 remains unchanged under the previously accepted provisional disposition; new secondary-witness proposals are not approved or applied. All candidate edits are reversible and scoped, native counts/aliases/ownership preserved, official XSD/BRNP zero findings: https://github.com/icfmp/Bible-Resources/actions/runs/46693267095. Evidence: https://github.com/icfmp/Bible-Resources/tree/feature/mhcc-classic-reconciliation/sources/cleaned/commentaries/en/mhcc-crosswire/editorial/evidence/classic-reconciliation. Keep open pending final release and explicit owner acceptance of the retained historical limits.",
+      "created_at": "2026-12-01T16:52:31Z",
+      "updated_at": "2026-12-01T16:52:31Z",
+      "author": "icfmp"
+    },
+    {
+      "id": 7318745598,
+      "html_url": "https://github.com/icfmp/Bible-Resources/issues/610#issuecomment-7318745598",
+      "body": "Owner release approval recorded in #608 (comment 7318599067). Canonical promotion d19cda0c6a67b6b53180f40fb68d364a76d5bc68 is in PR #613; architecture and immutable historical release checks passed. Full Validate run 46698614337 and independent Xiphos read-only run 46698830111 are pending. Keep this issue open until verified release and public catalogue, then close only the resolved carry-forward scope; record outstanding historical witness questions and manual Flatpak QA separately. No new historical certification or effective publication claimed.",
+      "created_at": "2026-12-01T17:05:47Z",
+      "updated_at": "2026-12-01T17:05:47Z",
+      "author": "icfmp"
+    },
+    {
+      "id": 7318818044,
+      "html_url": "https://github.com/icfmp/Bible-Resources/issues/610#issuecomment-7318818044",
+      "body": "Independent real Xiphos QA now passed 9/9 on the exact promoted candidate: https://github.com/icfmp/Bible-Resources/actions/runs/46698830111. Residual historical witness proposals and unverified manual GUI/Flatpak checks are preserved in successor #614, to be activated after verified 1.1.0 publication. Keep the current issue open until the release and live catalogue are verified. PR #613 is still gated by full Validate 46698614337.",
+      "created_at": "2026-12-01T17:08:25Z",
+      "updated_at": "2026-12-01T17:08:25Z",
+      "author": "icfmp"
+    },
+    {
+      "id": 7318975223,
+      "html_url": "https://github.com/icfmp/Bible-Resources/issues/610#issuecomment-7318975223",
+      "body": "Required CI passed: 605 tests, seven release plans and official OSIS/BRNP gate (zero MHCC findings). PR #613 merged at 3740be892e52bd285768d3f7ea9c885701e6853e. Canonical publication run https://github.com/icfmp/Bible-Resources/actions/runs/46700648520 is underway; verified public release/catalogue still pending. Historical witness and manual GUI follow-up remains in #614.",
+      "created_at": "2026-12-01T17:14:12Z",
+      "updated_at": "2026-12-01T17:14:12Z",
+      "author": "icfmp"
+    },
+    {
+      "id": 7319299110,
+      "html_url": "https://github.com/icfmp/Bible-Resources/issues/610#issuecomment-7319299110",
+      "body": "Reviewed outline/name corrections published; remaining historical interpretations and incomplete heading retained.\n\nPublication verified on protected main at 3740be892e52bd285768d3f7ea9c885701e6853e. [MHCC 1.1.0 release](https://github.com/icfmp/Bible-Resources/releases/tag/mhcc-1.1.0), exact ZIP 2,474,870 bytes, SHA-256 b00fa7aab49dba32797ceedd0c022e9aaf8000153e9252f18560f715419a16b5. [Publication workflow](https://github.com/icfmp/Bible-Resources/actions/runs/46700648520) passed 605 tests, verified release assets before Pages, and independently downloaded and checked the live HTTPS catalogue and whole ZIP hashes of all seven approved modules. Independent Xiphos/diatheke 9/9. Closing only the owner-approved, reconciled 1.1.0 scope; unresolved historical readings, secondary-witness proposals, manual Flatpak and GUI reference-click QA remain tracked in #614. No new historical certification or exhaustive GUI acceptance is claimed.",
+      "created_at": "2026-12-01T17:26:20Z",
+      "updated_at": "2026-12-01T17:26:20Z",
+      "author": "icfmp"
+    }
+  ],
+  "shared_central_tooling": false
+}

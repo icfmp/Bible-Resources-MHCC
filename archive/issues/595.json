@@ -1,0 +1,48 @@
+{
+  "number": 595,
+  "title": "[HMCC Modern] Review classic-source discrepancies in 2 Peter 2–Revelation 22",
+  "body": "Follow-up to #587 and the earlier discrepancy queues (#593, #594). The French final chapter cohort uses the frozen modern English edition as its base and compares it with the frozen classic edition. Review the English edition against the classic witness; do not silently change either frozen input.\n\nReview queue (representative restored or clarified passages, not an independently verified exhaustive diff):\n- 2 Peter 2–3: condemnation, divine judgment, repentance, holiness and growth in knowledge.\n- 1 John 1–5: effective and sufficient sacrifice, full forgiveness, regeneration and perseverance, Christ's offices, atoning love, blood and water, repentance; preserve the classic discussion of the Trinity and its textual-critical qualification without adding a biblical verse.\n- 2–3 John: historical designation Electa, Trinitarian greeting, love expressed in obedience, distinction between essential teaching and lesser differences, faithful service and spiritual prosperity.\n- Jude: preservation by grace, non-coercive defense of the faith, judgment, Enoch, resurrection and the Savior's joy. Preserve the conjectural nature of the Moses-body interpretation. Recheck the inherited unplaced Judges 1:17–23 link versus the corrected Jude section anchor (#559); the French display label is translated but the target is retained.\n- Revelation 1–17: Christ's deity, satisfaction of justice, eternal judgment, imputed righteousness, evidence rather than merit of works, grace necessary for repentance, preservation of believers; retain Henry's historically situated readings of the 1,260 years, Rome, the Ottoman power and the millennium, without presenting these as settled identifications or judgments about contemporary individuals. The number 666 remains a mystery.\n- Revelation 18–22: effective calling, worldly sorrow and final judgment, justification and sanctification, unity of the Godhead, resurrection and works as evidence of underlying principles, free invitation, the Spirit proceeding from Father and Son, final doxology.\n\nFrench manuscript reconstruction retained modern markup and reference targets. Restorations were inserted into existing text nodes. Final independent editorial comparison, typography at inline boundaries, semantic alignment, source reference inventory and full-corpus technical validation remain pending. Resolve or document each discrepancy before release; do not modify the frozen witnesses.",
+  "html_url": "https://github.com/icfmp/Bible-Resources/issues/595",
+  "state": "closed",
+  "state_reason": "completed",
+  "created_at": "2026-11-27T14:17:18Z",
+  "updated_at": "2026-12-01T16:10:27Z",
+  "closed_at": "2026-12-01T16:10:27Z",
+  "author": "icfmp",
+  "labels": [],
+  "comments": [
+    {
+      "id": 7293997706,
+      "html_url": "https://github.com/icfmp/Bible-Resources/issues/595#issuecomment-7293997706",
+      "body": "Targeted #587 evidence: 2Pet.2.1–9 fire/water destroys enemies who are never safe, and God commands deliverance of righteous; 2Pet.3.1–4 explicit refusal to believe Christ will come; Rev.6.1–8 religious knowledge sustains souls to eternal life and is invited to be bought. French retains these classic nuances.",
+      "created_at": "2026-11-30T22:33:14Z",
+      "updated_at": "2026-11-30T22:33:14Z",
+      "author": "icfmp"
+    },
+    {
+      "id": 7303138449,
+      "html_url": "https://github.com/icfmp/Bible-Resources/issues/595#issuecomment-7303138449",
+      "body": "Four targeted revisions addressing exact follow-up examples 2 Pet 2–3 and Rev 6.\n\nCohort 006: https://github.com/icfmp/Bible-Resources/commit/4043db0a93a5a85723d52aad8bff4a39977857bd. Cumulative validation pending https://github.com/icfmp/Bible-Resources/actions/runs/46592167748. Partial review, not exhaustive issue completion; no English published master or CCMH change.",
+      "created_at": "2026-12-01T06:40:19Z",
+      "updated_at": "2026-12-01T06:40:19Z",
+      "author": "icfmp"
+    },
+    {
+      "id": 7305025636,
+      "html_url": "https://github.com/icfmp/Bible-Resources/issues/595#issuecomment-7305025636",
+      "body": "Cohort 016: all 32 chapters of the targeted queue compared in one cohort. 28 new source-bound meaning edits, bringing #595 to 32 candidate edits including R154–157, and cumulative total to 571 (543 technically validated in cohort 015, 28 pending). All new anchors and classic evidence verified in packets; markup preserved; no skipped candidates. Nine chapters of Revelation required no new candidate edit in this targeted pass. The Trinity textual-critical qualification, historical readings and uncertainty of 666 retained; Jude conjecture remains attributed to Henry. Jude's classic packet places Judg.1.17-Judg.1.23 at the end of the preceding exposition as a transition to verses 17–23; modern packet has corrected Jude.1.17-Jude.1.23. Retain the current target; original native confirmation remains pending. Commit https://github.com/icfmp/Bible-Resources/commit/5f859ea56fdd529d06ad63796616a0b3b8f6af65; cumulative CI https://github.com/icfmp/Bible-Resources/actions/runs/46604880589. Targeted review complete; independent collation and native reference review remain open; no publication.",
+      "created_at": "2026-12-01T08:13:00Z",
+      "updated_at": "2026-12-01T08:13:00Z",
+      "author": "icfmp"
+    },
+    {
+      "id": 7317146964,
+      "html_url": "https://github.com/icfmp/Bible-Resources/issues/595#issuecomment-7317146964",
+      "body": "Released in [HMCC Modern 1.1.0](https://github.com/icfmp/Bible-Resources/releases/tag/hmcc-modern-1.1.0) via #611 (main 1baa2600f637d852a24b7b8eed85d73267ebbe49). 32 exact reversible source edits assigned to this issue; cohort evidence: [6](https://github.com/icfmp/Bible-Resources/blob/1baa2600f637d852a24b7b8eed85d73267ebbe49/sources/cleaned/commentaries/en/hmcc-modern/editorial/evidence/modern-reconciliation/COHORT_006.json), [16](https://github.com/icfmp/Bible-Resources/blob/1baa2600f637d852a24b7b8eed85d73267ebbe49/sources/cleaned/commentaries/en/hmcc-modern/editorial/evidence/modern-reconciliation/COHORT_016.json).\n\nTargeted review of all 32 chapters. Jude transition target retained; historical uncertainty and source/native-placement follow-up in #608.\n\n[Final live publication verification](https://github.com/icfmp/Bible-Resources/actions/runs/46686729215): 605 tests passed, official OSIS/BRNP and full native readback, public ZIP verified. Closing the accepted 1.1.0 reconciliation scope under the recorded owner authorization (https://github.com/icfmp/Bible-Resources/issues/596#issuecomment-7316733785). This does not claim independent exhaustive clause-by-clause collation or new historical witness certification. See #608–#610 for remaining classic investigations and #612 for actual packaged-reader click verification.",
+      "created_at": "2026-12-01T16:10:04Z",
+      "updated_at": "2026-12-01T16:10:04Z",
+      "author": "icfmp"
+    }
+  ],
+  "shared_central_tooling": false
+}

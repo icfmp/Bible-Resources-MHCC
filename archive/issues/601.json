@@ -1,0 +1,48 @@
+{
+  "number": 601,
+  "title": "[HMCC Modern QA] Reconcile inherited biblical references and editorial anchors",
+  "body": "## Goal\n\nParent tracking issue for the 21 reference/outline follow-ups identified during the French semantic reference audit (#587). Track execution in the dedicated issues below; their checklists are authoritative. Related maintenance audit: #559.\n\n## Execution issues\n\n- [x] #602 — Incomplete or missing biblical reference links (8 cases).\n- [x] #603 — Inherited reference associations and editorial note placement (10 cases, including cross-reference to the existing #598 correction).\n- [x] #604 — Historical names and scope in chapter outlines (3 cases).\n\n## Evidence\n\n- Frozen English source baseline: `c157b1db2b2b1457c76aa6fdfab0c0df80eca9fa`.\n- Classic MHCC 1.0.0 blob: `7ee8dc3fc0bb52dce4853e70170954a4fc4c8354`.\n- HMCC Modern 1.0.0 blob: `5a060fe516d9715e868f27e315be3981ac6eb215`.\n- [Completed reference occurrence and semantic review inventory](https://github.com/icfmp/Bible-Resources/blob/2865c0786962a514c668aee85e498af146592119/sources/cleaned/commentaries/fr/hmcc-french/editorial/REFERENCE_OCCURRENCE_INVENTORY.json).\n- [Review checkpoint on #587](https://github.com/icfmp/Bible-Resources/issues/587#issuecomment-7293519256).\n- [Residual reconciliation ledger](https://github.com/icfmp/Bible-Resources/blob/6bc1529189af8bac8a7e85114cac533c0c17b143/sources/cleaned/commentaries/fr/hmcc-french/editorial/RECONCILIATION_QUEUE.json).\n\n## Completion\n\nClose only once all three execution issues have recorded a disposition for each case and linked appropriate corrections, validation evidence or explicit unresolved historical-witness dependencies. Propagate approved corrections to #587 and future translations. Keep theological wording work in its separate queues (#596, #600 and related issues). No publication without explicit owner approval.",
+  "html_url": "https://github.com/icfmp/Bible-Resources/issues/601",
+  "state": "closed",
+  "state_reason": "completed",
+  "created_at": "2026-11-30T22:20:05Z",
+  "updated_at": "2026-12-01T16:11:54Z",
+  "closed_at": "2026-12-01T16:11:53Z",
+  "author": "icfmp",
+  "labels": [],
+  "comments": [
+    {
+      "id": 7302966747,
+      "html_url": "https://github.com/icfmp/Bible-Resources/issues/601#issuecomment-7302966747",
+      "body": "#602 eight link completions implemented and technically verified; #603 and #604 now have all 13 case dispositions and two new source-bound candidate edits, plus shared #598 restoration. See https://github.com/icfmp/Bible-Resources/commit/d84eefdfe118c2bb48d067e9dbab11b813f0c7c8. Three contextual witness dependencies and explicit outline/placement decisions remain; no silent relocation or target guess. Parent stays open through integration.",
+      "created_at": "2026-12-01T06:31:12Z",
+      "updated_at": "2026-12-01T06:31:12Z",
+      "author": "icfmp"
+    },
+    {
+      "id": 7302984424,
+      "html_url": "https://github.com/icfmp/Bible-Resources/issues/601#issuecomment-7302984424",
+      "body": "Cumulative validation of 85 exact candidate edits across 46 chapters passed in https://github.com/icfmp/Bible-Resources/actions/runs/46591017782. Receipt retained at https://github.com/icfmp/Bible-Resources/commit/0c8f63aa5761c196b0e88acf9d61ff643e146f7c. BRNP zero findings; all native source text/reference/note containment checks passed; no missing or extra verse addresses, unchanged section scopes and note identities. No independent review, GUI link certification, integration or publication claimed. All 21 child cases now have recorded dispositions; unresolved historical and editorial scope issues remain.",
+      "created_at": "2026-12-01T06:32:08Z",
+      "updated_at": "2026-12-01T06:32:08Z",
+      "author": "icfmp"
+    },
+    {
+      "id": 7303360076,
+      "html_url": "https://github.com/icfmp/Bible-Resources/issues/601#issuecomment-7303360076",
+      "body": "Classic-source maintenance split into #608 (references), #609 (historical prose), #610 (outlines). Existing derivative work remains authoritative evidence for backporting confirmed changes; retain Modern-only corrections in child issues and track cross-edition propagation without duplicating corrections.",
+      "created_at": "2026-12-01T06:51:21Z",
+      "updated_at": "2026-12-01T06:51:21Z",
+      "author": "icfmp"
+    },
+    {
+      "id": 7317196834,
+      "html_url": "https://github.com/icfmp/Bible-Resources/issues/601#issuecomment-7317196834",
+      "body": "All three Modern execution issues #602, #603 and #604 are closed with individual occurrence dispositions, exact source evidence and the published 1.1.0 verification. Remaining classic-source investigations are explicitly tracked in #608–#610 and reader link activation in #612. The accepted 1.1.0 scope is complete; no new historical witness certification is claimed. Release: https://github.com/icfmp/Bible-Resources/releases/tag/hmcc-modern-1.1.0; PR #611; live verification https://github.com/icfmp/Bible-Resources/actions/runs/46686729215. French edition #587 is already published and closed; its source and payload remain unchanged.",
+      "created_at": "2026-12-01T16:11:51Z",
+      "updated_at": "2026-12-01T16:11:51Z",
+      "author": "icfmp"
+    }
+  ],
+  "shared_central_tooling": false
+}

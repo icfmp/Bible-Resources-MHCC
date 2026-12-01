@@ -1,0 +1,120 @@
+{
+  "number": 559,
+  "title": "[HMCC Modern QA] Reaudit published modern derivative and reconcile current classic MHCC",
+  "body": "Owner requested next maintenance audit after MHC and MHCC 1.0.0. Preserve modern-English editorial identity and all approved distinctions. First authenticate public 0.1.0 ZIP, exact approved OSIS and full native readback/recompile; report BRNP and official XSD separately. Reconcile original 0.1.1 source witness against classic 1.0.0, especially the independently attested Genesis 5:25–32 lacuna; distinguish editorial modernization from actual omissions. Verify scope, references, chapter-only entries, Numbers 29:1 note click, archived 1,189 manuscripts and real readers. No silent prose changes, no automatic rename/1.0 or publication until reviewed.",
+  "html_url": "https://github.com/icfmp/Bible-Resources/issues/559",
+  "state": "closed",
+  "state_reason": "completed",
+  "created_at": "2026-11-24T19:15:47Z",
+  "updated_at": "2026-11-24T20:40:15Z",
+  "closed_at": "2026-11-24T20:40:15Z",
+  "author": "icfmp",
+  "labels": [],
+  "comments": [
+    {
+      "id": 7142511480,
+      "html_url": "https://github.com/icfmp/Bible-Resources/issues/559#issuecomment-7142511480",
+      "body": "Read-only audit run 45472804838 succeeded. Exact public ZIP and recovered OSIS authenticated; all 30,049 native slots and adjacent links recompile identically, 28,792 K, 1,255 I, two opaque TOP. All 1,189 annotated chapters; no missing classical K slots. Genesis 5:25–32 restoration already present both in archived manuscript and actual public raw entry. BRNP v0.3 one UNREVIEWED_ELEMENT language; XSD one content/order error, requires exact diagnosis. Pending chapter-only shared-key identity, source-to-native annotation/reference parity, manuscript census and semantic audit, actual note-click reader QA.",
+      "created_at": "2026-11-24T19:44:00Z",
+      "updated_at": "2026-11-24T19:44:00Z",
+      "author": "icfmp"
+    },
+    {
+      "id": 7142669606,
+      "html_url": "https://github.com/icfmp/Bible-Resources/issues/559#issuecomment-7142669606",
+      "body": "Header-only trial 45474164267 passed: official XSD, zero BRNP findings, 46 tests, unchanged diagnostic categories on all four other resources. Reorder description before identifier/language, reversible, candidate 784dadcb4800c7e8d0fede02aa6116ee55d4f835b25168c4b3ba3ff530e1fb38. Exact all-native frames and link topology equal, 30,049 entries, native SHA 7810173dfad96c3284925187b08eb283a9ea5f4cfb9ad445d00cae7d4bf71f27. Genesis restoration already present, 50 intentional chapter addresses fully verified. No publication yet.",
+      "created_at": "2026-11-24T19:50:44Z",
+      "updated_at": "2026-11-24T19:50:44Z",
+      "author": "icfmp"
+    },
+    {
+      "id": 7143021857,
+      "html_url": "https://github.com/icfmp/Bible-Resources/issues/559#issuecomment-7143021857",
+      "body": "Final candidate reader/reference evidence preserved on the draft branch in commit bf7fdddc85a60201b9b5c5da8a7caa1d61b8b988. Run [45476053874](https://github.com/icfmp/Bible-Resources/actions/runs/45476053874): 4,049/4,049 normalized word-stream matches, no unresolved first-address scope or missing source reference occurrences, 15 approved cases / 28 destinations present, 9/9 actual Xiphos GUI passage comparisons and diatheke queries. Native ordered raw SHA unchanged. The actual note click and Android GUI are not proven; normalized text screen is not full markup/semantic collation. Two one-shot workflows now fail because integration is already complete; three other runs fail on stale generated tool inventory. Retire one-shot workflows, regenerate canonical registry, rerun validation, and complete remaining reader/editorial/authorization gates before merging or publishing. No prose or release modified in this follow-up.",
+      "created_at": "2026-11-24T20:05:13Z",
+      "updated_at": "2026-11-24T20:05:13Z",
+      "author": "icfmp"
+    },
+    {
+      "id": 7143057202,
+      "html_url": "https://github.com/icfmp/Bible-Resources/issues/559#issuecomment-7143057202",
+      "body": "Maintenance continuation: retired the completed temporary integration and historical audit workflows (29d7e4c, 5de7d04). Updated the two generated registry files by reconciling only the changed static workflow caller paths against the checked-in generator's matching rules (b6b6038, 75b2fce); canonical CI equality check is required before declaring this regenerated output valid. Latest full validation [45477247192](https://github.com/icfmp/Bible-Resources/actions/runs/45477247192), registry [45477247080](https://github.com/icfmp/Bible-Resources/actions/runs/45477247080). Draft PR title and checklist updated to reflect the actual 1.0.0 candidate. Remaining reader workflow retained for further QA; note click and Android GUI remain unverified. No source or package changes, no publication.",
+      "created_at": "2026-11-24T20:06:45Z",
+      "updated_at": "2026-11-24T20:06:45Z",
+      "author": "icfmp"
+    },
+    {
+      "id": 7143092253,
+      "html_url": "https://github.com/icfmp/Bible-Resources/issues/559#issuecomment-7143092253",
+      "body": "Independent-reader continuation: commit 396704c07da26dcf1e12b775e7c1b6d295992dae adds a temporary second job to the existing reader workflow. It reuses the exact previously reviewed Java test from PR #216 and AndBible stable JSword commit 6ebd10a005fa7761e611c048ececea1430e22546, verifies all seven candidate payload hashes and the OSIS source pin, and probes nine real passages, including chapter-wide scopes and Numbers 29:1. This is engine-only compatibility, not Android GUI or actual note-click proof. No module data, manuscript, release or public catalogue changed.",
+      "created_at": "2026-11-24T20:08:14Z",
+      "updated_at": "2026-11-24T20:08:14Z",
+      "author": "icfmp"
+    },
+    {
+      "id": 7143152535,
+      "html_url": "https://github.com/icfmp/Bible-Resources/issues/559#issuecomment-7143152535",
+      "body": "Reader run [45477578247](https://github.com/icfmp/Bible-Resources/actions/runs/45477578247): Xiphos/diatheke and full source-native word/reference screen passed again; JSword candidate seven-file authentication passed, but Java probe failed with one JUnit failure (initialization likely). The reused Java probe's strict reference regex does not accept `1 Samuel 25:39` with a space after the numeral; corrected to `1Sam 25:39` in 0570c80 and added bounded allowlisted assertion diagnostics. This is a harness correction, not a confirmed module incompatibility or fix. Await exact-head CI before acceptance. No source or module changes.",
+      "created_at": "2026-11-24T20:10:48Z",
+      "updated_at": "2026-11-24T20:10:48Z",
+      "author": "icfmp"
+    },
+    {
+      "id": 7143233375,
+      "html_url": "https://github.com/icfmp/Bible-Resources/issues/559#issuecomment-7143233375",
+      "body": "Full Validate [45478038997](https://github.com/icfmp/Bible-Resources/actions/runs/45478038997) passed on 0570c80: 534/534 tests, source checks, build, SWORD smoke, catalogue/release plan coverage; architecture, registry, BRNP and Xiphos also green. Independent JSword second attempt returned no JUnit XML, so it is not a demonstrated reader failure. Commit 32b5609 adds bounded infrastructure diagnostics and one retry only when no test result exists; an actual failed assertion is never retried. Prior 0.1.0 release notes expressly preserve the owner's manual Numbers 29:1 note-click follow-up; all six data binaries remain identical. No module/source or public release changed.",
+      "created_at": "2026-11-24T20:14:16Z",
+      "updated_at": "2026-11-24T20:14:16Z",
+      "author": "icfmp"
+    },
+    {
+      "id": 7143323428,
+      "html_url": "https://github.com/icfmp/Bible-Resources/issues/559#issuecomment-7143323428",
+      "body": "Independent JSword engine PASS: [job 138745545112](https://github.com/icfmp/Bible-Resources/actions/runs/45478655325/job/138745545112), 3/3 tests over nine real candidate passages, all seven payload members authenticated. The same workflow's repeat Xiphos GUI failed on focus/clipboard automation (0/9); previous four successful 9/9 runs and unchanged native hash remain documented, as does the failure. Source-native screening and diatheke completed before the failed GUI assertion. Full Validate repeated successfully. Durable JSword/reader receipt: 04893e1; retired final temporary reader workflow: bdb0323; registry reconciled: eb554d3. Final-head CI pending. Android GUI and actual note click not certified; previous owner-approved manual note-click follow-up remains recorded. No public release or text/data changes. PR #560 checklist updated; final owner release authorization remains pending.",
+      "created_at": "2026-11-24T20:17:49Z",
+      "updated_at": "2026-11-24T20:17:49Z",
+      "author": "icfmp"
+    },
+    {
+      "id": 7143399995,
+      "html_url": "https://github.com/icfmp/Bible-Resources/issues/559#issuecomment-7143399995",
+      "body": "Final post-cleanup head eb554d3e4fe5c648c0af27128532744087cf12fe: all five remaining workflows succeeded (Validate 45479273812, registry 45479273869, architecture 45479273813, BRNP 45479273960, LSG regression 45479273886). Candidate technical maintenance complete; PR #560 is mergeable and remains draft pending explicit owner publication authorization and acceptance of the documented manual note-click/Android GUI limitations. No further technical audits planned unless a new defect is reported. The exact proposed release is HMCCModern 1.0.0, SHA-256 3cf8833115fe38825ec4cb3db6d231ac30493af0f0f6249bc143a7eb0c4ff0cc, 2771776 bytes. No publication performed.",
+      "created_at": "2026-11-24T20:20:41Z",
+      "updated_at": "2026-11-24T20:20:41Z",
+      "author": "icfmp"
+    },
+    {
+      "id": 7143486405,
+      "html_url": "https://github.com/icfmp/Bible-Resources/issues/559#issuecomment-7143486405",
+      "body": "Publication decision — 2026-11-24: after the final all-green technical report, the project owner instructed the assistant to continue in direct response to the explicit question whether to merge PR #560 and publish 1.0.0. Interpreted in that context as authorization to proceed with the documented candidate: Matthew Henry's Modern Concise Commentary, HMCCModern 1.0.0, SHA-256 3cf8833115fe38825ec4cb3db6d231ac30493af0f0f6249bc143a7eb0c4ff0cc, 2,771,776 bytes. The previous manual Xiphos note-click follow-up and uncertified Android GUI remain disclosed. No new semantic collation claimed. This is a record of the chat instruction, not a separate GitHub review authored by the owner. Publication itself remains to be verified.",
+      "created_at": "2026-11-24T20:23:57Z",
+      "updated_at": "2026-11-24T20:23:57Z",
+      "author": "icfmp"
+    },
+    {
+      "id": 7143700224,
+      "html_url": "https://github.com/icfmp/Bible-Resources/issues/559#issuecomment-7143700224",
+      "body": "PR #560 squash-merged after all five final checks passed, at 33c0510dc050c4958b3f52926dd1a638b06ce321. The official main-branch Pages workflow is the sole publisher; release asset creation and live public catalogue verification are not yet confirmed. Keep this issue open until both checks can be verified. No manual publishing or overwrite of historical release attempted.",
+      "created_at": "2026-11-24T20:32:21Z",
+      "updated_at": "2026-11-24T20:32:21Z",
+      "author": "icfmp"
+    },
+    {
+      "id": 7143822786,
+      "html_url": "https://github.com/icfmp/Bible-Resources/issues/559#issuecomment-7143822786",
+      "body": "GitHub Release hmcc-modern-1.0.0 is public (published 2026-11-24T20:33:16Z); asset HMCCModern-1.0.0.zip is 2,771,776 bytes, SHA-256 3cf8833115fe38825ec4cb3db6d231ac30493af0f0f6249bc143a7eb0c4ff0cc, independently downloaded and verified by official publisher run 45481812978. Main validation passed. Pages deploy step failed with 'Deployment failed, try again later', skipping live verification. Retried failed job on the same run. Keep issue open until live catalogue and all ZIP checks pass; no source changes or release replacement.",
+      "created_at": "2026-11-24T20:37:04Z",
+      "updated_at": "2026-11-24T20:37:04Z",
+      "author": "icfmp"
+    },
+    {
+      "id": 7143897149,
+      "html_url": "https://github.com/icfmp/Bible-Resources/issues/559#issuecomment-7143897149",
+      "body": "FINAL PUBLIC DELIVERY VERIFIED: retry of the official publisher run 45481812978 completed successfully. Job 138759672359 downloaded and verified all five immutable release assets, deployed Pages, then independently verified the live HTTPS catalogue and entire downloaded ZIP SHA-256 for BRJND2024, HMCCModern, BRLSG1910, MHC and MHCC. HMCCModern 1.0.0 public release and catalogue are confirmed. Reader limitations remain documented. This maintenance issue is complete.",
+      "created_at": "2026-11-24T20:40:11Z",
+      "updated_at": "2026-11-24T20:40:11Z",
+      "author": "icfmp"
+    }
+  ],
+  "shared_central_tooling": false
+}

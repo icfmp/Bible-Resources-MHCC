@@ -1,0 +1,48 @@
+{
+  "number": 593,
+  "title": "HMCC Modern: review classic meaning losses in Acts 20–Galatians 6",
+  "body": "Follow-up to #587 and #592. The French cohort was translated from the pinned modern witness and compared with the classic MHCC. Review the following locations against the classic witness; this queue includes both restored nuances and points to verify, not a claim that every item is absent from Modern.\n\n- Acts 20–28: blood of God (20:28); apostolic fallibility and accommodation (21:19–26); effectual election, baptism sealing pardon and lawful avoidance of needless suffering (22); divine providence through ordinary means (23); judgment, righteousness and eternal consequences (24–26); ordained ends and means, warning against presumption (27); historical attribution of Hebrews to Paul (28), retained as the author's opinion.\n- Romans 1–8: effectual calling and free grace; repentance and inward baptism; justification by faith as instrument of union, not meritorious work; resurrection as acquittal; Adam's solidarity and eternal condemnation; distinction between sin's dominion and remaining corruption; regenerate conflict in Romans 7; effectual calling, assurance and testimony of the Spirit in Romans 8.\n- Romans 9–16: sovereign distinguishing grace and human responsibility; imputed righteousness and sanctifying faith; election not based on foreseen works; faith alone and restoration of Israel in Christ; conscience governed by Scripture; Christ as mediator of prayers and praises.\n- 1 Corinthians 1–16: sovereign grace, Christ's deity, Spirit's deity and distinct personality; foundation and atonement; church discipline; deliberate unrepented sin; inseparability of justification and sanctification; historical positions on marriage and worship; support of ministers; communion and idolatry; 11:2–16 historical interpretation of gender and angels, communion of both kinds and temporal judgment; 12–14 distinction of gifts and saving grace, love and intelligible worship; resurrection and justification (15); grace and anathema (16).\n- 2 Corinthians 1–13: Spirit's pledge, triumph in Christ, loving discipline; law and gospel, spiritual and eternal life; willful blindness; reconciliation and Christ made a sin offering; separation from wicked associations; repentance and atonement; voluntary charity and preservation of property; conscience before God, no force; tests of false systems (11); God's overruling of Satan's messenger (12); divine power and benefits purchased by free grace (13).\n- Galatians 1–6: Christ's sole righteousness and the moral law as rule of life; apostolic equality and public rebuke; justification excluding moral and ceremonial merit; Christ bearing the curse without separation from God; law as schoolmaster; adoption and two covenants, allegory as explanation rather than proof; Gal 5:13–15 classic warning concerning withdrawal of grace and Spirit, and 5:16–26 covenant of works and sin's non-dominion; Gal 6:1–5 spiritual deadness, no human ransom; 6:6–11 perseverance; 6:12–18 new creation and Scripture as rule.\n\nSource anomalies / independent checks:\n- Galatians: the substantial classic book introduction (including the Luther quotation) is not in the modern chapter packet. Verify book-level/native sources before deciding whether and how to restore; do not silently insert into chapter XML.\n- Romans 5:1–5: classic reading 'upheld by the power of the enemy' appears anomalous; modern reading retained pending verification against original editions.\n- Romans 13:1–7: classic reference fragments include 1 Tim 2:1 and 2 Cor 2:2; modern reference retained as supplied. Verify native witness.\n- 2 Corinthians 11: overlapping outline ranges 1–14 and 5–15 preserved, not silently corrected.\n- Inspect fragmented reference labels in 1 Corinthians 13, 15, 16 against original/native sources; preserve existing reference targets.\n\nAcceptance: compare each point with the pinned classic and modern witnesses; identify actual differences and editorial decisions; preserve OSIS structure and references. Do not edit frozen English releases as part of the French translation. Independent editorial and global validation remain pending.",
+  "html_url": "https://github.com/icfmp/Bible-Resources/issues/593",
+  "state": "closed",
+  "state_reason": "completed",
+  "created_at": "2026-11-27T08:55:07Z",
+  "updated_at": "2026-12-01T16:10:22Z",
+  "closed_at": "2026-12-01T16:10:22Z",
+  "author": "icfmp",
+  "labels": [],
+  "comments": [
+    {
+      "id": 7293996541,
+      "html_url": "https://github.com/icfmp/Bible-Resources/issues/593#issuecomment-7293996541",
+      "body": "Targeted #587 evidence: Rom.4.23–25 our debt/our acquittance; Rom.8.1–9 live in pleasure, without added only; Rom.11.33–36 divine counsels plural and complete; 1Cor.12.12–26 baptism called washing of regeneration but Spirit alone makes members; Gal.5.16–26 indicative sin does not reign so that believers obey it (French restored qualification in 388d560). Review the exact pinned witnesses before updating Modern.",
+      "created_at": "2026-11-30T22:33:11Z",
+      "updated_at": "2026-11-30T22:33:11Z",
+      "author": "icfmp"
+    },
+    {
+      "id": 7303137245,
+      "html_url": "https://github.com/icfmp/Bible-Resources/issues/593#issuecomment-7303137245",
+      "body": "Six targeted revisions addressing exact follow-up examples Rom 4, 8, 11; 1 Cor 12; Gal 5.\n\nCohort 006: https://github.com/icfmp/Bible-Resources/commit/4043db0a93a5a85723d52aad8bff4a39977857bd. Cumulative validation pending https://github.com/icfmp/Bible-Resources/actions/runs/46592167748. Partial review, not exhaustive issue completion; no English published master or CCMH change.",
+      "created_at": "2026-12-01T06:40:15Z",
+      "updated_at": "2026-12-01T06:40:15Z",
+      "author": "icfmp"
+    },
+    {
+      "id": 7304125528,
+      "html_url": "https://github.com/icfmp/Bible-Resources/issues/593#issuecomment-7304125528",
+      "body": "Cohorts 010 and 011 add 40 and 28 targeted source-bound revisions respectively, covering Acts 20–28, Romans, Galatians and both Corinthian epistles. Every proposed edit has exact before/after anchors, classic witness and rationale; review inventories distinguish retained readings and remaining work. Cohort 010 passed after correcting two incomplete inline XML anchors: https://github.com/icfmp/Bible-Resources/actions/runs/46598344243 (346 total edits, 154 changed chapters, 28,792 native verse keys, 4,049 sections, 1,250 intro/outline blocks, zero BRNP findings). Cohort 011 commit https://github.com/icfmp/Bible-Resources/commit/5081a3bafe5cee52f2cf3b6842913f1f4ad4e098 records the new 28 edits and prior successful receipt. Total candidate 374 edits; cumulative verification https://github.com/icfmp/Bible-Resources/actions/runs/46598758458 underway. All broad book groups in #593 have received targeted comparison, but detailed remaining clauses and fragmented reference labels still need review; no exhaustive editorial certification. Historical classic corruption is not conjecturally repaired. No published master or French release changed.",
+      "created_at": "2026-12-01T07:29:47Z",
+      "updated_at": "2026-12-01T07:29:47Z",
+      "author": "icfmp"
+    },
+    {
+      "id": 7317144686,
+      "html_url": "https://github.com/icfmp/Bible-Resources/issues/593#issuecomment-7317144686",
+      "body": "Released in [HMCC Modern 1.1.0](https://github.com/icfmp/Bible-Resources/releases/tag/hmcc-modern-1.1.0) via #611 (main 1baa2600f637d852a24b7b8eed85d73267ebbe49). 74 exact reversible source edits assigned to this issue; cohort evidence: [6](https://github.com/icfmp/Bible-Resources/blob/1baa2600f637d852a24b7b8eed85d73267ebbe49/sources/cleaned/commentaries/en/hmcc-modern/editorial/evidence/modern-reconciliation/COHORT_006.json), [10](https://github.com/icfmp/Bible-Resources/blob/1baa2600f637d852a24b7b8eed85d73267ebbe49/sources/cleaned/commentaries/en/hmcc-modern/editorial/evidence/modern-reconciliation/COHORT_010.json), [11](https://github.com/icfmp/Bible-Resources/blob/1baa2600f637d852a24b7b8eed85d73267ebbe49/sources/cleaned/commentaries/en/hmcc-modern/editorial/evidence/modern-reconciliation/COHORT_011.json).\n\nTargeted review of Acts 20–Galatians 6; Galatians introduction restored under #597. Roman 5 historical reading remains provisional under #609; reference-source investigations under #608.\n\n[Final live publication verification](https://github.com/icfmp/Bible-Resources/actions/runs/46686729215): 605 tests passed, official OSIS/BRNP and full native readback, public ZIP verified. Closing the accepted 1.1.0 reconciliation scope under the recorded owner authorization (https://github.com/icfmp/Bible-Resources/issues/596#issuecomment-7316733785). This does not claim independent exhaustive clause-by-clause collation or new historical witness certification. See #608–#610 for remaining classic investigations and #612 for actual packaged-reader click verification.",
+      "created_at": "2026-12-01T16:09:59Z",
+      "updated_at": "2026-12-01T16:09:59Z",
+      "author": "icfmp"
+    }
+  ],
+  "shared_central_tooling": false
+}

@@ -1,0 +1,32 @@
+{
+  "number": 590,
+  "title": "HMCC Modern: review classic meaning losses in Luke 8–10",
+  "body": "Follow-up to #587 and #589. Review against frozen classic MHCC 1.0.0: Luke 8:4–21 (perpetual debt to free grace, encouragement to doers), 22–40 (calm at departure, wrath, bonds of love, miracle of mercy and eternal ruin), 41–56 (saving faith actually saved the woman, perfect faith excludes fear, newborn desire for spiritual food); Luke 9:43–50 (the Twelve's exceptional grounds for silencing outsiders, not merely expecting affiliation), 51–56 (enmity to the word and worship of God), 57–62 (explicit call, rashness, repayment to parents and consequence of failure to continue); Luke 10:25–37 (taking God's name in vain, love of God our Savior, refusal of dealings with Samaritans), 38–42 (affirmation of Martha's ordinary faithful conduct, Christ's declaration of the good portion). French rendering restores these nuances; English corrections require separate review. Do not edit frozen source files.",
+  "html_url": "https://github.com/icfmp/Bible-Resources/issues/590",
+  "state": "closed",
+  "state_reason": "completed",
+  "created_at": "2026-11-26T22:25:17Z",
+  "updated_at": "2026-12-01T16:10:14Z",
+  "closed_at": "2026-12-01T16:10:14Z",
+  "author": "icfmp",
+  "labels": [],
+  "comments": [
+    {
+      "id": 7302964772,
+      "html_url": "https://github.com/icfmp/Bible-Resources/issues/590#issuecomment-7302964772",
+      "body": "All listed Luke 8–10 points compared directly; 21 targeted English revisions restore classic sense and force.\n\nExact source-bound candidate cohort https://github.com/icfmp/Bible-Resources/commit/8cea524f55055389f4839bbe9daab7836075f3e7. Full cumulative validation succeeded: https://github.com/icfmp/Bible-Resources/actions/runs/46590678128; 83 reversible edits in 45 chapters; both pinned masters verified; BRNP zero findings; 28,792 native verse addresses, all 4,049 sections and 1,250 introduction/outline blocks pass source text/reference/note containment; original note identities and annotation scopes unchanged. Receipt in https://github.com/icfmp/Bible-Resources/commit/d84eefdfe118c2bb48d067e9dbab11b813f0c7c8. Same-editor review, no independent certification, GUI click verification or release. Keep open until reviewed integration.",
+      "created_at": "2026-12-01T06:31:06Z",
+      "updated_at": "2026-12-01T06:31:06Z",
+      "author": "icfmp"
+    },
+    {
+      "id": 7317141341,
+      "html_url": "https://github.com/icfmp/Bible-Resources/issues/590#issuecomment-7317141341",
+      "body": "Released in [HMCC Modern 1.1.0](https://github.com/icfmp/Bible-Resources/releases/tag/hmcc-modern-1.1.0) via #611 (main 1baa2600f637d852a24b7b8eed85d73267ebbe49). 21 exact reversible source edits assigned to this issue; cohort evidence: [3](https://github.com/icfmp/Bible-Resources/blob/1baa2600f637d852a24b7b8eed85d73267ebbe49/sources/cleaned/commentaries/en/hmcc-modern/editorial/evidence/modern-reconciliation/COHORT_003.json).\n\nLuke 8–10 targeted review and corrections completed.\n\n[Final live publication verification](https://github.com/icfmp/Bible-Resources/actions/runs/46686729215): 605 tests passed, official OSIS/BRNP and full native readback, public ZIP verified. Closing the accepted 1.1.0 reconciliation scope under the recorded owner authorization (https://github.com/icfmp/Bible-Resources/issues/596#issuecomment-7316733785). This does not claim independent exhaustive clause-by-clause collation or new historical witness certification. See #608–#610 for remaining classic investigations and #612 for actual packaged-reader click verification.",
+      "created_at": "2026-12-01T16:09:52Z",
+      "updated_at": "2026-12-01T16:09:52Z",
+      "author": "icfmp"
+    }
+  ],
+  "shared_central_tooling": false
+}

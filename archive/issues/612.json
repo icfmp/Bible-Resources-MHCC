@@ -1,0 +1,16 @@
+{
+  "number": 612,
+  "title": "[HMCC Modern 1.1.0] Verify actual reference navigation in packaged readers",
+  "body": "Post-publication follow-up from #559, #596 and PR #611. HMCC Modern 1.1.0 is published and its full OSIS/native corpus, SWORD payload and eight real Bible source-build GTK samples passed. Those tests do not certify actual link activation in the packaged Flatpak or Xiphos.\n\n- [ ] Install the published 1.1.0 ZIP via the ordinary library update path in Bible (Flatpak); verify the installed version.\n- [ ] Exercise actual reference clicks, including Numbers 29:1 editorial note, the restored Matthew 3:1–6 fountain reference, the completed Isaiah outline references, and a representative separately marked editorial note.\n- [ ] Repeat representative note navigation in Xiphos; distinguish module data defects from renderer/navigation defects. Record versions, expected/observed destinations and reproducible evidence.\n\nDo not change source or publish a new edition merely because a reader fails. Route confirmed application defects to icfmp/Bible, and source-specific defects to a narrowly scoped resource issue. Historical witness investigations remain in #608–#610. No new release authorized.",
+  "html_url": "https://github.com/icfmp/Bible-Resources/issues/612",
+  "state": "open",
+  "state_reason": null,
+  "created_at": "2026-12-01T16:09:18Z",
+  "updated_at": "2026-12-01T16:09:18Z",
+  "closed_at": null,
+  "author": "icfmp",
+  "labels": [],
+  "comments": [],
+  "successor": "https://github.com/icfmp/Bible-Resources-MHCC/issues/3",
+  "shared_central_tooling": false
+}

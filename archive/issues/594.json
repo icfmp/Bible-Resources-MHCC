@@ -1,0 +1,88 @@
+{
+  "number": 594,
+  "title": "HMCC Modern: review classic meaning losses in Ephesians 1–2 Peter 1",
+  "body": "Follow-up to #587 and #593. Compare these passages in the frozen classic and modern witnesses; the French manuscripts restore classic meaning where identified. This is a review queue, not independent certification that every listed nuance was absent. Do not silently modify either frozen English edition.\n\n- Ephesians 1–6: election and sanctification, divine teaching and preservation (1); eternal love, judgment, and the concluding self-examination/prayer in 2:19–22 (missing in the modern packet); free offer and responsibility (3); mortification, stolen offerings, grieving the Spirit (4); eternal consequences, thanksgiving in affliction, sanctification (5); historical slavery context, prayer, closing exhortations and exclusivity of blessing (6).\n- Philippians 1–4: certainty of completion, warning about hell, humility and the two natures of Christ, perseverance, Epaphroditus's consolation with the afflicted, final consequences and holy conduct.\n- Colossians 1–4: eternal generation and satisfaction; distinguish Christ's atoning suffering from the church's suffering; Christ as sole mediator, worship of angels, Lord's day, forgiveness and duties, speech always with grace.\n- 1 Thessalonians 1–5: election, efficacy of the gospel, direct prayer to Jesus and necessity of holiness, comfort of forgiveness, baptism with Spirit and fire, thanksgiving in affliction, vernacular Scripture.\n- 2 Thessalonians 1–3: eternal judgment, non-meritorious suffering, historical Protestant interpretation of the papacy in 2:5–12 (attributed to Henry, not endorsed as an independently established fact), perseverance and Scripture, idleness.\n- 1 Timothy 1–6: law and gospel, Trinitarian doxology, historical teaching on women and childbearing, deity and incarnation, church truth and diaconal duties, manmade duties, honor of ministers, hypocrisy, contentment and grace as pledge of glory.\n- 2 Timothy 1–4: preservation, scriptural deposit, election and lawful struggle, vessels, repentance as gift, divine permission of Satan, inspiration, righteousness of Christ and historical interpretation of Nero.\n- Titus 1–3: grace and forgiveness, Christ's two natures, salvation and sanctification, baptism as sign and seal, free justification by faith, works not the cause.\n- Philemon: Henry's historical assessment of Onesimus retained as his interpretation; imputed debt as an illustration of punishment and righteousness; do not postpone repentance.\n- Hebrews 1–13: divine nature, infinite satisfaction, sufficiency of ransom, angels, perseverance, rest, high priesthood, prayer through suffering, apostasy versus the truly regenerate and penitent (6, 10), covenant contrasted with Sinai (7), complete pardon (8), testament and once-for-all sacrifice (9–10), imperfect works of Rahab not justifying and faith of Moses's parents (11), correction versus condemnation (12), biblical limits of submission to pastors (13). Review reference placements in 2:10–13 and 11:32–38 against the native source; existing targets preserved.\n- James 1–5: blessing in doing rather than merit, corruption, root of faith and evidence of works, covenant of works, age-related warning, hypocrisy, enmity and omissions, historical collective wording in 5:6 explicitly attributed to Henry, prayer and warning against last-minute reliance on absolution/sacrament, conversion not party change, historical six-thousand-year statement attributed.\n- 1 Peter 1–5: living hope and assurance, preservation, foundation and mercy, slavery context and justification, marriage and prayer, Noah and the Spirit, baptism versus outward washing, death in sins, love not atonement, certainty of divine purpose, whole flock as God's heritage/clergy, Peter not claiming universal rule, cares and Christ as foundation.\n- 2 Peter 1: election and assurance, acceptance in the Messiah, inspiration of the actual words and the propriety of expression, prophecy as evidence.\n\nFrench local checks preserve exact tag/attribute sequences and nonblank segment counts. They do not prove complete semantic alignment. Typography at inline boundaries, independent editorial review, global OSIS/reference validation, and native SWORD readback remain pending. Review these discrepancies and prior queues before final acceptance; no publication authorized.",
+  "html_url": "https://github.com/icfmp/Bible-Resources/issues/594",
+  "state": "closed",
+  "state_reason": "completed",
+  "created_at": "2026-11-27T09:32:46Z",
+  "updated_at": "2026-12-01T16:10:24Z",
+  "closed_at": "2026-12-01T16:10:24Z",
+  "author": "icfmp",
+  "labels": [],
+  "comments": [
+    {
+      "id": 7293997092,
+      "html_url": "https://github.com/icfmp/Bible-Resources/issues/594#issuecomment-7293997092",
+      "body": "Targeted #587 evidence: 2Tim.2.14–21 comfort of privilege and duty; Heb.11.8–19 greatest trial and act of faith, 11.32–38 world unworthy of saints and ignorant of their value, rejecting them as Christ's offer; 1Pet.4.12–19 universal calamity; 2Pet.1.16–21 good men's hearts burn and evil men including Agrippa nearly persuaded to be Christians. French retains these classic nuances. Heb.2 Psalm 18:2 remains a source-associated citation awaiting historical verification under #603.",
+      "created_at": "2026-11-30T22:33:13Z",
+      "updated_at": "2026-11-30T22:33:13Z",
+      "author": "icfmp"
+    },
+    {
+      "id": 7303137807,
+      "html_url": "https://github.com/icfmp/Bible-Resources/issues/594#issuecomment-7303137807",
+      "body": "Five targeted revisions including the complete omitted conclusion Eph 2:19–22 and exact follow-up examples 2 Tim 2, Heb 11, 1 Pet 4, 2 Pet 1.\n\nCohort 006: https://github.com/icfmp/Bible-Resources/commit/4043db0a93a5a85723d52aad8bff4a39977857bd. Cumulative validation pending https://github.com/icfmp/Bible-Resources/actions/runs/46592167748. Partial review, not exhaustive issue completion; no English published master or CCMH change.",
+      "created_at": "2026-12-01T06:40:17Z",
+      "updated_at": "2026-12-01T06:40:17Z",
+      "author": "icfmp"
+    },
+    {
+      "id": 7303238035,
+      "html_url": "https://github.com/icfmp/Bible-Resources/issues/594#issuecomment-7303238035",
+      "body": "Heb.11:32–38 follow-up restores the complete application concerning the world's unworthiness of saints and rejection of Christ's offer. Existing reference unchanged.\n\nCohort 008 and previous receipt: https://github.com/icfmp/Bible-Resources/commit/d6d7191e383505df9199dc1c11ae5e1944d87518. New cumulative validation pending. Same-editor review only; no published master or CCMH changes.",
+      "created_at": "2026-12-01T06:45:35Z",
+      "updated_at": "2026-12-01T06:45:35Z",
+      "author": "icfmp"
+    },
+    {
+      "id": 7304287745,
+      "html_url": "https://github.com/icfmp/Bible-Resources/issues/594#issuecomment-7304287745",
+      "body": "Cohort 012: targeted comparison of all six Ephesians chapters against the pinned classic and modern packets. 41 new exact source-bound candidate edits (Eph 1–6: 8/5/6/5/7/10); existing R175 conclusion restoration not duplicated. Each new anchor was unique in its packet, classic evidence present and inline markup sequence unchanged. Eph 2:14–18 Trinitarian referent is a proposed reading of the compressed classic syntax, flagged for independent editorial review. Cohort 011 cumulative validation succeeded (374 edits, 172 changed chapters, 0 BRNP findings, 28,792 native verse keys, 4,049 sections and 1,250 intro/outline blocks); receipt included. Commit: https://github.com/icfmp/Bible-Resources/commit/a0d9e70829127df121df5fc91327b2f79cbdf108. Candidate now totals 415 edits; cumulative OSIS/SWORD validation in progress: https://github.com/icfmp/Bible-Resources/actions/runs/46599866396. Next: Philippians onward. Same-editor targeted comparison only; no independent approval or publication, and no frozen master or French release modified.",
+      "created_at": "2026-12-01T07:37:40Z",
+      "updated_at": "2026-12-01T07:37:40Z",
+      "author": "icfmp"
+    },
+    {
+      "id": 7304346730,
+      "html_url": "https://github.com/icfmp/Bible-Resources/issues/594#issuecomment-7304346730",
+      "body": "Cohort 013: targeted comparison of all eight Philippians and Colossians chapters against pinned classic and modern packets. 38 new exact source-bound candidate edits (Phil 1–4: 5/8/6/3; Col 1–4: 6/4/4/2); unique anchors, classic evidence and unchanged markup sequences verified in packets. Cohort 012 cumulative validation passed (415 edits, 177 changed chapters, zero BRNP findings); receipt included. Candidate now totals 453 edits. Commit: https://github.com/icfmp/Bible-Resources/commit/533b11728fb72d13330baef191ac3532547b2956. Cumulative validation: https://github.com/icfmp/Bible-Resources/actions/runs/46600294630. Next: 1 Thessalonians onward. Same-editor targeted review, not independent editorial acceptance. No frozen master or French release modified; no publication.",
+      "created_at": "2026-12-01T07:40:38Z",
+      "updated_at": "2026-12-01T07:40:38Z",
+      "author": "icfmp"
+    },
+    {
+      "id": 7304497410,
+      "html_url": "https://github.com/icfmp/Bible-Resources/issues/594#issuecomment-7304497410",
+      "body": "Cohort 014: targeted comparison of all eight Thessalonian chapters against pinned classic and modern packets. 33 new exact source-bound candidate edits (1 Thess 1–5: 3/4/3/4/5; 2 Thess 1–3: 6/5/3). Unique anchors, classic evidence and unchanged markup sequences verified in packets. The previously omitted baptism with the Holy Spirit and fire is restored; historical antichrist/papacy interpretation is expressly attributed to Henry, not asserted as independently established fact. Cohort 013 cumulative validation passed (453 edits, 185 changed chapters, zero BRNP findings); receipt included. Candidate now totals 486 edits. Commit: https://github.com/icfmp/Bible-Resources/commit/6e0576223cf7e23266747d57bb375c139d558880. Cumulative validation: https://github.com/icfmp/Bible-Resources/actions/runs/46601333613. Coverage: 22 of 60 chapters in #594 received targeted book-group review in cohorts 012–014; earlier isolated checks excluded. Next: 1 Timothy onward. Same-editor targeted review, not independent editorial acceptance. No frozen master or French release modified; no publication.",
+      "created_at": "2026-12-01T07:48:09Z",
+      "updated_at": "2026-12-01T07:48:09Z",
+      "author": "icfmp"
+    },
+    {
+      "id": 7304919014,
+      "html_url": "https://github.com/icfmp/Bible-Resources/issues/594#issuecomment-7304919014",
+      "body": "Cohort 015: all 38 remaining chapters (1 Timothy through 2 Peter 1) received targeted keyword/paragraph comparison of the pinned classic and modern witnesses in one cohort and one commit. 57 new exact candidate edits: 1 Tim 10, 2 Tim 5, Titus 3, Philemon 2, Hebrews 20, James 6, 1 Peter 8, 2 Peter 1 3. Packet anchors unique; classic evidence present; inline markup sequence unchanged; no skipped candidates. Prior R150–153 and R231 not duplicated. Cohort 014 cumulative validation passed (486 edits, 193 changed chapters, zero BRNP findings); receipt included. Candidate now totals 543 edits (175 for #594). All 60 chapters in #594 have now received targeted comparison across cohorts 012–015. This is not exhaustive clause-by-clause collation or independent editorial approval. Native reference placement review for Heb 2:10–13 and 11:32–38 remains open; targets unchanged. Commit: https://github.com/icfmp/Bible-Resources/commit/5a7f5a849c999e522e46605559659860f09cfff2. Cumulative validation: https://github.com/icfmp/Bible-Resources/actions/runs/46604171871. No frozen English master or French release modified, no publication authorized. Keep issue open for remaining editorial and reference checks.",
+      "created_at": "2026-12-01T08:08:07Z",
+      "updated_at": "2026-12-01T08:08:07Z",
+      "author": "icfmp"
+    },
+    {
+      "id": 7305026363,
+      "html_url": "https://github.com/icfmp/Bible-Resources/issues/594#issuecomment-7305026363",
+      "body": "Reference follow-up: pinned classic Heb 2:10–13 explicitly lists Ps 22:22, Ps 18:2 and Isa 8:18; existing REFERENCE_OUTLINE_DISPOSITIONS already records contextual uncertainty and preserves the source target. Heb 11:32–38 classic packet ends with the transitional [Heb.11.39] He 11:39 immediately before the 39–40 section. Modern retains the target in the preceding section, but has embedded it as a parenthetical reference in the last prose sentence rather than a separate transition. No target or placement changed without native verification and editorial approval. Cohort 015 passed full cumulative technical CI https://github.com/icfmp/Bible-Resources/actions/runs/46604171871 (543 edits, 227 changed chapters, 0 BRNP findings, 28792 native verse keys, no missing keys/adjacent links). Independent review remains open.",
+      "created_at": "2026-12-01T08:13:02Z",
+      "updated_at": "2026-12-01T08:13:02Z",
+      "author": "icfmp"
+    },
+    {
+      "id": 7317145821,
+      "html_url": "https://github.com/icfmp/Bible-Resources/issues/594#issuecomment-7317145821",
+      "body": "Released in [HMCC Modern 1.1.0](https://github.com/icfmp/Bible-Resources/releases/tag/hmcc-modern-1.1.0) via #611 (main 1baa2600f637d852a24b7b8eed85d73267ebbe49). 175 exact reversible source edits assigned to this issue; cohort evidence: [6](https://github.com/icfmp/Bible-Resources/blob/1baa2600f637d852a24b7b8eed85d73267ebbe49/sources/cleaned/commentaries/en/hmcc-modern/editorial/evidence/modern-reconciliation/COHORT_006.json), [8](https://github.com/icfmp/Bible-Resources/blob/1baa2600f637d852a24b7b8eed85d73267ebbe49/sources/cleaned/commentaries/en/hmcc-modern/editorial/evidence/modern-reconciliation/COHORT_008.json), [12](https://github.com/icfmp/Bible-Resources/blob/1baa2600f637d852a24b7b8eed85d73267ebbe49/sources/cleaned/commentaries/en/hmcc-modern/editorial/evidence/modern-reconciliation/COHORT_012.json), [13](https://github.com/icfmp/Bible-Resources/blob/1baa2600f637d852a24b7b8eed85d73267ebbe49/sources/cleaned/commentaries/en/hmcc-modern/editorial/evidence/modern-reconciliation/COHORT_013.json), [14](https://github.com/icfmp/Bible-Resources/blob/1baa2600f637d852a24b7b8eed85d73267ebbe49/sources/cleaned/commentaries/en/hmcc-modern/editorial/evidence/modern-reconciliation/COHORT_014.json), [15](https://github.com/icfmp/Bible-Resources/blob/1baa2600f637d852a24b7b8eed85d73267ebbe49/sources/cleaned/commentaries/en/hmcc-modern/editorial/evidence/modern-reconciliation/COHORT_015.json).\n\nTargeted review of all 60 chapters. Hebrews 2 inherited citation and Hebrews 11 transition retained; source/native-placement follow-up in #608.\n\n[Final live publication verification](https://github.com/icfmp/Bible-Resources/actions/runs/46686729215): 605 tests passed, official OSIS/BRNP and full native readback, public ZIP verified. Closing the accepted 1.1.0 reconciliation scope under the recorded owner authorization (https://github.com/icfmp/Bible-Resources/issues/596#issuecomment-7316733785). This does not claim independent exhaustive clause-by-clause collation or new historical witness certification. See #608–#610 for remaining classic investigations and #612 for actual packaged-reader click verification.",
+      "created_at": "2026-12-01T16:10:02Z",
+      "updated_at": "2026-12-01T16:10:02Z",
+      "author": "icfmp"
+    }
+  ],
+  "shared_central_tooling": false
+}

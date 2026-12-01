@@ -1,0 +1,389 @@
+[
+  {
+    "number": 177,
+    "title": "[Import] Matthew Henry Concise Commentary (MHCC) — faithful English SWORD module",
+    "state": "closed",
+    "url": "https://github.com/icfmp/Bible-Resources/issues/177",
+    "comments": 68,
+    "successor": null,
+    "shared_central_tooling": false
+  },
+  {
+    "number": 254,
+    "title": "[Maintenance] Audit script inventory, reuse policy, documentation and code standards (post-MHCC)",
+    "state": "closed",
+    "url": "https://github.com/icfmp/Bible-Resources/issues/254",
+    "comments": 5,
+    "successor": null,
+    "shared_central_tooling": true
+  },
+  {
+    "number": 255,
+    "title": "[Maintenance] Generalize SWORD package/release tooling without edition-specific code (post-MHCC)",
+    "state": "closed",
+    "url": "https://github.com/icfmp/Bible-Resources/issues/255",
+    "comments": 3,
+    "successor": null,
+    "shared_central_tooling": true
+  },
+  {
+    "number": 256,
+    "title": "[Maintenance] Consolidate MHCC research diagnostics into reusable commentary audit tooling (post-MHCC)",
+    "state": "closed",
+    "url": "https://github.com/icfmp/Bible-Resources/issues/256",
+    "comments": 2,
+    "successor": null,
+    "shared_central_tooling": true
+  },
+  {
+    "number": 257,
+    "title": "[MHCC] Close real Xiphos layout/link QA; defer inconclusive AndBible UI",
+    "state": "closed",
+    "url": "https://github.com/icfmp/Bible-Resources/issues/257",
+    "comments": 6,
+    "successor": null,
+    "shared_central_tooling": false
+  },
+  {
+    "number": 270,
+    "title": "MHCC Modern English — Modernisation des 1 189 chapitres",
+    "state": "closed",
+    "url": "https://github.com/icfmp/Bible-Resources/issues/270",
+    "comments": 31,
+    "successor": null,
+    "shared_central_tooling": false
+  },
+  {
+    "number": 273,
+    "title": "[MHCC QA] Verify Song 1:7–8 linked-entry coverage and reader range heading",
+    "state": "closed",
+    "url": "https://github.com/icfmp/Bible-Resources/issues/273",
+    "comments": 1,
+    "successor": null,
+    "shared_central_tooling": false
+  },
+  {
+    "number": 274,
+    "title": "[Editorial audit] MHCC full-corpus section boundaries, headings and commentary coverage",
+    "state": "closed",
+    "url": "https://github.com/icfmp/Bible-Resources/issues/274",
+    "comments": 11,
+    "successor": null,
+    "shared_central_tooling": false
+  },
+  {
+    "number": 276,
+    "title": "[Released] MHCC 0.1.1 — corrected source, renamed SWORD module and verified public catalogue",
+    "state": "closed",
+    "url": "https://github.com/icfmp/Bible-Resources/issues/276",
+    "comments": 26,
+    "successor": null,
+    "shared_central_tooling": false
+  },
+  {
+    "number": 277,
+    "title": "[Editorial source erratum] MHCC Ezekiel 3 chapter summary has reversed 3:12–2 reference",
+    "state": "closed",
+    "url": "https://github.com/icfmp/Bible-Resources/issues/277",
+    "comments": 5,
+    "successor": null,
+    "shared_central_tooling": false
+  },
+  {
+    "number": 278,
+    "title": "[Editorial quality] MHCC paragraph-boundary fidelity — investigate long unwrapped original SWORD sections",
+    "state": "closed",
+    "url": "https://github.com/icfmp/Bible-Resources/issues/278",
+    "comments": 5,
+    "successor": null,
+    "shared_central_tooling": false
+  },
+  {
+    "number": 279,
+    "title": "[MHCC source erratum] 1 Chronicles 7: restore missing letter in Dan (Dn → Dan)",
+    "state": "closed",
+    "url": "https://github.com/icfmp/Bible-Resources/issues/279",
+    "comments": 2,
+    "successor": null,
+    "shared_central_tooling": false
+  },
+  {
+    "number": 291,
+    "title": "[MHCC original erratum] Genesis 5:25–32: restore text lost after “hard livelihood out”",
+    "state": "closed",
+    "url": "https://github.com/icfmp/Bible-Resources/issues/291",
+    "comments": 7,
+    "successor": null,
+    "shared_central_tooling": false
+  },
+  {
+    "number": 292,
+    "title": "[CI maintenance] Stop running MHCC-only reader checks for unrelated MHC intake changes",
+    "state": "closed",
+    "url": "https://github.com/icfmp/Bible-Resources/issues/292",
+    "comments": 3,
+    "successor": null,
+    "shared_central_tooling": true
+  },
+  {
+    "number": 441,
+    "title": "[Source recovery] Produce a verifiable maintained OSIS master for original MHCC 0.1.1",
+    "state": "closed",
+    "url": "https://github.com/icfmp/Bible-Resources/issues/441",
+    "comments": 0,
+    "successor": null,
+    "shared_central_tooling": false
+  },
+  {
+    "number": 487,
+    "title": "[MHCC] Investigate original CrossWire SWORD archive SHA-256 drift",
+    "state": "closed",
+    "url": "https://github.com/icfmp/Bible-Resources/issues/487",
+    "comments": 3,
+    "successor": null,
+    "shared_central_tooling": false
+  },
+  {
+    "number": 517,
+    "title": "[HMCC Modern] Reconcile owner-decision witness present in API tree but absent from clean CI checkout",
+    "state": "closed",
+    "url": "https://github.com/icfmp/Bible-Resources/issues/517",
+    "comments": 3,
+    "successor": null,
+    "shared_central_tooling": false
+  },
+  {
+    "number": 557,
+    "title": "Promote classic MHCC to 1.0.0 and harmonize display name",
+    "state": "closed",
+    "url": "https://github.com/icfmp/Bible-Resources/issues/557",
+    "comments": 1,
+    "successor": null,
+    "shared_central_tooling": false
+  },
+  {
+    "number": 559,
+    "title": "[HMCC Modern QA] Reaudit published modern derivative and reconcile current classic MHCC",
+    "state": "closed",
+    "url": "https://github.com/icfmp/Bible-Resources/issues/559",
+    "comments": 13,
+    "successor": null,
+    "shared_central_tooling": false
+  },
+  {
+    "number": 587,
+    "title": "[Translation] Matthew Henry's Concise Commentary — contemporary French edition (1,189 chapters)",
+    "state": "closed",
+    "url": "https://github.com/icfmp/Bible-Resources/issues/587",
+    "comments": 59,
+    "successor": null,
+    "shared_central_tooling": false
+  },
+  {
+    "number": 588,
+    "title": "[HMCC Modern] Restore Henry's explicit assurance in Luke 5:12–16",
+    "state": "closed",
+    "url": "https://github.com/icfmp/Bible-Resources/issues/588",
+    "comments": 2,
+    "successor": null,
+    "shared_central_tooling": false
+  },
+  {
+    "number": 589,
+    "title": "HMCC Modern: review classic meaning losses in Luke 6–7",
+    "state": "closed",
+    "url": "https://github.com/icfmp/Bible-Resources/issues/589",
+    "comments": 2,
+    "successor": null,
+    "shared_central_tooling": false
+  },
+  {
+    "number": 590,
+    "title": "HMCC Modern: review classic meaning losses in Luke 8–10",
+    "state": "closed",
+    "url": "https://github.com/icfmp/Bible-Resources/issues/590",
+    "comments": 2,
+    "successor": null,
+    "shared_central_tooling": false
+  },
+  {
+    "number": 591,
+    "title": "HMCC Modern: review classic meaning losses in Luke 11–24 and John 1–7",
+    "state": "closed",
+    "url": "https://github.com/icfmp/Bible-Resources/issues/591",
+    "comments": 4,
+    "successor": null,
+    "shared_central_tooling": false
+  },
+  {
+    "number": 592,
+    "title": "HMCC Modern: review classic meaning losses in John 8–21 and Acts 1–19",
+    "state": "closed",
+    "url": "https://github.com/icfmp/Bible-Resources/issues/592",
+    "comments": 4,
+    "successor": null,
+    "shared_central_tooling": false
+  },
+  {
+    "number": 593,
+    "title": "HMCC Modern: review classic meaning losses in Acts 20–Galatians 6",
+    "state": "closed",
+    "url": "https://github.com/icfmp/Bible-Resources/issues/593",
+    "comments": 4,
+    "successor": null,
+    "shared_central_tooling": false
+  },
+  {
+    "number": 594,
+    "title": "HMCC Modern: review classic meaning losses in Ephesians 1–2 Peter 1",
+    "state": "closed",
+    "url": "https://github.com/icfmp/Bible-Resources/issues/594",
+    "comments": 9,
+    "successor": null,
+    "shared_central_tooling": false
+  },
+  {
+    "number": 595,
+    "title": "[HMCC Modern] Review classic-source discrepancies in 2 Peter 2–Revelation 22",
+    "state": "closed",
+    "url": "https://github.com/icfmp/Bible-Resources/issues/595",
+    "comments": 4,
+    "successor": null,
+    "shared_central_tooling": false
+  },
+  {
+    "number": 596,
+    "title": "[HMCC Modern QA] Restore classic-source nuances identified in French final review (Genesis 1–Leviticus 10)",
+    "state": "closed",
+    "url": "https://github.com/icfmp/Bible-Resources/issues/596",
+    "comments": 28,
+    "successor": null,
+    "shared_central_tooling": false
+  },
+  {
+    "number": 597,
+    "title": "[HMCC Modern QA] Restore eight omitted classic book introductions",
+    "state": "closed",
+    "url": "https://github.com/icfmp/Bible-Resources/issues/597",
+    "comments": 4,
+    "successor": null,
+    "shared_central_tooling": false
+  },
+  {
+    "number": 598,
+    "title": "[HMCC Modern QA] Restore confirmed omissions in Matthew 3:1–6 and Zechariah 8:18–23",
+    "state": "closed",
+    "url": "https://github.com/icfmp/Bible-Resources/issues/598",
+    "comments": 2,
+    "successor": null,
+    "shared_central_tooling": false
+  },
+  {
+    "number": 599,
+    "title": "[HMCC Modern QA] Restore attested meaning in Deuteronomy 32 and Joshua 9; investigate classic lacunae",
+    "state": "closed",
+    "url": "https://github.com/icfmp/Bible-Resources/issues/599",
+    "comments": 3,
+    "successor": null,
+    "shared_central_tooling": false
+  },
+  {
+    "number": 600,
+    "title": "[HMCC Modern QA] Reconcile classic wording in Leviticus 12–Joshua 6",
+    "state": "closed",
+    "url": "https://github.com/icfmp/Bible-Resources/issues/600",
+    "comments": 2,
+    "successor": null,
+    "shared_central_tooling": false
+  },
+  {
+    "number": 601,
+    "title": "[HMCC Modern QA] Reconcile inherited biblical references and editorial anchors",
+    "state": "closed",
+    "url": "https://github.com/icfmp/Bible-Resources/issues/601",
+    "comments": 4,
+    "successor": null,
+    "shared_central_tooling": false
+  },
+  {
+    "number": 602,
+    "title": "[HMCC Modern QA] Review incomplete and missing biblical reference links",
+    "state": "closed",
+    "url": "https://github.com/icfmp/Bible-Resources/issues/602",
+    "comments": 4,
+    "successor": null,
+    "shared_central_tooling": false
+  },
+  {
+    "number": 603,
+    "title": "[HMCC Modern QA] Verify inherited reference associations and editorial note placement",
+    "state": "closed",
+    "url": "https://github.com/icfmp/Bible-Resources/issues/603",
+    "comments": 7,
+    "successor": null,
+    "shared_central_tooling": false
+  },
+  {
+    "number": 604,
+    "title": "[HMCC Modern QA] Reconcile historical names and scope in chapter outlines",
+    "state": "closed",
+    "url": "https://github.com/icfmp/Bible-Resources/issues/604",
+    "comments": 6,
+    "successor": null,
+    "shared_central_tooling": false
+  },
+  {
+    "number": 605,
+    "title": "[HMCC Modern QA] Restore classic wording in Joshua 15–Haggai 1 reference contexts",
+    "state": "closed",
+    "url": "https://github.com/icfmp/Bible-Resources/issues/605",
+    "comments": 4,
+    "successor": null,
+    "shared_central_tooling": false
+  },
+  {
+    "number": 608,
+    "title": "[MHCC classic cleaned] Backport verified biblical citation coverage and reconcile inherited targets",
+    "state": "closed",
+    "url": "https://github.com/icfmp/Bible-Resources/issues/608",
+    "comments": 8,
+    "successor": null,
+    "shared_central_tooling": false
+  },
+  {
+    "number": 609,
+    "title": "[MHCC classic cleaned] Resolve historical prose lacunae and corrupt readings identified in derivatives",
+    "state": "closed",
+    "url": "https://github.com/icfmp/Bible-Resources/issues/609",
+    "comments": 5,
+    "successor": null,
+    "shared_central_tooling": false
+  },
+  {
+    "number": 610,
+    "title": "[MHCC classic cleaned] Reconcile inherited chapter-outline names and incomplete heading",
+    "state": "closed",
+    "url": "https://github.com/icfmp/Bible-Resources/issues/610",
+    "comments": 5,
+    "successor": null,
+    "shared_central_tooling": false
+  },
+  {
+    "number": 612,
+    "title": "[HMCC Modern 1.1.0] Verify actual reference navigation in packaged readers",
+    "state": "open",
+    "url": "https://github.com/icfmp/Bible-Resources/issues/612",
+    "comments": 0,
+    "successor": "https://github.com/icfmp/Bible-Resources-MHCC/issues/3",
+    "shared_central_tooling": false
+  },
+  {
+    "number": 614,
+    "title": "[MHCC classic] Residual historical witness research and manual reader QA after 1.1.0",
+    "state": "open",
+    "url": "https://github.com/icfmp/Bible-Resources/issues/614",
+    "comments": 2,
+    "successor": "https://github.com/icfmp/Bible-Resources-MHCC/issues/2",
+    "shared_central_tooling": false
+  }
+]

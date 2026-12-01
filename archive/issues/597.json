@@ -1,0 +1,48 @@
+{
+  "number": 597,
+  "title": "[HMCC Modern QA] Restore eight omitted classic book introductions",
+  "body": "Found during the French edition release reconciliation (#587). Compared both complete pinned English masters directly (baseline c157b1db2b2b1457c76aa6fdfab0c0df80eca9fa; classic Git blob 7ee8dc3fc0bb52dce4853e70170954a4fc4c8354; modern Git blob 5a060fe516d9715e868f27e315be3981ac6eb215). The classic contains distinct authorial book introductions before the chapter heading for Nahum, Habakkuk, Zephaniah, Haggai, Zechariah, Malachi, Matthew, and Galatians. In the modern master their chapter 1 begins directly with the chapter outline. Modern has 56 explicitly titled book introductions; the eight omissions would bring the count to 64 (2 Kings and 2 Chronicles have no separate introduction; Chronicles has a joint introduction).\n\nRestore the eight introductions in contemporary English at their original semantic position; preserve all historical claims, qualifications and the Luther quotation in Galatians. Confirm no equivalent text exists elsewhere before applying changes; preserve source reference identities (the eight original introduction blocks contain no inline references). Independently validate the modern corpus and native readback before release. French restoration is governed by the owner's classic-authority decision in #587 and tracked separately; neither frozen English master is modified by French work. No publication authorized.",
+  "html_url": "https://github.com/icfmp/Bible-Resources/issues/597",
+  "state": "closed",
+  "state_reason": "completed",
+  "created_at": "2026-11-30T17:30:49Z",
+  "updated_at": "2026-12-01T16:11:04Z",
+  "closed_at": "2026-12-01T16:11:04Z",
+  "author": "icfmp",
+  "labels": [],
+  "comments": [
+    {
+      "id": 7286476075,
+      "html_url": "https://github.com/icfmp/Bible-Resources/issues/597#issuecomment-7286476075",
+      "body": "French restoration committed and verified in 06a9da2182006f4ec699b43005892e922e360ec5. The exact eight classic source texts and their source milestone IDs are recorded in the French FINAL_REVIEW.json; the frozen English editions remain unchanged. This issue stays open for restoration and independent verification in the modern English edition.",
+      "created_at": "2026-11-30T17:32:50Z",
+      "updated_at": "2026-11-30T17:32:50Z",
+      "author": "icfmp"
+    },
+    {
+      "id": 7302698724,
+      "html_url": "https://github.com/icfmp/Bible-Resources/issues/597#issuecomment-7302698724",
+      "body": "All eight missing book introductions restored in their original chapter-one position, with Luther quotation retained. Exact case-sensitive 'Book introduction' title count 55→63 differs by one from earlier 56→64 inventory; reconcile the differently titled item separately. Eight actual restorations verified.\n\nFirst source-bound candidate cohort: https://github.com/icfmp/Bible-Resources/commit/d3e798b4e9dbd4eb0e023067ac6165a62f30ad8e. Full successful verification https://github.com/icfmp/Bible-Resources/actions/runs/46588793016: both frozen masters authenticated, exact reversible anchors and classic evidence checked directly, unchanged annotation scopes and notes, BRNP zero findings, all 28,792 native verse addresses and 4,049 commentary sections plus 1,250 intro/outline blocks passed ordered reference/note and whitespace-insensitive text readback. Candidate SHA-256 d39dd8b365c25415b58fd21381a95c109a6f51993eeb8b38edc5c393478210fb. Exact receipts retained in commit 68ab2d86c9c9eddcaa9b6ee3804fc69a841fdf1f. Same-editor review only; reader diatheke smoke passed, not GUI link certification. Not published; keep issue open until reviewed integration.",
+      "created_at": "2026-12-01T06:17:09Z",
+      "updated_at": "2026-12-01T06:17:09Z",
+      "author": "icfmp"
+    },
+    {
+      "id": 7302984981,
+      "html_url": "https://github.com/icfmp/Bible-Resources/issues/597#issuecomment-7302984981",
+      "body": "Book introduction inventory discrepancy resolved: prior case-sensitive search missed 'Proverbs — Separate book introduction (Modern English candidate)'. Actual case-insensitive book-introduction count is 56 before and 64 after the eight restorations. Cumulative validation of 85 exact candidate edits across 46 chapters passed in https://github.com/icfmp/Bible-Resources/actions/runs/46591017782. Receipt retained at https://github.com/icfmp/Bible-Resources/commit/0c8f63aa5761c196b0e88acf9d61ff643e146f7c. BRNP zero findings; all native source text/reference/note containment checks passed; no missing or extra verse addresses, unchanged section scopes and note identities. No independent review, GUI link certification, integration or publication claimed.",
+      "created_at": "2026-12-01T06:32:09Z",
+      "updated_at": "2026-12-01T06:32:09Z",
+      "author": "icfmp"
+    },
+    {
+      "id": 7317166647,
+      "html_url": "https://github.com/icfmp/Bible-Resources/issues/597#issuecomment-7317166647",
+      "body": "Released in [HMCC Modern 1.1.0](https://github.com/icfmp/Bible-Resources/releases/tag/hmcc-modern-1.1.0) via #611 (main 1baa2600f637d852a24b7b8eed85d73267ebbe49). 8 exact reversible source edits assigned to this issue; cohort evidence: [1](https://github.com/icfmp/Bible-Resources/blob/1baa2600f637d852a24b7b8eed85d73267ebbe49/sources/cleaned/commentaries/en/hmcc-modern/editorial/evidence/modern-reconciliation/COHORT_001.json).\n\nEight authorial book introductions restored; 64 explicitly titled introductions in the resulting source.\n\n[Final live publication verification](https://github.com/icfmp/Bible-Resources/actions/runs/46686729215): 605 tests passed, official OSIS/BRNP and full native readback, public ZIP verified. Closing the accepted 1.1.0 reconciliation scope under the recorded owner authorization (https://github.com/icfmp/Bible-Resources/issues/596#issuecomment-7316733785). This does not claim independent exhaustive clause-by-clause collation or new historical witness certification. See #608–#610 for remaining classic investigations and #612 for actual packaged-reader click verification.",
+      "created_at": "2026-12-01T16:10:46Z",
+      "updated_at": "2026-12-01T16:10:46Z",
+      "author": "icfmp"
+    }
+  ],
+  "shared_central_tooling": false
+}

@@ -1,0 +1,40 @@
+{
+  "number": 599,
+  "title": "[HMCC Modern QA] Restore attested meaning in Deuteronomy 32 and Joshua 9; investigate classic lacunae",
+  "body": "Follow-up to #559, #587 and #596. Direct comparison of the two frozen English masters (classic blob `7ee8dc3fc0bb52dce4853e70170954a4fc4c8354`, modern blob `5a060fe516d9715e868f27e315be3981ac6eb215`) established losses of intact classic meaning in the modern edition. French restoration commit: `015763d4bd1025eb40673861169ed33b793e4899`; exact replacement ledger in `FINAL_REVIEW.json` on that commit.\n\n- [x] Deut.32: restore intact classic meaning, including the conclusion concerning wilful sinners (3–6), refusal of rebuke (15–18), divine justice and displeasure (26–38), and the force of the final warning (39–43). Compare all recorded changes against both masters; some were French-only refinements.\n- [x] Josh.9: restore intact classic meaning, including blindness/hardening (1–2), gospel glory and grace, godly sorrow and ruin avoided (3–13), conditions of sparing life and conscience in keeping one's word (14–21), and divine protection and service (22–27).\n- [ ] Separately investigate the apparently defective classic negation in Deut.32.3–6 and two broken clauses in Josh.9.3–13. The available [Deuteronomy digital witness](https://www.christianity.com/bible/commentary/matthew-henry-concise/deuteronomy/32) and [Joshua CCEL witness](https://ccel.org/ccel/henry/mhcc.vii.ix.html) reproduce these defects. Locate a reliable historical concise witness before certifying a restoration. Do not silently use the complete commentary as a substitute for the concise text. The existing modern and French rendering of these exact defective clauses remains provisional. **Transferred to #609; not resolved by 1.1.0.**\n\nPreserve frozen masters, document provenance, review any proposed repair independently and validate OSIS/SWORD before publication. No release authorization.",
+  "html_url": "https://github.com/icfmp/Bible-Resources/issues/599",
+  "state": "closed",
+  "state_reason": "completed",
+  "created_at": "2026-11-30T20:35:06Z",
+  "updated_at": "2026-12-01T16:11:14Z",
+  "closed_at": "2026-12-01T16:11:14Z",
+  "author": "icfmp",
+  "labels": [],
+  "comments": [
+    {
+      "id": 7303138965,
+      "html_url": "https://github.com/icfmp/Bible-Resources/issues/599#issuecomment-7303138965",
+      "body": "Seventeen targeted revisions in Deut 32 and Josh 9 restore intact attested meaning. Disputed classic negation and broken Josh 9 clauses deliberately unchanged. Historical witness investigation remains open.\n\nCohort 006: https://github.com/icfmp/Bible-Resources/commit/4043db0a93a5a85723d52aad8bff4a39977857bd. Cumulative validation pending https://github.com/icfmp/Bible-Resources/actions/runs/46592167748. Partial review, not exhaustive issue completion; no English published master or CCMH change.",
+      "created_at": "2026-12-01T06:40:20Z",
+      "updated_at": "2026-12-01T06:40:20Z",
+      "author": "icfmp"
+    },
+    {
+      "id": 7303357276,
+      "html_url": "https://github.com/icfmp/Bible-Resources/issues/599#issuecomment-7303357276",
+      "body": "Classic-source prose investigation is now tracked separately in #609, reusing the historical witness worklist and the modern/French contextual reconstructions. Keep intact classic-meaning restoration in this Modern issue; no conjectural text repair.",
+      "created_at": "2026-12-01T06:51:13Z",
+      "updated_at": "2026-12-01T06:51:13Z",
+      "author": "icfmp"
+    },
+    {
+      "id": 7317168727,
+      "html_url": "https://github.com/icfmp/Bible-Resources/issues/599#issuecomment-7317168727",
+      "body": "Released in [HMCC Modern 1.1.0](https://github.com/icfmp/Bible-Resources/releases/tag/hmcc-modern-1.1.0) via #611 (main 1baa2600f637d852a24b7b8eed85d73267ebbe49). 17 exact reversible source edits assigned to this issue; cohort evidence: [6](https://github.com/icfmp/Bible-Resources/blob/1baa2600f637d852a24b7b8eed85d73267ebbe49/sources/cleaned/commentaries/en/hmcc-modern/editorial/evidence/modern-reconciliation/COHORT_006.json).\n\nIntact classic meaning restored (R158–R174). The classic-source lacuna dossiers in Deuteronomy 32 and Joshua 9 are explicitly transferred to #609, not certified or resolved by this release.\n\n[Final live publication verification](https://github.com/icfmp/Bible-Resources/actions/runs/46686729215): 605 tests passed, official OSIS/BRNP and full native readback, public ZIP verified. Closing the accepted 1.1.0 reconciliation scope under the recorded owner authorization (https://github.com/icfmp/Bible-Resources/issues/596#issuecomment-7316733785). This does not claim independent exhaustive clause-by-clause collation or new historical witness certification. See #608–#610 for remaining classic investigations and #612 for actual packaged-reader click verification.",
+      "created_at": "2026-12-01T16:10:51Z",
+      "updated_at": "2026-12-01T16:10:51Z",
+      "author": "icfmp"
+    }
+  ],
+  "shared_central_tooling": false
+}

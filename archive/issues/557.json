@@ -1,0 +1,24 @@
+{
+  "number": 557,
+  "title": "Promote classic MHCC to 1.0.0 and harmonize display name",
+  "body": "Owner requested the same naming and 1.0 release convention as MHC: Matthew Henry's Concise Commentary; MHCC; 1.0.0. Metadata-only promotion of the already validated 0.1.2. Preserve all six binary data members, canonical source, native corpus, aliases and historical proof. Revalidate previous proof and exact reversible config delta; build/test package and verify public catalogue before closing. Modern HMCC is not in scope.",
+  "html_url": "https://github.com/icfmp/Bible-Resources/issues/557",
+  "state": "closed",
+  "state_reason": "completed",
+  "created_at": "2026-11-24T18:49:05Z",
+  "updated_at": "2026-11-24T19:02:23Z",
+  "closed_at": "2026-11-24T19:02:23Z",
+  "author": "icfmp",
+  "labels": [],
+  "comments": [
+    {
+      "id": 7141505392,
+      "html_url": "https://github.com/icfmp/Bible-Resources/issues/557#issuecomment-7141505392",
+      "body": "Completed by merged PR #558. [MHCC 1.0.0](https://github.com/icfmp/Bible-Resources/releases/tag/mhcc-1.0.0) is public under the owner-requested display name Matthew Henry's Concise Commentary. Actual previous 0.1.2 public package was authenticated; all six compiled data files and the OSIS source are unchanged. 532 tests passed. [Publication run](https://github.com/icfmp/Bible-Resources/actions/runs/45464779902) verified both the versioned asset and live HTTPS catalogue package, SHA-256 04bdbeb103e3b766b723c0aa627e4ceab29adaacc657f3070bb5c99fb5df08b3. Historical releases remain immutable; modern HMCC unchanged.",
+      "created_at": "2026-11-24T19:02:20Z",
+      "updated_at": "2026-11-24T19:02:20Z",
+      "author": "icfmp"
+    }
+  ],
+  "shared_central_tooling": false
+}

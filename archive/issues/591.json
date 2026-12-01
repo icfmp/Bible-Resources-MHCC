@@ -1,0 +1,48 @@
+{
+  "number": 591,
+  "title": "HMCC Modern: review classic meaning losses in Luke 11–24 and John 1–7",
+  "body": "Follow-up to #587, #589 and #590. Compare the frozen HMCC Modern 1.0.0 against classic MHCC 1.0.0. During French translation the classic witness was used to restore meaning, not to change the frozen English source.\n\nReview particularly:\n- Luke 11:14–26: Christ's authority over the strong man and the return of unclean spirits; 11:29–36: application of Jonah's sign; 11:37–54: the prayer for the Holy Spirit.\n- Luke 12:1–12, 13–21: assurance for the repentant, impenitence and judgment; 13:23–30: striving to enter.\n- Luke 15:11–32: spiritual death, inability of creatures to relieve sin, Father's choice; 16:19–31: eternal consequences, no abatement, state of nature and grace, prayer to departed saints; 17:20–37: Henry's historical interpretation of judgment through Roman armies.\n- Luke 18:9–17: justification and the promise to believers and their seed; 19:41–48 and 21:5–38: compassion, judgment and the commentator's historical interpretation.\n- Luke 22:19–20: assurance of participation in atonement and the covenant memorial; 22:54–62: the six aspects of Christ's look; 23:32–43: exceptional circumstances and warning against delayed repentance; 24:13–27: Christ's promised presence, sympathy and Moses as first inspired writer.\n- John 1: introduction and divine direction of the evangelist, coexistence with the Father, fullness and prayer; 2:1–11: the promise of Christ's presence, idolatry warning, best wine; 3:1–21: heavenly origin of regeneration, sovereign Spirit, present condemnation and full concluding warning.\n- John 4:4–42: true worship, disclosure to the Samaritan woman, harvest and growth of faith; 5:1–47: distinguishing grace, spiritual life by the Spirit, scope of the Son's authority and both readings of the instruction to search Scripture; 6:28–71: feeding by faith, the Father's drawing, perseverance and redemption; 7:37–39: Henry's stated expectation concerning miraculous gifts.\n\nReview these passages against the original before proposing English changes. Keep historical claims attributed to Henry, retain the editorial structure and reference anchors, and do not silently modify the published English editions. The French manuscripts are editorial candidates, not independently audited or released.",
+  "html_url": "https://github.com/icfmp/Bible-Resources/issues/591",
+  "state": "closed",
+  "state_reason": "completed",
+  "created_at": "2026-11-26T22:37:10Z",
+  "updated_at": "2026-12-01T16:10:16Z",
+  "closed_at": "2026-12-01T16:10:16Z",
+  "author": "icfmp",
+  "labels": [],
+  "comments": [
+    {
+      "id": 7293995387,
+      "html_url": "https://github.com/icfmp/Bible-Resources/issues/591#issuecomment-7293995387",
+      "body": "Additional exact comparison from #587: John.3.1–8, classic explicitly says Christ came to save us by healing us, with Israel cured by looking at the bronze serpent (Num.21.6–9). French retains both healing and looking; Modern foregrounds looking. Review the classic distinction.",
+      "created_at": "2026-11-30T22:33:08Z",
+      "updated_at": "2026-11-30T22:33:08Z",
+      "author": "icfmp"
+    },
+    {
+      "id": 7303136071,
+      "html_url": "https://github.com/icfmp/Bible-Resources/issues/591#issuecomment-7303136071",
+      "body": "First targeted reconciliation of issue #591, 52 exact source-bound reversible edits across 18 chapters, recorded in https://github.com/icfmp/Bible-Resources/commit/26c543394833c29079c3569f19f8cd0d475dee13. Full cumulative candidate validation succeeded https://github.com/icfmp/Bible-Resources/actions/runs/46591888916: 137 edits across 64 chapters, 28,792 native verse addresses, all 4,049 sections and 1,250 intro/outline blocks passed ordered reference/note and whitespace-insensitive text readback, BRNP zero findings. Receipt retained at 4043db0a93a5a85723d52aad8bff4a39977857bd. Partial issue coverage: Luke 12 assurance, Luke 19, John 3 final warning, John 4–6 residual points require further review. No independent audit, integration or publication.",
+      "created_at": "2026-12-01T06:40:11Z",
+      "updated_at": "2026-12-01T06:40:11Z",
+      "author": "icfmp"
+    },
+    {
+      "id": 7303237384,
+      "html_url": "https://github.com/icfmp/Bible-Resources/issues/591#issuecomment-7303237384",
+      "body": "Follow-up comparison of remaining explicit passages in Luke 12, 19, 21 and John 3–6 produced 22 additional targeted edits, including assurance of forgiveness, full concluding warning in John 3, disclosure to the Samaritan woman and distinction of two readings in John 5. Total #591 candidate edits: 74. No conjectural repair of inherited classic corruption.\n\nCohort 008 and previous receipt: https://github.com/icfmp/Bible-Resources/commit/d6d7191e383505df9199dc1c11ae5e1944d87518. New cumulative validation pending. Same-editor review only; no published master or CCMH changes.",
+      "created_at": "2026-12-01T06:45:33Z",
+      "updated_at": "2026-12-01T06:45:33Z",
+      "author": "icfmp"
+    },
+    {
+      "id": 7317142375,
+      "html_url": "https://github.com/icfmp/Bible-Resources/issues/591#issuecomment-7317142375",
+      "body": "Released in [HMCC Modern 1.1.0](https://github.com/icfmp/Bible-Resources/releases/tag/hmcc-modern-1.1.0) via #611 (main 1baa2600f637d852a24b7b8eed85d73267ebbe49). 74 exact reversible source edits assigned to this issue; cohort evidence: [5](https://github.com/icfmp/Bible-Resources/blob/1baa2600f637d852a24b7b8eed85d73267ebbe49/sources/cleaned/commentaries/en/hmcc-modern/editorial/evidence/modern-reconciliation/COHORT_005.json), [8](https://github.com/icfmp/Bible-Resources/blob/1baa2600f637d852a24b7b8eed85d73267ebbe49/sources/cleaned/commentaries/en/hmcc-modern/editorial/evidence/modern-reconciliation/COHORT_008.json).\n\nTargeted review and follow-up corrections for Luke 11–24 and John 1–7.\n\n[Final live publication verification](https://github.com/icfmp/Bible-Resources/actions/runs/46686729215): 605 tests passed, official OSIS/BRNP and full native readback, public ZIP verified. Closing the accepted 1.1.0 reconciliation scope under the recorded owner authorization (https://github.com/icfmp/Bible-Resources/issues/596#issuecomment-7316733785). This does not claim independent exhaustive clause-by-clause collation or new historical witness certification. See #608–#610 for remaining classic investigations and #612 for actual packaged-reader click verification.",
+      "created_at": "2026-12-01T16:09:54Z",
+      "updated_at": "2026-12-01T16:09:54Z",
+      "author": "icfmp"
+    }
+  ],
+  "shared_central_tooling": false
+}

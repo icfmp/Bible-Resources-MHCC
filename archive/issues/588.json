@@ -1,0 +1,32 @@
+{
+  "number": 588,
+  "title": "[HMCC Modern] Restore Henry's explicit assurance in Luke 5:12–16",
+  "body": "Classic MHCC 1.0.0 explicitly answers the sinner's question whether Christ will cleanse him: “Yes, he will.” HMCC Modern 1.0.0 replaces this with indirect encouragement to come confidently and humbly, losing the explicit assurance. Restore the affirmative statement in contemporary English without changing Henry's theology. Compare against the pinned classic witness in #587 and record the correction; preserve surrounding structure. Review related omissions or theological shifts in the modern edition separately. Editorial decision from project owner: the classic witness governs Henry's theological meaning regardless of editorial agreement; French translation may restore documented omissions directly from that witness. No release without approval.",
+  "html_url": "https://github.com/icfmp/Bible-Resources/issues/588",
+  "state": "closed",
+  "state_reason": "completed",
+  "created_at": "2026-11-26T22:11:36Z",
+  "updated_at": "2026-12-01T16:10:09Z",
+  "closed_at": "2026-12-01T16:10:09Z",
+  "author": "icfmp",
+  "labels": [],
+  "comments": [
+    {
+      "id": 7302698111,
+      "html_url": "https://github.com/icfmp/Bible-Resources/issues/588#issuecomment-7302698111",
+      "body": "Restored the explicit answer 'Yes, he will.' and humble trust in Luke 5:12–16; actual diatheke readback confirmed.\n\nFirst source-bound candidate cohort: https://github.com/icfmp/Bible-Resources/commit/d3e798b4e9dbd4eb0e023067ac6165a62f30ad8e. Full successful verification https://github.com/icfmp/Bible-Resources/actions/runs/46588793016: both frozen masters authenticated, exact reversible anchors and classic evidence checked directly, unchanged annotation scopes and notes, BRNP zero findings, all 28,792 native verse addresses and 4,049 commentary sections plus 1,250 intro/outline blocks passed ordered reference/note and whitespace-insensitive text readback. Candidate SHA-256 d39dd8b365c25415b58fd21381a95c109a6f51993eeb8b38edc5c393478210fb. Exact receipts retained in commit 68ab2d86c9c9eddcaa9b6ee3804fc69a841fdf1f. Same-editor review only; reader diatheke smoke passed, not GUI link certification. Not published; keep issue open until reviewed integration.",
+      "created_at": "2026-12-01T06:17:07Z",
+      "updated_at": "2026-12-01T06:17:07Z",
+      "author": "icfmp"
+    },
+    {
+      "id": 7317138603,
+      "html_url": "https://github.com/icfmp/Bible-Resources/issues/588#issuecomment-7317138603",
+      "body": "Released in [HMCC Modern 1.1.0](https://github.com/icfmp/Bible-Resources/releases/tag/hmcc-modern-1.1.0) via #611 (main 1baa2600f637d852a24b7b8eed85d73267ebbe49). 1 exact reversible source edits assigned to this issue; cohort evidence: [1](https://github.com/icfmp/Bible-Resources/blob/1baa2600f637d852a24b7b8eed85d73267ebbe49/sources/cleaned/commentaries/en/hmcc-modern/editorial/evidence/modern-reconciliation/COHORT_001.json).\n\nExplicit affirmative answer restored (R001).\n\n[Final live publication verification](https://github.com/icfmp/Bible-Resources/actions/runs/46686729215): 605 tests passed, official OSIS/BRNP and full native readback, public ZIP verified. Closing the accepted 1.1.0 reconciliation scope under the recorded owner authorization (https://github.com/icfmp/Bible-Resources/issues/596#issuecomment-7316733785). This does not claim independent exhaustive clause-by-clause collation or new historical witness certification. See #608–#610 for remaining classic investigations and #612 for actual packaged-reader click verification.",
+      "created_at": "2026-12-01T16:09:46Z",
+      "updated_at": "2026-12-01T16:09:46Z",
+      "author": "icfmp"
+    }
+  ],
+  "shared_central_tooling": false
+}

@@ -1,0 +1,48 @@
+{
+  "number": 602,
+  "title": "[HMCC Modern QA] Review incomplete and missing biblical reference links",
+  "body": "## Goal\n\nExecution issue for the parent audit #601; related to #559 and #587. Review the 8 cases below, discovered during the French semantic reference audit. This is not a blanket authorization to change inherited editorial decisions.\n\n## Evidence\n\n- Frozen English source baseline: `c157b1db2b2b1457c76aa6fdfab0c0df80eca9fa`.\n- Classic MHCC 1.0.0 blob: `7ee8dc3fc0bb52dce4853e70170954a4fc4c8354`.\n- HMCC Modern 1.0.0 blob: `5a060fe516d9715e868f27e315be3981ac6eb215`.\n- [Completed reference occurrence and semantic review inventory](https://github.com/icfmp/Bible-Resources/blob/2865c0786962a514c668aee85e498af146592119/sources/cleaned/commentaries/fr/hmcc-french/editorial/REFERENCE_OCCURRENCE_INVENTORY.json).\n- [Review checkpoint on #587](https://github.com/icfmp/Bible-Resources/issues/587#issuecomment-7293519256).\n- [Residual reconciliation ledger](https://github.com/icfmp/Bible-Resources/blob/6bc1529189af8bac8a7e85114cac533c0c17b143/sources/cleaned/commentaries/fr/hmcc-french/editorial/RECONCILIATION_QUEUE.json).\n\n## A. Visible citation versus active link coverage (8 cases)\n\nThese are observed discrepancies in visible citation coverage, not yet approved changes to source markup. Determine whether each is inherited from classic markup or introduced by modernization, and verify exact intended occurrence and scope.\n\n- [x] Genesis 17 — Romans 2:28–29 is displayed; only Romans 2:28 is linked.\n- [x] 2 Chronicles 9 — Ecclesiastes 2:18–19 is displayed; only verse 18 is linked.\n- [x] Isaiah 11 — Colossians 2:9 is visible without an active link.\n- [x] Isaiah 56 — outline displays verses 1–2; only verse 1 is linked.\n- [x] Isaiah 57 — outline displays verses 1–2; only verse 1 is linked.\n- [x] Isaiah 58 — outline displays verses 1–2; only verse 1 is linked.\n- [x] Matthew 1 — Psalm 132:11 is visible without an active link.\n- [x] John 20 — Romans 15:1–2 is displayed; only verse 1 is linked.\n\n## Acceptance criteria\n\n\n- Record an occurrence-level disposition for all cases in this issue: confirmed defect, intentional/inherited source decision, already tracked, or unresolved pending evidence.\n- Compare exact classic and modern OSIS, visible labels, active destinations, containing sections, note scope, and approved correction history. Consult a reliable historical concise witness when necessary; do not replace Henry's interpretation with a modern conjecture.\n- Distinguish shared classic-source defects from modern-only defects; open or link upstream/classic maintenance work where justified.\n- Apply confirmed changes only to the appropriate maintained candidate, with explicit provenance and reversible diffs; preserve frozen masters and historical releases.\n- Validate XML/OSIS, reference destinations and placement, and native SWORD readback, with representative reader checks. Obtain independent editorial review before release.\n- Link decisions back to #587 for propagation to French and future translations, and to #559 for modern maintenance. Wording/theological discrepancies remain in their separate queues (#596, #600 and related issues).\n- No publication without explicit owner approval.",
+  "html_url": "https://github.com/icfmp/Bible-Resources/issues/602",
+  "state": "closed",
+  "state_reason": "completed",
+  "created_at": "2026-11-30T22:20:38Z",
+  "updated_at": "2026-12-01T16:11:17Z",
+  "closed_at": "2026-12-01T16:11:17Z",
+  "author": "icfmp",
+  "labels": [],
+  "comments": [
+    {
+      "id": 7294808181,
+      "html_url": "https://github.com/icfmp/Bible-Resources/issues/602#issuecomment-7294808181",
+      "body": "All 8 visible citation coverage defects directly confirmed in pinned classic and Modern OSIS, with unique French anchors. French candidate link completions recorded in https://github.com/icfmp/Bible-Resources/commit/bfd8ffa6d4c8fe6581c271f3df7b1b85cf60ef9c and REFERENCE_LINK_RECONCILIATION.json. No visible text changes, existing links retained, exact reversibility checked. These are inherited markup coverage defects, not changes to Henry's theology. The original source-identity attributes remain unchanged; new references are marked BibleResourcesEditorialVisibleCitationLink. Apply equivalent reviewed changes to maintained English candidates separately; frozen English masters unchanged. Keep this issue open pending English implementation, XSD/SWORD/reader validation and independent review.",
+      "created_at": "2026-11-30T23:10:53Z",
+      "updated_at": "2026-11-30T23:10:53Z",
+      "author": "icfmp"
+    },
+    {
+      "id": 7302700435,
+      "html_url": "https://github.com/icfmp/Bible-Resources/issues/602#issuecomment-7302700435",
+      "body": "All eight visible citation completions applied with new explicitly attributed links; existing reference occurrences and visible text retained. Whole native reference containment passed; actual click testing remains pending.\n\nFirst source-bound candidate cohort: https://github.com/icfmp/Bible-Resources/commit/d3e798b4e9dbd4eb0e023067ac6165a62f30ad8e. Full successful verification https://github.com/icfmp/Bible-Resources/actions/runs/46588793016: both frozen masters authenticated, exact reversible anchors and classic evidence checked directly, unchanged annotation scopes and notes, BRNP zero findings, all 28,792 native verse addresses and 4,049 commentary sections plus 1,250 intro/outline blocks passed ordered reference/note and whitespace-insensitive text readback. Candidate SHA-256 d39dd8b365c25415b58fd21381a95c109a6f51993eeb8b38edc5c393478210fb. Exact receipts retained in commit 68ab2d86c9c9eddcaa9b6ee3804fc69a841fdf1f. Same-editor review only; reader diatheke smoke passed, not GUI link certification. Not published; keep issue open until reviewed integration.",
+      "created_at": "2026-12-01T06:17:15Z",
+      "updated_at": "2026-12-01T06:17:15Z",
+      "author": "icfmp"
+    },
+    {
+      "id": 7303357916,
+      "html_url": "https://github.com/icfmp/Bible-Resources/issues/602#issuecomment-7303357916",
+      "body": "Upstream classic cleaned backport: #608. All eight incomplete citations were confirmed inherited in the pinned classic projection. Reuse the already validated French and Modern candidate occurrence receipts; do not redo the semantic audit.",
+      "created_at": "2026-12-01T06:51:15Z",
+      "updated_at": "2026-12-01T06:51:15Z",
+      "author": "icfmp"
+    },
+    {
+      "id": 7317170893,
+      "html_url": "https://github.com/icfmp/Bible-Resources/issues/602#issuecomment-7317170893",
+      "body": "Released in [HMCC Modern 1.1.0](https://github.com/icfmp/Bible-Resources/releases/tag/hmcc-modern-1.1.0) via #611 (main 1baa2600f637d852a24b7b8eed85d73267ebbe49). 8 exact reversible source edits assigned to this issue; cohort evidence: [1](https://github.com/icfmp/Bible-Resources/blob/1baa2600f637d852a24b7b8eed85d73267ebbe49/sources/cleaned/commentaries/en/hmcc-modern/editorial/evidence/modern-reconciliation/COHORT_001.json).\n\nAll eight explicit incomplete citation occurrences corrected (R017–R024). Classic backport stays in #608.\n\n[Final live publication verification](https://github.com/icfmp/Bible-Resources/actions/runs/46686729215): 605 tests passed, official OSIS/BRNP and full native readback, public ZIP verified. Closing the accepted 1.1.0 reconciliation scope under the recorded owner authorization (https://github.com/icfmp/Bible-Resources/issues/596#issuecomment-7316733785). This does not claim independent exhaustive clause-by-clause collation or new historical witness certification. See #608–#610 for remaining classic investigations and #612 for actual packaged-reader click verification.",
+      "created_at": "2026-12-01T16:10:55Z",
+      "updated_at": "2026-12-01T16:10:55Z",
+      "author": "icfmp"
+    }
+  ],
+  "shared_central_tooling": false
+}

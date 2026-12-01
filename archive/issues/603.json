@@ -1,0 +1,72 @@
+{
+  "number": 603,
+  "title": "[HMCC Modern QA] Verify inherited reference associations and editorial note placement",
+  "body": "## Goal\n\nExecution issue for the parent audit #601; related to #559 and #587. Review the 10 cases below, discovered during the French semantic reference audit. This is not a blanket authorization to change inherited editorial decisions.\n\n## Evidence\n\n- Frozen English source baseline: `c157b1db2b2b1457c76aa6fdfab0c0df80eca9fa`.\n- Classic MHCC 1.0.0 blob: `7ee8dc3fc0bb52dce4853e70170954a4fc4c8354`.\n- HMCC Modern 1.0.0 blob: `5a060fe516d9715e868f27e315be3981ac6eb215`.\n- [Completed reference occurrence and semantic review inventory](https://github.com/icfmp/Bible-Resources/blob/2865c0786962a514c668aee85e498af146592119/sources/cleaned/commentaries/fr/hmcc-french/editorial/REFERENCE_OCCURRENCE_INVENTORY.json).\n- [Review checkpoint on #587](https://github.com/icfmp/Bible-Resources/issues/587#issuecomment-7293519256).\n- [Residual reconciliation ledger](https://github.com/icfmp/Bible-Resources/blob/6bc1529189af8bac8a7e85114cac533c0c17b143/sources/cleaned/commentaries/fr/hmcc-french/editorial/RECONCILIATION_QUEUE.json).\n\n## B. Reference placement, source association and editorial-note scope (10 cases)\n\n- [x] 1 Kings 6 — Mark 5:27 association with the image; inherited in classic and modern. Historical witness required before changing the target.\n- [x] Song of Solomon 1 — Song 1:7–8 editorial note attached to Song 1:1; review intended scope and approved correction provenance.\n- [x] Jeremiah 50 — eight links in two editorial notes attached to the first commentary section, with ranges extending across the chapter. Verify intended scope; account for malformed classic link endpoints and prior approved corrections.\n- [x] Matthew 3 — Zechariah 13:1 belongs in the restored fountain clause; classic support confirmed. **Already tracked in #598**: cross-reference its resolution here, do not implement a competing correction.\n- [x] Matthew 3 — Isaiah 21:10 secondary-witness placement caution; verify association.\n- [x] Matthew 4 — Deuteronomy 8:3 secondary-witness placement caution; verify association.\n- [x] Matthew 12 — Genesis 4:7 secondary-witness attribution; verify relevance and provenance.\n- [x] Matthew 23 — Deuteronomy 11:13–21 appears in two separate editorial notes. Determine whether repetition is meaningful; do not automatically deduplicate.\n- [x] John 8 — Exodus 14:13 inherited source-associated citation; verify intended relevance.\n- [x] Hebrews 2 — Psalm 18:2 inherited citation; verify intended relevance.\n\n## Acceptance criteria\n\n\n- Record an occurrence-level disposition for all cases in this issue: confirmed defect, intentional/inherited source decision, already tracked, or unresolved pending evidence.\n- Compare exact classic and modern OSIS, visible labels, active destinations, containing sections, note scope, and approved correction history. Consult a reliable historical concise witness when necessary; do not replace Henry's interpretation with a modern conjecture.\n- Distinguish shared classic-source defects from modern-only defects; open or link upstream/classic maintenance work where justified.\n- Apply confirmed changes only to the appropriate maintained candidate, with explicit provenance and reversible diffs; preserve frozen masters and historical releases.\n- Validate XML/OSIS, reference destinations and placement, and native SWORD readback, with representative reader checks. Obtain independent editorial review before release.\n- Link decisions back to #587 for propagation to French and future translations, and to #559 for modern maintenance. Wording/theological discrepancies remain in their separate queues (#596, #600 and related issues).\n- No publication without explicit owner approval.\n\n**1.1.0 checklist meaning:** checked denotes a recorded disposition, including accepted retention or transfer of unresolved historical evidence to #608/#610; it does not assert every target or name was changed or historically certified.",
+  "html_url": "https://github.com/icfmp/Bible-Resources/issues/603",
+  "state": "closed",
+  "state_reason": "completed",
+  "created_at": "2026-11-30T22:20:40Z",
+  "updated_at": "2026-12-01T16:11:20Z",
+  "closed_at": "2026-12-01T16:11:20Z",
+  "author": "icfmp",
+  "labels": [],
+  "comments": [
+    {
+      "id": 7293843660,
+      "html_url": "https://github.com/icfmp/Bible-Resources/issues/603#issuecomment-7293843660",
+      "body": "New targeted comparison during #587: pinned classic chapter reading Matt.3.7–12 explicitly places Isa.21.10 immediately after the statement that the outward church is Christ's floor. French restores this clause in commit c624db92e877798d826e910091148b8ef8080e33, preserving the existing active reference and ordered tags. Review exact classic master and historical provenance before applying the corresponding modern-English correction. Matt.4 Deut.8.3 is indeed present in the pinned classic discussion of the tempter's omitted phrase in the second temptation; contextual mismatch remains unresolved. 1Kgs.6 Mark.5.27 likewise persists in pinned classic; historical witness still required. No checkbox closed.",
+      "created_at": "2026-11-30T22:26:12Z",
+      "updated_at": "2026-11-30T22:26:12Z",
+      "author": "icfmp"
+    },
+    {
+      "id": 7293998388,
+      "html_url": "https://github.com/icfmp/Bible-Resources/issues/603#issuecomment-7293998388",
+      "body": "Final #587 comparisons: Matt.12.9–13 classic explicitly attaches Gen.4.7 to acceptable mercy works; John.8.48–53 classic associates Exod.14.13 with believers going where death is no more; Heb.2.10–13 classic explicitly lists Ps.18.2 among three citations, contextual difficulty remains. Song.1 classic outline has visible Song.1.7–8 but malformed linked target 1Cor.7.8; Jer.50 classic outline composite ranges have malformed endpoints; Matt.23 classic visible Deut.11.13–21 but malformed linked target Deut.9.13–21; modern's two approved notes repeat corrected target. French preserves all existing note/link decisions pending source review. No checkbox closed.",
+      "created_at": "2026-11-30T22:33:16Z",
+      "updated_at": "2026-11-30T22:33:16Z",
+      "author": "icfmp"
+    },
+    {
+      "id": 7294808933,
+      "html_url": "https://github.com/icfmp/Bible-Resources/issues/603#issuecomment-7294808933",
+      "body": "French candidate #587 has now checked exact pinned classic source associations and current manuscript. Matt.12 Gen.4.7 and John.8 Exod.14.13 retained with distinct provenance notes; Heb.2 Ps.18.2, Matt.4 Deut.8.3 and 1Kgs.6 Mark.5.27 need witness evidence before changing any target. Song.1, Jer.50 and Matt.23 retain prior approved note identities and destinations pending placement decisions; no silent relocation/deduplication. See https://github.com/icfmp/Bible-Resources/commit/bfd8ffa6d4c8fe6581c271f3df7b1b85cf60ef9c. No source/reader certification.",
+      "created_at": "2026-11-30T23:10:55Z",
+      "updated_at": "2026-11-30T23:10:55Z",
+      "author": "icfmp"
+    },
+    {
+      "id": 7302965412,
+      "html_url": "https://github.com/icfmp/Bible-Resources/issues/603#issuecomment-7302965412",
+      "body": "All ten cases inspected against exact paired chapter packets and prior approved correction record. R084 restores the Matt.3.7–12 threshing-floor clause and existing Isa.21.10 occurrence; #598 already restores Zech.13.1. Confirmed source associations Matt.12 and John.8 retained. Three historically uncertain references (1Kgs.6, Matt.4, Heb.2) retained pending better evidence. Song.1, Jer.50 and Matt.23 notes match previous approved source-first ordinals and destinations; do not silently relocate or deduplicate. Full dispositions and two exact edits in https://github.com/icfmp/Bible-Resources/commit/d84eefdfe118c2bb48d067e9dbab11b813f0c7c8; new validation pending. Keep open for unresolved witness/placement decisions.",
+      "created_at": "2026-12-01T06:31:08Z",
+      "updated_at": "2026-12-01T06:31:08Z",
+      "author": "icfmp"
+    },
+    {
+      "id": 7302983109,
+      "html_url": "https://github.com/icfmp/Bible-Resources/issues/603#issuecomment-7302983109",
+      "body": "Cumulative validation of 85 exact candidate edits across 46 chapters passed in https://github.com/icfmp/Bible-Resources/actions/runs/46591017782. Receipt retained at https://github.com/icfmp/Bible-Resources/commit/0c8f63aa5761c196b0e88acf9d61ff643e146f7c. BRNP zero findings; all native source text/reference/note containment checks passed; no missing or extra verse addresses, unchanged section scopes and note identities. No independent review, GUI link certification, integration or publication claimed. R084 validated, three inherited context questions remain, approved note scopes preserved.",
+      "created_at": "2026-12-01T06:32:04Z",
+      "updated_at": "2026-12-01T06:32:04Z",
+      "author": "icfmp"
+    },
+    {
+      "id": 7303358700,
+      "html_url": "https://github.com/icfmp/Bible-Resources/issues/603#issuecomment-7303358700",
+      "body": "Shared classic citation/target maintenance is tracked in #608. Historical prose lacunae are in #609 and outlines in #610. Modern-only Matthew 3 omissions remain here/#598; preserve already approved correction identities and note scopes.",
+      "created_at": "2026-12-01T06:51:17Z",
+      "updated_at": "2026-12-01T06:51:17Z",
+      "author": "icfmp"
+    },
+    {
+      "id": 7317172004,
+      "html_url": "https://github.com/icfmp/Bible-Resources/issues/603#issuecomment-7317172004",
+      "body": "Released in [HMCC Modern 1.1.0](https://github.com/icfmp/Bible-Resources/releases/tag/hmcc-modern-1.1.0) via #611 (main 1baa2600f637d852a24b7b8eed85d73267ebbe49). 1 exact reversible source edits assigned to this issue; cohort evidence: [4](https://github.com/icfmp/Bible-Resources/blob/1baa2600f637d852a24b7b8eed85d73267ebbe49/sources/cleaned/commentaries/en/hmcc-modern/editorial/evidence/modern-reconciliation/COHORT_004.json).\n\nAll ten occurrence dispositions documented; R084 restores the Isaiah 21:10 clause and R007 under #598 restores the fountain reference. Preserve approved note scopes, distinct identities and historical targets where uncertain. Remaining classic investigation in #608.\n\n[Final live publication verification](https://github.com/icfmp/Bible-Resources/actions/runs/46686729215): 605 tests passed, official OSIS/BRNP and full native readback, public ZIP verified. Closing the accepted 1.1.0 reconciliation scope under the recorded owner authorization (https://github.com/icfmp/Bible-Resources/issues/596#issuecomment-7316733785). This does not claim independent exhaustive clause-by-clause collation or new historical witness certification. See #608–#610 for remaining classic investigations and #612 for actual packaged-reader click verification.",
+      "created_at": "2026-12-01T16:10:58Z",
+      "updated_at": "2026-12-01T16:10:58Z",
+      "author": "icfmp"
+    }
+  ],
+  "shared_central_tooling": false
+}

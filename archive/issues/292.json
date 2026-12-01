@@ -1,0 +1,40 @@
+{
+  "number": 292,
+  "title": "[CI maintenance] Stop running MHCC-only reader checks for unrelated MHC intake changes",
+  "body": "## Reproducible trigger mismatch\n\nDuring [draft MHC intake PR #286](https://github.com/icfmp/Bible-Resources/pull/286), changes to `config/commentary-intake/mhc-crosswire.json` trigger several **MHCC-only** reader or packaging workflows because their `pull_request.paths` include `config/commentary-intake/**` but their default `RESOURCE_ID` is **`mhcc-crosswire`**. Some workflows additionally hardcode `BRMHCC` identities or assert `mhcc-crosswire`.\n\nExamples:\n- `.github/workflows/commentary-private-candidate-xiphos-gui.yml` (explicit MHCC-only assertion): [PR run #44035649625](https://github.com/icfmp/Bible-Resources/actions/runs/44035649625) failed its **MHCC** GUI excerpt gate. This is **not** evidence that MHC failed.\n- `.github/workflows/commentary-zcom-private-candidate.yml` (fixed BRMHCCReview / BRMHCC matrix).\n- `.github/workflows/commentary-zcom-andbible-android.yml` (defaults to MHCC on PR), and `.github/workflows/commentary-zcom-xiphos-private-smoke.yml` (same default).\n\nConversely, [the MHC-specific real JSword workflow #44043840127](https://github.com/icfmp/Bible-Resources/actions/runs/44043840127) explicitly chooses `mhc-crosswire` and successfully checks the **corrected full MHC candidate**.\n\n## Acceptance\n\n- [ ] For workflows with **fixed MHCC-only IDs/assertions**, scope PR path triggers to the exact MHCC manifest; keep generic code-change triggers and explicit manual dispatch intact.\n- [ ] For genuinely **source-neutral** workflows, choose the actual modified manifest(s) rather than silently substituting MHCC. Reuse the source-selection pattern already used by `commentary-anchor-parity.yml`.\n- [ ] Test a changed MHC manifest does not run MHCC-only reader gates or mislabel their results as MHC evidence; a changed MHCC manifest must still run its relevant checks.\n- [ ] Avoid treating automatic GUI failures for an unrelated module as a content/compatibility verdict for MHC.\n- [ ] Do not alter historical commentary text, module identities, licenses or release/catalogue data.\n\n**Scope:** CI source selection and signal quality only. Separate from MHC editorial, reader, and redistribution rights decisions in #285. No module or release change is proposed.",
+  "html_url": "https://github.com/icfmp/Bible-Resources/issues/292",
+  "state": "closed",
+  "state_reason": "completed",
+  "created_at": "2026-11-17T08:12:50Z",
+  "updated_at": "2026-11-17T10:31:30Z",
+  "closed_at": "2026-11-17T10:31:30Z",
+  "author": "icfmp",
+  "labels": [],
+  "comments": [
+    {
+      "id": 6942742073,
+      "html_url": "https://github.com/icfmp/Bible-Resources/issues/292#issuecomment-6942742073",
+      "body": "## Standalone fix prepared — PR #293 (2026-11-17)\n\n[PR #293](https://github.com/icfmp/Bible-Resources/pull/293) applies the scoped CI trigger correction directly against `main`, independently of unpublished/research-only MHC PR #286. Four original MHCC workflows now respond to `config/commentary-intake/mhcc-crosswire.json` instead of any commentary manifest. Shared-script and manual-dispatch triggers are preserved; the generic intake and reference-anchor workflows remain source-neutral.\n\nThree offline regression tests cover both affected manifestations and unrelated MHC, manual entry, and source-neutral behavior. Earlier identical patch in [MHC research CI Validate #44045903514](https://github.com/icfmp/Bible-Resources/actions/runs/44045903514) and [Tool registry #44045903549](https://github.com/icfmp/Bible-Resources/actions/runs/44045903549) passed. Standalone PR #293 must be validated separately before merge.\n\nAn existing MHCC virtual-Xiphos GUI focus/selection failure (e.g., #44044555200) is **not** evidence about the MHC module, nor a failure of source-scoping test. Module text, ownership/rights, and catalogues are untouched.",
+      "created_at": "2026-11-17T08:24:18Z",
+      "updated_at": "2026-11-17T08:24:18Z",
+      "author": "icfmp"
+    },
+    {
+      "id": 6942914314,
+      "html_url": "https://github.com/icfmp/Bible-Resources/issues/292#issuecomment-6942914314",
+      "body": "## Post-merge independent verification on the original MHC intake PR (2026-11-17)\n\nAfter PR #293 merged into `main` (commit `b9b7a242da07fc3c4cabeddc26f630967dc48cb9`), MHC research PR #286 merged that new `main` as its **second parent**, preserving byte-identical original MHC research tree (commit `ffb8fda3d4af54acef8c28332a04b7df2e9d981c`).\n\nOn the new actual GitHub PR event, **no unrelated four MHCC-only original module reader workflows were dispatched**. MHC's dynamic generic source selector and dedicated full-reconstruction/JSword workflow were dispatched as intended. Initial new-revision checks: [Validate #44047443962](https://github.com/icfmp/Bible-Resources/actions/runs/44047443962) **PASS**, [tool registry #44047443951](https://github.com/icfmp/Bible-Resources/actions/runs/44047443951) **PASS**, [generic intake #44047443971](https://github.com/icfmp/Bible-Resources/actions/runs/44047443971) **PASS**. The MHC native-anchor and dedicated JSword jobs were still running at the time of this comment; do not report them as complete.\n\nThis is an **actual end-to-end CI trigger observation**, beyond the added unit tests: MHC-only changed resources no longer spuriously report MHCC Xiphos/Android outcomes. #292 is correctly closed; #286 remains a draft research PR, never a released resource.",
+      "created_at": "2026-11-17T08:32:38Z",
+      "updated_at": "2026-11-17T08:32:38Z",
+      "author": "icfmp"
+    },
+    {
+      "id": 6945418315,
+      "html_url": "https://github.com/icfmp/Bible-Resources/issues/292#issuecomment-6945418315",
+      "body": "## Follow-up: one additional workflow has the same MHCC-only dispatch bug (2026-11-17)\n\nWhile running the independent MHC whole-volume textual comparison on draft PR #286, `.github/workflows/commentary-evidence.yml` fired on `config/commentary-intake/mhc-crosswire.json` because it still has `config/commentary-intake/**` in `pull_request.paths`, while **both jobs default to `RESOURCE_ID=mhcc-crosswire`**. The source-witness job calls `scripts/commentary_witness.py`, which explicitly accepts only a **CCEL plaintext `.txt`** original; the actual MHC witness is a separately pinned **six-volume XML** collection and cannot be safely substituted. Thus this workflow is MHCC-only in its current contract, despite a generic name.\n\nThe resulting red [run #44063559716](https://github.com/icfmp/Bible-Resources/actions/runs/44063559716) is **not an MHC regression**: the private metadata artifact records `resource_id: mhcc-crosswire` and `Upstream SWORD package drift; native scan aborted before untrusted extraction` (MHCC pinned stock ZIP changed upstream). This existing source drift MUST NOT be silently re-pinned or accepted as an MHC fault.\n\nProposed bounded completion of #292: restrict only this MHCC-only workflow's manifest path filter to `config/commentary-intake/mhcc-crosswire.json` (keeping generic script/test changes and manual research dispatch), and extend the existing `test_commentary_ci_source_scoping.py` regression inventory. Treat any actual MHCC upstream archive drift under separate MHCC source review if needed. No original commentary, release or module edited.",
+      "created_at": "2026-11-17T10:28:31Z",
+      "updated_at": "2026-11-17T10:28:31Z",
+      "author": "icfmp"
+    }
+  ],
+  "shared_central_tooling": true
+}

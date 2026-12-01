@@ -1,0 +1,80 @@
+{
+  "number": 608,
+  "title": "[MHCC classic cleaned] Backport verified biblical citation coverage and reconcile inherited targets",
+  "body": "## Scope\n`sources/cleaned/commentaries/en/mhcc-crosswire/mhcc.osis.xml` (published classic MHCC 1.0.0, Git blob `7ee8dc3fc0bb52dce4853e70170954a4fc4c8354`, SHA-256 `6e692fe887b0952bda540599b99c2c39d4b71a9f3d8e32a443db405bf53da52e`). This is the maintained, source-attested reconstructed cleaned OSIS, not the recovered original authoring OSIS. Preserve frozen historical releases and upstream stock archive.\n\nThe published French derivative already completes eight explicit citations; the English Modern reconciliation candidate has equivalent validated edits (R017–R024, #602). Direct comparison of the frozen classic chapter packet projections at `354b145094512d69ec5649a39338a9989cd5fe0e` confirms all eight incomplete active targets were inherited from classic, not introduced by modernization. Reuse [French occurrence receipts](https://github.com/icfmp/Bible-Resources/blob/main/sources/cleaned/commentaries/fr/hmcc-french/editorial/REFERENCE_LINK_RECONCILIATION.json) and [Modern dispositions](https://github.com/icfmp/Bible-Resources/blob/d84eefdfe118c2bb48d067e9dbab11b813f0c7c8/sources/cleaned/commentaries/en/hmcc-modern/editorial/evidence/modern-reconciliation/REFERENCE_OUTLINE_DISPOSITIONS.json).\n\n## Confirmed visible citation coverage (8 occurrences)\n- [ ] Gen.17 — `Ro 2:28, 29`: existing Rom.2.28; link missing Rom.2.29.\n- [ ] 2Chr.9 — `Ec 2:18, 19`: add Eccl.2.19.\n- [ ] Isa.11 — `Col. 1:19; 2:9`: add Col.2.9.\n- [ ] Isa.56, 57, 58 — three original outlines display verses 1,2 with only verse 1 linked; add respective verse 2 coverage without changing native entry ownership.\n- [ ] Matt.1 — `Psa 89:3, &c.; 132:11`: add Ps.132.11.\n- [ ] John.20 — `Ro 15:1, 2`: add Rom.15.2.\n\n## Existing derivative corrections to backport or verify\n- [ ] Rom.13.1–7 — classic exact XML links `2Cor.2.2` on the second verse of visible `1Ti 2:1, 2`; both derivatives already use `1Tim.2.2`. Correct active destination if still present, keep visible text and provenance; historical printing not needed to establish explicit label/destination mismatch.\n- [ ] Song.1 — visible 1:7–8 versus classic target 1Cor.7.8; inspect prior approved ordinal 6 and the existing closed #273 alias/range work. This is citation markup, not a request to repeat native alias repairs. Reuse approved destinations and preserve source reading.\n- [ ] Jer.50 — two malformed classic composite outline endpoints, eight approved destinations; reuse prior decisions without changing section ownership or conflating distinct ranges.\n- [ ] Matt.23 — reuse distinct approved phylactery correction records (including the repeated Deut.11.13–21 destination); do not deduplicate separate occurrences or silently relocate notes.\n\n## Historically uncertain or intentionally retained references\n- [ ] 1Kgs.6 Mark.5.27, Matt.4 Deut.8.3, Heb.2 Ps.18.2: preserve attributed classic targets pending credible concise witness; no inferred replacement.\n- [ ] Eccl.10 Isa.25.8 versus derivative Isa.35.8, Acts.4 abbreviated `Is 17`: examine recorded witness dossiers; no conjectural target.\n- [ ] Matt.12 Gen.4.7 and John.8 Exod.14.13: exact classic associations are attested, not proven defects; retain unless new evidence establishes an error.\n- Matt.3 Zech.13.1 and Isa.21.10 are already present in classic at the attested clauses; omissions are Modern-only (#598/#603), outside classic backport scope.\n\nEvidence: #602, #603, #601; [historical worklist](https://github.com/icfmp/Bible-Resources/blob/main/sources/cleaned/commentaries/fr/hmcc-french/editorial/HISTORICAL_WITNESS_WORKLIST.json); previous approved source-first correction record in `sources/cleaned/commentaries/en/hmcc-modern/editorial/evidence/OWNER_EDITORIAL_DECISIONS_2026-11-19.json`. Preserve current classic markup wherever prior corrections are already present.\n## Acceptance and propagation\n- Reuse the derivative evidence, not a new whole-corpus editorial audit. Authenticate actual current classic source and exact scoped occurrence before each change; distinguish already-corrected, confirmed markup defect, attested textual erratum, authorial interpretation and unresolved conjecture.\n- Keep historical readings and exact before/after reversible evidence, with original source provenance, editorial attribution and scope. No silent alteration; no per-edition renderer workaround.\n- Use existing classic reconstructed-OSIS/source-attested native rebuild and release checks, preserving original K/I/TOP entry ownership, section boundaries, native aliases and unrelated prose, links and notes. Update affected source/native proof and registry as appropriate. Validate official XSD/BRNP and full native corpus/readback; test representative actual reader passages, distinguish displayed links from activation. Do not treat modern container-chapter counts as classic native key counts.\n- Compare approved fixes with published CCMH 1.0.0 and HMCC Modern candidate: retain fixes already present, propagate only outstanding approved deltas, with exact source-version evidence. No automatic rewriting of derivatives or new full translation review. Update the linked Modern issues and #587 via traceable follow-up. Obtain explicit owner approval for substantive textual decisions and any new release; no publication authorized by this tracking issue.",
+  "html_url": "https://github.com/icfmp/Bible-Resources/issues/608",
+  "state": "closed",
+  "state_reason": "completed",
+  "created_at": "2026-12-01T06:50:49Z",
+  "updated_at": "2026-12-01T17:26:13Z",
+  "closed_at": "2026-12-01T17:26:13Z",
+  "author": "icfmp",
+  "labels": [],
+  "comments": [
+    {
+      "id": 7317137627,
+      "html_url": "https://github.com/icfmp/Bible-Resources/issues/608#issuecomment-7317137627",
+      "body": "Modern 1.1.0 is now published (PR #611, verified live release). Retain this classic-source follow-up. In addition to existing cases, consolidate the still-unverified native placement/label questions from #593–#595: fragmented reference labels in 1 Corinthians 13, 15, 16; the Hebrews 11:39 transition at the end of 11:32–38; and Jude 17–23 transition (classic projected Judg.1.17–23 vs the previously corrected Jude.1.17–23). Retain existing derivative targets/scopes unless actual native/source evidence warrants a change. These are investigation items, not confirmed defects; avoid redundant whole-corpus review. Packaged reader click verification tracked separately in #612.",
+      "created_at": "2026-12-01T16:09:44Z",
+      "updated_at": "2026-12-01T16:09:44Z",
+      "author": "icfmp"
+    },
+    {
+      "id": 7318361084,
+      "html_url": "https://github.com/icfmp/Bible-Resources/issues/608#issuecomment-7318361084",
+      "body": "Carry-forward source reconciliation (no renewed editorial audit): 59 exact scoped reversible operations total across #608–#610, with 398 affected native K addresses, all 28,742 K / 1,255 I / 2 TOP entries preserved, unchanged adjacent link topology and all 24 historical aliases, official XSD/BRNP zero findings. Validation https://github.com/icfmp/Bible-Resources/actions/runs/46693267095. All eight visible citation omissions and the prior 15 owner-approved citation decisions are incorporated, with contextual Rom.13 correction and retained uncertain associations. Candidate source SHA-256 6b49161bb0602bc18ce6605062a168951a7a4a5ad86eabb3ed8cded7b1cea270. Preparing exact unpublished 1.1.0 package; explicit release approval still required. #609/#610 dispositions retained in PRIOR_DECISION_CARRY_FORWARD.json.",
+      "created_at": "2026-12-01T16:51:49Z",
+      "updated_at": "2026-12-01T16:51:49Z",
+      "author": "icfmp"
+    },
+    {
+      "id": 7318514901,
+      "html_url": "https://github.com/icfmp/Bible-Resources/issues/608#issuecomment-7318514901",
+      "body": "Unpublished 1.1.0 candidate is now retained in commit fb6fd9e277bebde8eb415bc5ec02fe2704dd10f0, including source/native ledgers, exact seven-member payload, deterministic package SHA-256 b00fa7aab49dba32797ceedd0c022e9aaf8000153e9252f18560f715419a16b5 (2,474,870 bytes), and nine actual diatheke samples (run https://github.com/icfmp/Bible-Resources/actions/runs/46696250665). Archived classic 1.0.0 source and nine release evidence files byte-for-byte; seven live French/Modern witness pins relocated to that archived source. Extended existing compiled-commentary gate to chained semantic revisions, requiring exact ledger replay and pinned prior source/native/reader evidence. Integration rehearsal https://github.com/icfmp/Bible-Resources/actions/runs/46697140122 succeeded: 49 current regression/architecture tests, six negative checks, all seven release plans, both derivative ZIPs unchanged. Synthetic authorization used only in disposable checkout; pending plans remain unauthorized. A redundant package workflow rerun refused to overwrite the existing archive; retained candidate unaffected. Next: explicit owner approval of classic 1.1.0 (retaining unresolved historical readings), canonical promotion, remove temporary staging/write workflows, full PR CI and verified publication. #608–#610 remain open. No new historical certification or GUI-click/Flatpak validation claimed.",
+      "created_at": "2026-12-01T16:57:24Z",
+      "updated_at": "2026-12-01T16:57:24Z",
+      "author": "icfmp"
+    },
+    {
+      "id": 7318599067,
+      "html_url": "https://github.com/icfmp/Bible-Resources/issues/608#issuecomment-7318599067",
+      "body": "Owner explicitly authorized publication of MHCC classic 1.1.0 on 2026-12-01, including the documented retained historical readings, merge, deployment, and closure of #608–#610 for their resolved scope. Authorization applies to the validated candidate at fb6fd9e277bebde8eb415bc5ec02fe2704dd10f0; pending Flatpak GUI checks remain explicitly unverified. Proceed through canonical promotion and normal CI/release gates.",
+      "created_at": "2026-12-01T17:00:31Z",
+      "updated_at": "2026-12-01T17:00:31Z",
+      "author": "icfmp"
+    },
+    {
+      "id": 7318743646,
+      "html_url": "https://github.com/icfmp/Bible-Resources/issues/608#issuecomment-7318743646",
+      "body": "Owner release approval recorded in #608 (comment 7318599067). Canonical promotion d19cda0c6a67b6b53180f40fb68d364a76d5bc68 is in PR #613; architecture and immutable historical release checks passed. Full Validate run 46698614337 and independent Xiphos read-only run 46698830111 are pending. Keep this issue open until verified release and public catalogue, then close only the resolved carry-forward scope; record outstanding historical witness questions and manual Flatpak QA separately. No new historical certification or effective publication claimed.",
+      "created_at": "2026-12-01T17:05:43Z",
+      "updated_at": "2026-12-01T17:05:43Z",
+      "author": "icfmp"
+    },
+    {
+      "id": 7318815816,
+      "html_url": "https://github.com/icfmp/Bible-Resources/issues/608#issuecomment-7318815816",
+      "body": "Independent real Xiphos QA now passed 9/9 on the exact promoted candidate: https://github.com/icfmp/Bible-Resources/actions/runs/46698830111. Residual historical witness proposals and unverified manual GUI/Flatpak checks are preserved in successor #614, to be activated after verified 1.1.0 publication. Keep the current issue open until the release and live catalogue are verified. PR #613 is still gated by full Validate 46698614337.",
+      "created_at": "2026-12-01T17:08:20Z",
+      "updated_at": "2026-12-01T17:08:20Z",
+      "author": "icfmp"
+    },
+    {
+      "id": 7318966797,
+      "html_url": "https://github.com/icfmp/Bible-Resources/issues/608#issuecomment-7318966797",
+      "body": "Required Validate run 46699711670 passed on f9e3d588f77c1136f0b8a67b2e1a38e632995d11. PR #613 merged normally after all pre-merge gates, including Xiphos 9/9, architecture and previous release checks. Main merge SHA 3740be892e52bd285768d3f7ea9c885701e6853e. Next: verify Pages release-before-catalogue workflow and actual public 1.1.0 ZIP; do not close #608–#610 until verified. Residual research and manual GUI QA preserved in #614.",
+      "created_at": "2026-12-01T17:13:53Z",
+      "updated_at": "2026-12-01T17:13:53Z",
+      "author": "icfmp"
+    },
+    {
+      "id": 7319295041,
+      "html_url": "https://github.com/icfmp/Bible-Resources/issues/608#issuecomment-7319295041",
+      "body": "Verified citation and reference-link reconciliation published. Retained uncertain citation readings are not declared resolved.\n\nPublication verified on protected main at 3740be892e52bd285768d3f7ea9c885701e6853e. [MHCC 1.1.0 release](https://github.com/icfmp/Bible-Resources/releases/tag/mhcc-1.1.0), exact ZIP 2,474,870 bytes, SHA-256 b00fa7aab49dba32797ceedd0c022e9aaf8000153e9252f18560f715419a16b5. [Publication workflow](https://github.com/icfmp/Bible-Resources/actions/runs/46700648520) passed 605 tests, verified release assets before Pages, and independently downloaded and checked the live HTTPS catalogue and whole ZIP hashes of all seven approved modules. Independent Xiphos/diatheke 9/9. Closing only the owner-approved, reconciled 1.1.0 scope; unresolved historical readings, secondary-witness proposals, manual Flatpak and GUI reference-click QA remain tracked in #614. No new historical certification or exhaustive GUI acceptance is claimed.",
+      "created_at": "2026-12-01T17:26:11Z",
+      "updated_at": "2026-12-01T17:26:11Z",
+      "author": "icfmp"
+    }
+  ],
+  "shared_central_tooling": false
+}

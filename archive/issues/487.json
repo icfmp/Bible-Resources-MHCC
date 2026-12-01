@@ -1,0 +1,40 @@
+{
+  "number": 487,
+  "title": "[MHCC] Investigate original CrossWire SWORD archive SHA-256 drift",
+  "body": "## Observation (2026-11-22)\n\nThe existing read-only `commentary-intake` workflow for `mhcc-crosswire` fails **before any reader sample probe** with:\n\n`Original SWORD archive SHA-256 changed; do not silently repin`\n\nEvidence: [Actions run 45047991224](https://github.com/icfmp/Bible-Resources/actions/runs/45047991224), job `Read-only intake (mhcc-crosswire)`.\n\nThe mismatch was surfaced incidentally during script cleanup PR #484; it is not caused by moving the isolated SWORD sample reader because the intake aborts at the original-archive identity gate first.\n\n## Follow-up\n\n- Review the exact pinned original revision and SHA-256 against the current CrossWire archive **without modifying the pinned manifest**.\n- Determine whether upstream bytes, packaging, version, metadata, or source identity changed; compare safely against the independently preserved original and published source evidence.\n- Preserve historical hashes and edition decisions; do not silently repin, overwrite approved originals, or infer compatibility.\n- Treat any changed original as a separate reviewed source revision. No publication or editorial approval is implied by this issue.\n\nThis issue concerns source integrity, not a request to restore obsolete pilots.",
+  "html_url": "https://github.com/icfmp/Bible-Resources/issues/487",
+  "state": "closed",
+  "state_reason": "completed",
+  "created_at": "2026-11-22T17:13:49Z",
+  "updated_at": "2026-11-24T11:26:57Z",
+  "closed_at": "2026-11-24T11:26:57Z",
+  "author": "icfmp",
+  "labels": [],
+  "comments": [
+    {
+      "id": 7087160602,
+      "html_url": "https://github.com/icfmp/Bible-Resources/issues/487#issuecomment-7087160602",
+      "body": "Reconfirmed unchanged original-archive mismatch during [PR #519](https://github.com/icfmp/Bible-Resources/pull/519): [Actions run 45079802679](https://github.com/icfmp/Bible-Resources/actions/runs/45079802679) selected the historical fallback `mhcc-crosswire` on a PR modifying only the generic ZIP library, and its live fetch stopped with `Original SWORD archive SHA-256 changed; do not silently repin`. No source, original archive pin or publication metadata was changed. PR #519 removed that **unrelated PR-code fallback**, so library-only PRs no longer fetch a moving upstream archive; explicit import workflows and actual edited source manifests still perform the strict fail-closed hash check. The underlying live upstream drift remains **unresolved and open in this issue**; investigate source identity/packaging/bytes independently, do not repin automatically.",
+      "created_at": "2026-11-22T22:53:55Z",
+      "updated_at": "2026-11-22T22:53:55Z",
+      "author": "icfmp"
+    },
+    {
+      "id": 7130016985,
+      "html_url": "https://github.com/icfmp/Bible-Resources/issues/487#issuecomment-7130016985",
+      "body": "Classical MHCC maintenance resumed in draft PR #555. First independent checkpoint compares the actually downloaded immutable published 0.1.0 and 0.1.1 ZIPs, all raw occupied native entries and independent index, all historical approved deltas, the precise Genesis 5 reversible erratum scope in the reconstructed OSIS, and the current upstream ZIP/native members without altering historical pins. No publication, source editing, or repinning until the technical results are available. Modern issue #517 remains separate.",
+      "created_at": "2026-11-24T11:22:38Z",
+      "updated_at": "2026-11-24T11:22:38Z",
+      "author": "icfmp"
+    },
+    {
+      "id": 7130110256,
+      "html_url": "https://github.com/icfmp/Bible-Resources/issues/487#issuecomment-7130110256",
+      "body": "Resolved investigation in [native CI](https://github.com/icfmp/Bible-Resources/actions/runs/45384038277): current CrossWire archive SHA-256 36fc8aa1b136a7ed86c0ff3f460509c8eb3cdcac988f884b2a033786b2f04af3 (1,773,039 bytes), config SHA-256 11ba831f6f59da3ddd90cb3149692298d3708802babe9d3d95fbab5cfef9a892, declared version 2.0. All six actual native data files byte-identical to the immutable original-stock-derived 0.1.0 release; all 29,975 raw native entries equal, with no added/removed/changed keys. The original native corpus SHA-256 8abd8bedb4eb0ff425999a9435e18d3c302d3a4f47863e3af5b1de36dfd538e6 matches. Archive/config metadata drift, not a new authorial text revision; exact historical upstream ZIP is not reconstructed from the derived archive. The historical manifest and its SHA pins remain unchanged, and the current observation is recorded separately in [evidence](https://github.com/icfmp/Bible-Resources/blob/audit/mhcc-classic-maintenance/sources/cleaned/commentaries/en/mhcc-crosswire/editorial/evidence/2026-11-24-maintenance-audit.json) in draft #555. Explicit import of the observed ZIP still requires a separately reviewed source identity; the strict old archive check is not weakened.",
+      "created_at": "2026-11-24T11:26:55Z",
+      "updated_at": "2026-11-24T11:26:55Z",
+      "author": "icfmp"
+    }
+  ],
+  "shared_central_tooling": false
+}

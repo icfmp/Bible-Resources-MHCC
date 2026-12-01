@@ -1,0 +1,72 @@
+{
+  "number": 291,
+  "title": "[MHCC original erratum] Genesis 5:25–32: restore text lost after “hard livelihood out”",
+  "body": "## Scope\n\nThe **published original-language MHCC 0.1.1** (SWORD module `MHCC`), not the separate Modern English derivative, contains a demonstrable textual lacuna in the original exposition for **Genesis 5:25–32**.\n\n## Observed defect\n\nThe reviewed CrossWire-derived text, reproduced in the current curated MHCC 0.1.1, reads:\n\n> ...to get a hard livelihood out comfort us.\n\nThis is an impossible sentence and loses the transition from the toil of farming to Lamech's expectation at Noah's birth. It is present in the [STEP/CrossWire rendered witness](https://www.stepbible.org/?q=version%3DMHCC@reference%3DGen.5) and the [CCEL digitization](https://ccel.org/ccel/h/henry/mhcc/cache/mhcc.pdf); it is **not** a Bible reader rendering failure.\n\n## Independent complete-text witness\n\nAn independently circulating digitization titled *Matthew Henry's Concise Commentary on the Bible*, presented by the Bible Truth Forum, preserves the otherwise missing words under **Genesis 5:25, Vs. 25–32**:\n\n> ...to get a hard livelihood out of it. Lamech hoped for relief by the birth of this son, \"This same shall comfort us.\"\n\nWitness PDF: https://info1.sermon-online.com/english/MatthewHenry/Matthew_Henrys_Concise_Commentary_On_The_Bible.pdf (Genesis 5:25 section).\n\nAdditional independent online rendering agrees on the restored sentence: https://www.obohu.cz/bible/index.php?k=Gn&kap=5&kom=MHCC&kv=20&strong=ne&styl=WLC&v=20 .\n\nThe witness has other digitization differences and is **not** proposed as a wholesale substitute for our exact pinned CrossWire source. Its edition/provenance and specific wording should be documented before original-edition repair.\n\n## Requested original-edition maintenance (separate future PR)\n\n- [ ] Verify the precise original `MHCC 0.1.1` native entry/key and entire affected body against the exact published package SHA and available source witnesses.\n- [ ] Establish the authoritative text and independently review the smallest **explicit textual delta**: restore the missing words and sentence boundary, without rewriting unrelated language, section ranges, keys, headings, references or paragraphing.\n- [ ] Document before/after, witness edition details, rights/provenance, correction manifest, tests, full-source preservation and rollback.\n- [ ] Validate the corrected *original-language* module in genuine SWORD readers and release it only under the normal independent review/approval gate. Never mutate the already-published immutable 0.1.1 asset.\n- [ ] If justified, offer the finding upstream to CrossWire/other affected maintainers.\n\n**Owner decision (2026-11-16):** Track the original MHCC defect **as this issue only for now**. Do **not** edit the published original as part of the Modern English translation work.\n\n## Modern English derivative — independent handling\n\nThe separately versioned Modern English project [#270](https://github.com/icfmp/Bible-Resources/issues/270) and [draft PR #272](https://github.com/icfmp/Bible-Resources/pull/272) may apply the **fully disclosed, witness-attested restoration** to the modernized Genesis 5 prose without waiting for an original MHCC repair. That restoration must be marked as an editorial source emendation with provenance, not falsely quoted as verbatim MHCC 0.1.1. Retain the original four sections and their reference boundaries. Neither a modern derivative chapter commit nor this issue publishes an original correction.",
+  "html_url": "https://github.com/icfmp/Bible-Resources/issues/291",
+  "state": "closed",
+  "state_reason": "completed",
+  "created_at": "2026-11-16T21:23:10Z",
+  "updated_at": "2026-11-24T13:00:58Z",
+  "closed_at": "2026-11-24T13:00:58Z",
+  "author": "icfmp",
+  "labels": [],
+  "comments": [
+    {
+      "id": 7130016132,
+      "html_url": "https://github.com/icfmp/Bible-Resources/issues/291#issuecomment-7130016132",
+      "body": "Classical MHCC maintenance resumed in draft PR #555. First independent checkpoint compares the actually downloaded immutable published 0.1.0 and 0.1.1 ZIPs, all raw occupied native entries and independent index, all historical approved deltas, the precise Genesis 5 reversible erratum scope in the reconstructed OSIS, and the current upstream ZIP/native members without altering historical pins. No publication, source editing, or repinning until the technical results are available. Modern issue #517 remains separate.",
+      "created_at": "2026-11-24T11:22:35Z",
+      "updated_at": "2026-11-24T11:22:35Z",
+      "author": "icfmp"
+    },
+    {
+      "id": 7130113339,
+      "html_url": "https://github.com/icfmp/Bible-Resources/issues/291#issuecomment-7130113339",
+      "body": "Exact erratum preview verified in [CI](https://github.com/icfmp/Bible-Resources/actions/runs/45384038277) and [receipt](https://github.com/icfmp/Bible-Resources/blob/audit/mhcc-classic-maintenance/sources/cleaned/commentaries/en/mhcc-crosswire/editorial/evidence/2026-11-24-maintenance-audit.json). One reconstructed OSIS section annotateRef=Gen.5.25-Gen.5.32 and eight occupied native K addresses share the same body, SHA-256 34ef1165d982265ba46f78bf6364979f4e4faf41d7604e1683232ea68f7adf5f. The historical lacuna appears once in the clean master. The Bible Truth Forum PDF p. 26 and corroborating concise-commentary rendering support the proposed 74-byte restoration. Proposed corrected master SHA-256 690184e2cdac0e6160bddb256149f2111d51b946caf29622e3b7f2ea358835e0; reverse transformation recovers the exact pinned source, and all XML structure/attributes remain unchanged. Candidate has not been compiled or published; keep open until the exact native/readers and release steps are complete.",
+      "created_at": "2026-11-24T11:27:03Z",
+      "updated_at": "2026-11-24T11:27:03Z",
+      "author": "icfmp"
+    },
+    {
+      "id": 7130244481,
+      "html_url": "https://github.com/icfmp/Bible-Resources/issues/291#issuecomment-7130244481",
+      "body": "Full native compilation succeeded: https://github.com/icfmp/Bible-Resources/actions/runs/45384410255. Recompile of exact 0.1.1 master matched all published occupied K/I/TOP keys, normalized visible text, non-div markup and references, adjacent native link topology and 24 historic aliases. Corrected master compiles with identical 28,742 K / 1,255 I / two TOP and exactly eight byte-reversible changed raw bodies at Gen.5.25–32, no other changes relative to same compiler baseline. Candidate native corpus SHA-256 ec00e36c0d0cdaefccddd1db164731c49087f43b68676a6a5cd0c6bd699ab263. Private versioned package and independent Xiphos/diatheke verification staged in #555; no release authorization or publication claimed.",
+      "created_at": "2026-11-24T11:33:11Z",
+      "updated_at": "2026-11-24T11:33:11Z",
+      "author": "icfmp"
+    },
+    {
+      "id": 7131669989,
+      "html_url": "https://github.com/icfmp/Bible-Resources/issues/291#issuecomment-7131669989",
+      "body": "Structural normalization completed and independently verified in https://github.com/icfmp/Bible-Resources/actions/runs/45394900192 (38 BRNP fixtures passed, pinned official OSIS XSD validated, all 134 prior BRNP findings resolved without checker changes). Removed only 264 empty redundant book milestones and inserted two chapter end milestones for 1Sam.25 and Ps.95. Exact original character stream after the Genesis erratum, all remaining element hierarchy/attributes, 12,141 annotation occurrences, idempotence and byte-level reversal verified. Whole native corpus comparison to the already-proven Genesis-only candidate: 28,742 K / 1,255 I / 2 TOP, no missing/extra keys, 442 raw serialization differences, zero semantic differences under the explicit structural normalization comparison, zero XML errors, unchanged adjacency topology and all 24 reviewed aliases. Normalized master SHA-256 6e692fe887b0952bda540599b99c2c39d4b71a9f3d8e32a443db405bf53da52e; normalized native SHA-256 957ef1f956f804ae67d0563969a2e2a4a9e567fe0153550c45015cb14310a5d6. Exact source, compiled payload and reversible ledger retained in artifact 14920876777; permanent edition evidence committed in e65513ef12fa70cab172754dece098fa40709096. No public release changes. Reader QA and release integration remain.",
+      "created_at": "2026-11-24T12:36:17Z",
+      "updated_at": "2026-11-24T12:36:17Z",
+      "author": "icfmp"
+    },
+    {
+      "id": 7131921663,
+      "html_url": "https://github.com/icfmp/Bible-Resources/issues/291#issuecomment-7131921663",
+      "body": "Project owner explicitly authorized completion and publication of MHCC 0.1.2 on 2026-11-24 provided all checks are satisfactory. Scope: Genesis 5:25–32 witnessed restoration and the zero-finding BRNP normalized master already verified in run 45394900192; preserve all historical releases and source/section boundaries. Proceed only after final reader and release gates. No authorization to weaken validation or publish unrelated editions.",
+      "created_at": "2026-11-24T12:47:24Z",
+      "updated_at": "2026-11-24T12:47:24Z",
+      "author": "icfmp"
+    },
+    {
+      "id": 7132192316,
+      "html_url": "https://github.com/icfmp/Bible-Resources/issues/291#issuecomment-7132192316",
+      "body": "MHCC 0.1.2 is public at https://github.com/icfmp/Bible-Resources/releases/tag/mhcc-0.1.2; exact downloaded ZIP verified by publisher (SHA-256 ae6c9006bfd889446122426ae2d29e1b80c8cb7ba1b1d4aeaf6eecd1157ac6b3). PR #555 merged after all five checks passed. 526 tests, pinned XSD, zero BRNP findings, full native comparison and nine real Xiphos/diatheke passage witnesses passed. GitHub Pages deploy failed fetching the newly uploaded artifact metadata; retry requested on run 45398582818. Keep issue open until the public catalogue is independently verified.",
+      "created_at": "2026-11-24T12:59:21Z",
+      "updated_at": "2026-11-24T12:59:21Z",
+      "author": "icfmp"
+    },
+    {
+      "id": 7132229372,
+      "html_url": "https://github.com/icfmp/Bible-Resources/issues/291#issuecomment-7132229372",
+      "body": "Publication completed. The second Pages deployment succeeded and verified the live HTTPS catalogue and every downloaded SWORD package SHA-256 (5 approved modules), including MHCC 0.1.2. Public release and catalogue agree on the validated package. Final evidence: https://github.com/icfmp/Bible-Resources/actions/runs/45398582818/attempts/2. Closing the restored Genesis lacuna issue. Prior releases and the modern derivative remain unchanged.",
+      "created_at": "2026-11-24T13:00:56Z",
+      "updated_at": "2026-11-24T13:00:56Z",
+      "author": "icfmp"
+    }
+  ],
+  "shared_central_tooling": false
+}

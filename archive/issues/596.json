@@ -1,0 +1,240 @@
+{
+  "number": 596,
+  "title": "[HMCC Modern QA] Restore classic-source nuances identified in French final review (Genesis 1–Leviticus 10)",
+  "body": "Follow-up to #559 and #587. A second-pass review of the French manuscripts against the frozen classic chapter projection identified the following passages for comparison with the published modern English witness. The French corrections preserve the existing modern XML structure. The English witnesses remain unchanged.\n\nReview queue (verify each against the original classic and modern masters before editing; some may be French-only translation defects):\n\n- Genesis 5: Christ as ours and heaven as our inheritance; Genesis 6: particular curse, desire and endeavor to be accepted by God; Genesis 9: explicit curse/blessing/prayer in the outline and heading; Genesis 10: arts or arms, rather than a definite combination; Genesis 12: Abram among fellow idolaters; Genesis 18: Sabbath-to-Sabbath observation and effectual fervent prayer; Genesis 22: expectation of resurrection; Genesis 25: actual inheritance of worldly goods; Genesis 31: peace offering terminology (French-only correction); Genesis 33: sheep with young; Genesis 48: contrast of inheritances.\n- Exodus 3: divine nature and image, grace inclining hearts; Exodus 6: peculiar people, obedience proportional to faith; Exodus 9: divine agency in greater judgments; Exodus 10: causal relation of Satan's willingness to divide allegiance and Christ's refusal; Exodus 12: safety and deliverance, merits of Christ applied to souls; Exodus 19: new covenant with Israel; Exodus 20: Henry's explicit moral judgment on fighting, scope of coveting; Exodus 21: sale of persons rather than merely their labor; Exodus 28: adornment contrast; Exodus 30: divine agency in the bruising of the Redeemer.\n- Leviticus 1: Christ bearing the misery deserved by sinners; Leviticus 2: young people rather than young believers; Leviticus 4: personal interest in Christ's death; Leviticus 7: explicit warnings concerning hell; Leviticus 10: wages of sin and divine vengeance.\n\nThis is a review queue, not proof that every English passage requires modification. Retain Henry's historical theological formulations and distinguish editorial reconstruction, source anomalies, and translation errors. The review does not certify the full corpus or authorize a release.",
+  "html_url": "https://github.com/icfmp/Bible-Resources/issues/596",
+  "state": "closed",
+  "state_reason": "completed",
+  "created_at": "2026-11-27T16:56:17Z",
+  "updated_at": "2026-12-01T16:10:29Z",
+  "closed_at": "2026-12-01T16:10:29Z",
+  "author": "icfmp",
+  "labels": [],
+  "comments": [
+    {
+      "id": 7224174392,
+      "html_url": "https://github.com/icfmp/Bible-Resources/issues/596#issuecomment-7224174392",
+      "body": "## Candidate English/source discrepancies surfaced during French final review — cohort 2\n\nFrench corrections committed in 5bd7810517afc121037511b95623e22cba5f62c1; the English masters have not been edited. Please verify the original edition and the modern text independently before changing either.\n\n- Lev.11–14: check Adam's prohibition/refusal, the explicit curse following the fall, divine judgments, and cleansing/expiation terminology against the classic source.\n- Deut.32: the classic cached projection has “But the sin of Israel was not habitual, notorious, unrepented sin,” apparently conflicting with the surrounding distinction; verify the exact original wording before changing the modern or French interpretation.\n- Josh.9: the classic cached projection has broken sentences in verses 3–13 (e.g. “We must not do evil that good may themselves…”). Verify the original witness; do not reconstruct missing wording from conjecture.\n- Josh.13: review omissions/condensation of the opening exhortation about reading difficult names, the three paired exhortations concerning divine action, land and property, Christ's conquest of the gates of hell and the promise of heavenly consolation. The French draft was restored against the classic projection.\n- Corpus-wide follow-up: distinguish Henry's historical assertions from later editorial framing consistently, without silently changing the author. Candidate-language/status strings in introduction titles (Num.1, Deut.1, Josh.1) remain part of the global metadata inventory.\n\nThese are source verification candidates, not an independently validated list of English-master defects.",
+      "created_at": "2026-11-27T17:13:52Z",
+      "updated_at": "2026-11-27T17:13:52Z",
+      "author": "icfmp"
+    },
+    {
+      "id": 7224422825,
+      "html_url": "https://github.com/icfmp/Bible-Resources/issues/596#issuecomment-7224422825",
+      "body": "Partial cohort 3 review (Joshua 14–1 Samuel 16): verify classic-source nuances in Josh.17, 21–24 (divine punishment, sanctification, ecclesial unity); Judg.2–7 (divine agency, vengeance, warning against neutrality, means of grace); Judg.8–16 (divine assistance, redemption and repentance); Ruth 1–4 (cross, grace, Christological imagery); 1Sam.2, 8, 11, 13, 16 (divine wrath, hell, predestination). Verify against actual English masters before any English edit; this is a review queue, not proof of an English defect. Existing modern editorial additions in Judg.4, 1Sam.6, 1Sam.15 and candidate introduction titles in Judg.1, Ruth.1, 1Sam.1 are deferred for consistent global treatment. No English source edits.",
+      "created_at": "2026-11-27T17:27:15Z",
+      "updated_at": "2026-11-27T17:27:15Z",
+      "author": "icfmp"
+    },
+    {
+      "id": 7224538707,
+      "html_url": "https://github.com/icfmp/Bible-Resources/issues/596#issuecomment-7224538707",
+      "body": "Cohort 3 completion (1Sam.17–1Kgs.9): verify source nuances in 1Sam.18–31, 2Sam.2–24 and 1Kgs.1–8, notably election, perseverance, wrath, atonement and judgment, and omissions in 2Sam.21 and 1Kgs.8. Potential classic projection lacuna in 1Kgs.2.5–11 and unexpected Mark 5.27 reference in 1Kgs.6 require original-source verification; retained rather than guessed. Existing explicit restoration of 1Sam.25.39–44 is not in the pinned compiled classic body and must be checked against its documented separate witness. No English source edits. This is a review queue, not proof of English defects.",
+      "created_at": "2026-11-27T17:33:29Z",
+      "updated_at": "2026-11-27T17:33:29Z",
+      "author": "icfmp"
+    },
+    {
+      "id": 7225096122,
+      "html_url": "https://github.com/icfmp/Bible-Resources/issues/596#issuecomment-7225096122",
+      "body": "Cohort 4 source-verification queue (French review commit 08cca50eeeb4c4d36efae08e17473425121be4dd): 2 Kings 5 Elijah/Elisha attribution, duplicated wording in 1 Chronicles 1, incomplete clause in 1 Chronicles 16, and 1 Chronicles 22 outline “prices”/“princes”. Verify against original witnesses before any English-master correction. Existing modern editorial additions, including 2 Kings 10 contextual note, remain pending a consistent editorial review. No English source files changed.",
+      "created_at": "2026-11-27T18:04:35Z",
+      "updated_at": "2026-11-27T18:04:35Z",
+      "author": "icfmp"
+    },
+    {
+      "id": 7225611869,
+      "html_url": "https://github.com/icfmp/Bible-Resources/issues/596#issuecomment-7225611869",
+      "body": "Cohort 5 source-verification queue (French review commit 6214d3033dab95e61e0da13a86b38a1e3b9b1969): classic projection anomalies in Job 2, 3, 5, 32, 33, 34, 36 and Psalms 4, 17, 18 (malformed or duplicated text, incomplete clauses). Verify original witnesses before any English-master correction. Existing source-link quarantine and approved reference corrections at Esther 1 and Job 21 retained. Existing contextual notes and historical attribution at Job 12 preserved for consistent editorial review. No English source files changed.",
+      "created_at": "2026-11-27T18:33:25Z",
+      "updated_at": "2026-11-27T18:33:25Z",
+      "author": "icfmp"
+    },
+    {
+      "id": 7226215788,
+      "html_url": "https://github.com/icfmp/Bible-Resources/issues/596#issuecomment-7226215788",
+      "body": "Cohort 6 source verification findings: Psalm 95 pinned classic projection lacks 7–11; existing restored section and provenance retained, independent comparison pending. Psalm 104 contains a corrupt isolated phrase ('the earth, varying in different lands.'); Psalm 86 repeats a sentence and Psalm 119 contains duplicated wording. Check witnesses before any English-master correction. Some proposed French wording replacements remain unapplied; second-pass review is not exhaustive certification. See FINAL_REVIEW.json, cohort 6, commit 10f3cc85e0fe5eec4f07483313f5a2ceecd704df.",
+      "created_at": "2026-11-27T19:07:39Z",
+      "updated_at": "2026-11-27T19:07:39Z",
+      "author": "icfmp"
+    },
+    {
+      "id": 7251500526,
+      "html_url": "https://github.com/icfmp/Bible-Resources/issues/596#issuecomment-7251500526",
+      "body": "Cohort 7 source verification findings: Psalm 137 classic projection contains an incomplete/corrupt clause and wording requiring witness comparison. Preserve Proverbs 14, 16 and 22 section grouping anomalies, and existing documented Ecclesiastes 5 and 10 and Song 1 reference corrections pending primary-source review. Ecclesiastes 8 original historical mortality figures restored with existing qualification. Existing editorial explanatory additions and some proposed wording corrections remain for later independent review. No English masters changed. See FINAL_REVIEW.json, cohort 7, commit 0053d68ee099b76b55d975d45dbc1e8bcc19cd91.",
+      "created_at": "2026-11-29T05:51:28Z",
+      "updated_at": "2026-11-29T05:51:28Z",
+      "author": "icfmp"
+    },
+    {
+      "id": 7276477493,
+      "html_url": "https://github.com/icfmp/Bible-Resources/issues/596#issuecomment-7276477493",
+      "body": "Partial cohort 8 checkpoint (Isaiah 22–31; 10/100 chapters), commit 6997ba98951ae1b01916ded031f1051d67078b55. Review the modern English source against the classic witness for explicit hell and impenitence language (Isa 22, 29–30), divine agency, prayer and the grace of meekness (Isa 24–29), death covenant, justification and Holy Spirit agency (Isa 28), the historical qualification of the Jewish dispersion and original sword/faith imagery (Isa 27), and the original protection and backsliding language (Isa 31). French restorations recorded without altering English masters; verify each discrepancy independently before English-source corrections. Chapter-local ordered tag and text-segment counts match. Next: Isa.32, same cohort; overall final review 710/1189. No PR or publication.",
+      "created_at": "2026-11-30T11:03:42Z",
+      "updated_at": "2026-11-30T11:03:42Z",
+      "author": "icfmp"
+    },
+    {
+      "id": 7276911197,
+      "html_url": "https://github.com/icfmp/Bible-Resources/issues/596#issuecomment-7276911197",
+      "body": "### French final review — cohort 8 complete (Isa.22–Lam.3)\nCommit: https://github.com/icfmp/Bible-Resources/commit/5ad871ecd7f76429511da61bbf73f7ab57183ef6\n\n100 chapters in the cohort, including the initial 10-chapter checkpoint and the resumed 90-chapter pass. 97 manuscripts corrected; 48,082 classic projection words, 7,456 text segments, 3,000 paragraphs, 288 reference elements screened. No ordered-tag/attribute or nonempty-segment discrepancies detected. No English master or reference target changed.\n\nEditorial corrections restore the classic witness's scope and force, including divine wrath and eternal destruction, repentance, grace, Christ's mediation, the Spirit's work, and Israel's restoration. Isaiah 36, 37 and 39 retain their short cross-reference-only commentary. Historical and theological attributions retained, including the historical imagery in Jeremiah 13 and the applications in Jeremiah 44 and 51.\n\nPrimary-witness review still needed for the apparent conversation/conversion wording anomaly in Isaiah 63, the royal identification in the Jeremiah 22 outline, and the malformed classic outline reference ranges in Jeremiah 50. Existing editorial reference notes and explanatory additions retained; candidate introduction labels remain for metadata inventory. This is a second AI editorial pass and structural screening, not an independent audit or full OSIS validation.\n\nOverall final review: 800/1,189. Next: Lam.4. No PR or publication.",
+      "created_at": "2026-11-30T11:21:28Z",
+      "updated_at": "2026-11-30T11:21:28Z",
+      "author": "icfmp"
+    },
+    {
+      "id": 7282699032,
+      "html_url": "https://github.com/icfmp/Bible-Resources/issues/596#issuecomment-7282699032",
+      "body": "### Final review — cohort 9 completed (Lamentations 4–Micah 7)\n\nCommit: b4b0b2a66a0bfaaf100482fc7613195cd0778d06 on `feature/hmcc-french-translation`.\n\n- 100 chapters compared against the pinned classic reading projections; 99 French manuscripts corrected, Ezekiel 41 unchanged.\n- 40,456 source-projection words, 6,794 nonempty text segments, 2,436 paragraphs, 143 reference elements. Ordered tags/attributes and nonempty text segment counts match the pinned modern packets; targeted edits retain them. No structural failures detected in these checks.\n- Restored theological scope and force, including repentance, justification, grace, Christ's mediation, the Spirit's work, divine wrath and eternal punishment. Historical and polemical readings remain attributed to Henry.\n- Source anomalies requiring independent review: Daniel 1 introduction (Jehoiachin/606 BC chronology), Ezekiel 19 royal identification, Daniel 12 'heathenism of Judaism' (conjectural reading explicitly marked in French). English masters untouched; no reference target altered.\n- This is a second AI editorial comparison, not an independent audit or full OSIS validation. Inherited editorial additions and source differences still require reconciliation.\n\nCumulative review: **900/1,189**. Next: Nahum 1 (cohort 10 through John 3). No PR or publication.",
+      "created_at": "2026-11-30T15:15:35Z",
+      "updated_at": "2026-11-30T15:15:35Z",
+      "author": "icfmp"
+    },
+    {
+      "id": 7283372941,
+      "html_url": "https://github.com/icfmp/Bible-Resources/issues/596#issuecomment-7283372941",
+      "body": "Cohort 10 (Nahum 1–John 3) completed on the French editorial branch: commit `df34a12b90cbcfc3dda3b1db50d3a7d999538822`. Cumulative second-pass review: 1,000/1,189 chapters; next John 4. All 100 manuscripts modified; 93,535 classic projection words, 10,569 nonempty text segments, 5,074 paragraphs, 98 reference elements. Final ordered tags/attributes and text segment counts match all pinned modern packets (0 structural mismatches). This is not independent editorial certification or full OSIS validation. Potential substantial omissions in Matthew 3:1–6 and Zechariah 8 need reconciliation against both English masters; inherited additions and introduction differences remain review items. Suspected classic transcription issues: Matt 10 ('a slave for every sore'), Matt 12 ('to froward'), Mark 16 ('The men ran'), Luke 1 ('he believers' and authorship wording), Luke 17 (outline ranges swapped), John 3 ('Something is wrong'). Preserve existing explicit reference corrections and historical attributions. No English master, reference target, markup structure, or publication state modified.",
+      "created_at": "2026-11-30T15:39:58Z",
+      "updated_at": "2026-11-30T15:39:58Z",
+      "author": "icfmp"
+    },
+    {
+      "id": 7284150701,
+      "html_url": "https://github.com/icfmp/Bible-Resources/issues/596#issuecomment-7284150701",
+      "body": "Cohort 11 completed on `feature/hmcc-french-translation`, commit 60912114587b08f165ec0253d8381389e5a52522. John 4–Ephesians 3: 100 chapters compared and corrected; cumulative 1,100/1,189. Next: Ephesians 4. Classic projection: 97,035 words; 11,298 nonempty text segments, 5,096 paragraphs, 58 reference elements. All 100 final manuscripts were re-fetched and checked against pinned modern packets: zero ordered-tag/attribute or nonempty-text-count mismatches. No source masters or reference markup changed. This is not independent certification or full OSIS validation.\n\nSource reconciliation: Galatians book introduction including Luther quotation absent from modern packet and French; restore in an explicit structural pass after witness verification. John 15 fragment, Romans 11 incomplete clause, 2 Corinthians 11 overlapping outline. Suspected classic transcription issues: John 10, 12, 20; Acts 4, 8, 12, 19; Romans 2, 5 (power of the enemy), 13 (inconsistent reference marker); 1 Corinthians 3, 12, 15; 2 Corinthians 10, 12. See FINAL_REVIEW.json for details. Remaining candidate changes, inherited additions/omissions, independent editorial review and full-corpus technical validation remain pending. No PR or publication.",
+      "created_at": "2026-11-30T16:07:23Z",
+      "updated_at": "2026-11-30T16:07:23Z",
+      "author": "icfmp"
+    },
+    {
+      "id": 7285211177,
+      "html_url": "https://github.com/icfmp/Bible-Resources/issues/596#issuecomment-7285211177",
+      "body": "Cohort 12 partial checkpoint: Ephesians 4–6 (3/89), commit `776edbbb2484ebbd680dc3afe143c874b2b8e6ab` on `feature/hmcc-french-translation`, verified branch head and re-fetched manuscripts. Cumulative second pass: 1,103/1,189; next Philippians 1; 86 chapters still pending. Compared all three French manuscripts with the pinned modern packets and classic reading projections. Restored or clarified the classical wording on the gift of grace, profession of the gospel, idleness and theft, Christ's love, thanksgiving, and the armour of God. 3,468 whitespace-delimited classic projection tokens, 467 nonempty text segments, 205 paragraphs, 2 reference elements; ordered tags/attributes and nonempty text counts matched the modern packets before committing. Modern source discrepancies (Eph 4:25–28; 5:1–2, 15–21; 6:10–18) remain tracked for source reconciliation here. No English masters or reference destinations changed. No independent audit, XSD validation, PR or publication. This is a partial checkpoint, not a completed cohort.",
+      "created_at": "2026-11-30T16:46:40Z",
+      "updated_at": "2026-11-30T16:46:40Z",
+      "author": "icfmp"
+    },
+    {
+      "id": 7286262436,
+      "html_url": "https://github.com/icfmp/Bible-Resources/issues/596#issuecomment-7286262436",
+      "body": "Second editorial review is complete: cohort 12 now covers Eph.4–Rev.22 (89/89), and FINAL_REVIEW.json records 1,189 unique reviewed chapters, with no remaining chapter in the second-pass queue. The final 86 chapters were reviewed in one working cohort and saved in commit 63d703752b65e3f913632f0eed8547dcbd2c90e1 (86 manuscript changes plus the ledger; no source master changes). Cohort totals: 79,419 whitespace-delimited source projection words, 9,147 nonempty text segments, 3,631 paragraphs, 43 reference elements. Chapter-level ordered tags/attributes and nonempty text counts matched the pinned modern packets. This is not a full OSIS validation or independent audit. Remaining reconciliation: classic/modern divergences and unmatched candidate corrections (including Col.2, Heb.10, 1 John.2, 2 John.1, Rev.11–12 and previously recorded findings); verify the actual source masters, introductions, metadata, native SWORD compilation/readback and release gates. No publication or PR created.",
+      "created_at": "2026-11-30T17:25:34Z",
+      "updated_at": "2026-11-30T17:25:34Z",
+      "author": "icfmp"
+    },
+    {
+      "id": 7290604177,
+      "html_url": "https://github.com/icfmp/Bible-Resources/issues/596#issuecomment-7290604177",
+      "body": "Confirmed two substantial modern omissions by direct comparison of frozen classic and modern master blobs (7ee8dc3 and 5a060fe). Matt.3.1–6 omits the closing applications from the call to mourn and mortify sin through baptism and cleansing; Zech.13.1 is displaced into an uncertainty note, while the classic places it at the fountain clause. Secondary witness: https://biblehub.com/commentaries/mhc/matthew/3.htm. Zech.8.18–23 omits the closing ecclesial and personal piety applications and living epistles imagery; secondary witness https://m.egwwritings.org/en/book/14168.7393. French restored in efec5a01b0f3164410f3d79b4908c70e8894db82; English fixes remain outstanding and are not authorized by this French commit. 1Kgs.2.5–11 classic broken sentence also reproduced at https://biblia.com/books/mhenryc/1Ki2.1; seek better historical witness rather than conjecture. Previously restored 1Sam.25.39–44 and Ps.95.7–11 compared against external concise witnesses; provenance retained.",
+      "created_at": "2026-11-30T20:14:00Z",
+      "updated_at": "2026-11-30T20:14:00Z",
+      "author": "icfmp"
+    },
+    {
+      "id": 7291159334,
+      "html_url": "https://github.com/icfmp/Bible-Resources/issues/596#issuecomment-7291159334",
+      "body": "Residual reconciliation partial checkpoint: `015763d4bd1025eb40673861169ed33b793e4899`, verified head of `feature/hmcc-french-translation`. Deut.32 and Josh.9 compared directly against both frozen master blobs; 21 targeted replacement operations (10/11), 114 paragraph elements and 4 linked references preserved, identical ordered literal tags/attributes before/after. Exact three changed paths (two manuscripts and FINAL_REVIEW.json) verified by commit comparison; both manuscripts re-fetched. Remaining malformed classic wording at Deut.32.3–6 and Josh.9.3–13 reproduced in digital witnesses; current translations provisional, no conjectural correction. English QA and historical witness investigation tracked in #599. No English source edits, independent audit, XSD/native build or publication. Next: remaining explicit anomalies and omissions from cohort decisions and #596; seek better historical concise witnesses for 1Kgs.2, Deut.32 and Josh.9.",
+      "created_at": "2026-11-30T20:35:16Z",
+      "updated_at": "2026-11-30T20:35:16Z",
+      "author": "icfmp"
+    },
+    {
+      "id": 7303236781,
+      "html_url": "https://github.com/icfmp/Bible-Resources/issues/596#issuecomment-7303236781",
+      "body": "Reviewed the 26 chapters in the original Genesis–Leviticus 10 queue: 33 candidate revisions across 25 chapters, Genesis 31 English peace-offering terminology retained. Cumulative validation succeeded for 208 revisions in 106 chapters: https://github.com/icfmp/Bible-Resources/actions/runs/46592638139. Receipt retained with cohort 008. Two further coveting-scope edits in Exod.20 are staged in cohort 008; later broad follow-up comments remain open.\n\nCohort 008 and previous receipt: https://github.com/icfmp/Bible-Resources/commit/d6d7191e383505df9199dc1c11ae5e1944d87518. New cumulative validation pending. Same-editor review only; no published master or CCMH changes.",
+      "created_at": "2026-12-01T06:45:31Z",
+      "updated_at": "2026-12-01T06:45:31Z",
+      "author": "icfmp"
+    },
+    {
+      "id": 7305520534,
+      "html_url": "https://github.com/icfmp/Bible-Resources/issues/596#issuecomment-7305520534",
+      "body": "Modern reconciliation continuation — cohorts 017–021, branch `feature/hmcc-modern-source-reconciliation`. 92 additional source-bound revisions (27 + 13 + 23 + 10 + 19). Targeted review of Joshua 17, 21–24, Judges 2–16, Ruth, selected 1 Samuel chapters, Leviticus 11–14, Joshua 13, 2 Samuel 21, 1 Kings 8; additional lexical/section screening of 43 Samuel/Kings chapters and targeted comparison of Isaiah 22–31. Cumulative 663 candidate edits; 644 validated across 284 changed chapters in https://github.com/icfmp/Bible-Resources/actions/runs/46607991274. Cohort 021 head https://github.com/icfmp/Bible-Resources/commit/3a87707704abcf0e749bf50f3fdab8f2619d5fbe; validation https://github.com/icfmp/Bible-Resources/actions/runs/46608293744. Cohort ledgers retain exact classic evidence and reversible anchors; first cohort 017 CI failure was a missing publication_approved flag, corrected and successfully rerun. Remaining: broader prophetic-book follow-up (Isaiah 32 onward, Jeremiah through Micah and related broad French-review findings), historical witness anomalies, inherited editorial additions and independent audit. Existing historical caution in 2 Sam 21 retained rather than changing editorial policy unilaterally. Keep issue open: targeted screening is not exhaustive collation or release approval. No published master, release, or CCMH changes.",
+      "created_at": "2026-12-01T08:35:30Z",
+      "updated_at": "2026-12-01T08:35:30Z",
+      "author": "icfmp"
+    },
+    {
+      "id": 7309904261,
+      "html_url": "https://github.com/icfmp/Bible-Resources/issues/596#issuecomment-7309904261",
+      "body": "Cohorts 022–025 complete as a targeted lexical/section screening pass: 219 prophetic-book chapters (Isaiah 32–66, Jeremiah/Lamentations, Ezekiel/Daniel, twelve minor prophets), 86 new reversible candidate corrections (19+22+18+27). Cumulative 749 proposed edits. 722 validated in 340 changed chapters at https://github.com/icfmp/Bible-Resources/actions/runs/46637773934; BRNP zero findings, full native readback and invariant checks passed. Cohort 025 commit https://github.com/icfmp/Bible-Resources/commit/6c92699a2b1e63255c5d2625c891f17e0d23389c, validation https://github.com/icfmp/Bible-Resources/actions/runs/46638123363. Validation receipts through cohort 024 committed in d1824b7d82516797be0865d280c3c906e707eab4. This finishes the targeted prophetic-book screening, not an exhaustive semantic collation. Remaining: consolidate outstanding individual source discrepancies, historical witness cases, inherited editorial additions and independent audit. Do not close or publish before review. No published master or French derivative changes.",
+      "created_at": "2026-12-01T11:37:44Z",
+      "updated_at": "2026-12-01T11:37:44Z",
+      "author": "icfmp"
+    },
+    {
+      "id": 7310176778,
+      "html_url": "https://github.com/icfmp/Bible-Resources/issues/596#issuecomment-7310176778",
+      "body": "Owner direction (2026-12-01): carry forward already accepted French editorial decisions rather than reopen historical dossiers or repeat the full review. Implemented cohorts 026–027 (12 additional exact reversible prose/outline corrections), all 46 French editorial annotation dispositions (44 chapters), and FRENCH_DECISION_CARRY_FORWARD.json covering all 95 residual records and 24 historical dossiers. 758 source edits + 46 annotation transfers validated successfully in https://github.com/icfmp/Bible-Resources/actions/runs/46639589129 (394 changed chapters); final 3 additional corrections and carry-forward ledger committed at https://github.com/icfmp/Bible-Resources/commit/2e72e16ec1e93a58d7b57cf925757ebdf2d77c50, final validation https://github.com/icfmp/Bible-Resources/actions/runs/46639955605. All 24 unresolved historical witnesses retain the accepted provisional reading; no conjectural printed reconstruction or new historical certification. Existing disputed outline and note scopes retain the French release decision. 33 queue items map to specific candidate edits, 24 contextual retentions, 24 historical retentions, 11 structural retentions, one French-only item and two already present attributed secondary-witness restorations. No published master or French module changes, no release authorization inferred. The workflow now checks annotation receipts against their exact French Git blobs and preserves all inherited notes/references/scopes.",
+      "created_at": "2026-12-01T11:48:41Z",
+      "updated_at": "2026-12-01T11:48:41Z",
+      "author": "icfmp"
+    },
+    {
+      "id": 7310199625,
+      "html_url": "https://github.com/icfmp/Bible-Resources/issues/596#issuecomment-7310199625",
+      "body": "Final carry-forward CI passed: 761 exact reversible corrections + 46 editorial annotation transfers in 395 chapters. Full native readback and BRNP structural checks succeeded. Evidence: https://github.com/icfmp/Bible-Resources/actions/runs/46639955605; validation receipt commit 5d86874e86a281bfccc5ea7b11541e0aabf27add. This closes the transfer task, not the historical source investigation or release approval. No published sources changed.",
+      "created_at": "2026-12-01T11:49:32Z",
+      "updated_at": "2026-12-01T11:49:32Z",
+      "author": "icfmp"
+    },
+    {
+      "id": 7310498606,
+      "html_url": "https://github.com/icfmp/Bible-Resources/issues/596#issuecomment-7310498606",
+      "body": "HMCC Modern 1.1.0 release preparation: exact deterministic ZIP (2,782,689 bytes, SHA-256 1464544bbd81204689d9c5570c1efcffc8a27e038a07374a5525bbbf7e1cbf1f), candidate OSIS SHA-256 a7bf458e04181258060ac866bdf95f53ffcad8c6d55ce50b9dea6dd292b39489. Full OSIS/native validation and eight real Bible source-build GTK samples passed in https://github.com/icfmp/Bible-Resources/actions/runs/46640717384. Verified artifact bytes and staged exact OSIS/payload on current-main-based integration branch feature/hmcc-modern-1.1.0-release in 2d4f95662baf569f8a3a7a93f9215d114570096d (https://github.com/icfmp/Bible-Resources/actions/runs/46641620501); final staging receipt afb2fcfa10446022cc04fa600ffb0a9181ca91a6. Previous 1.0.0 source preserved at the identical Git blob for the published French derivative. No published master/payload, active release plan or catalogue changed. Remaining: same-language revision proof in existing gate; historical source pin migration; canonical integration and full repository validation; explicit owner publication authorization. Do not merge temporary staging or publish via a separate route.",
+      "created_at": "2026-12-01T12:00:29Z",
+      "updated_at": "2026-12-01T12:00:29Z",
+      "author": "icfmp"
+    },
+    {
+      "id": 7316578661,
+      "html_url": "https://github.com/icfmp/Bible-Resources/issues/596#issuecomment-7316578661",
+      "body": "1.1.0 integration preparation completed on `feature/hmcc-modern-1.1.0-release`, retained commit c9cffcb2234e49a17f7076725ab7181a3a86ba62. Generic fail-closed same-language revision verifier replays all 761 source operations + 46 annotation transfers, checks exact prior approved archive, native and reader receipts, installed configuration and payload hashes. Ten negative checks rejected; 21 commentary-contract regression tests, 2 source-integrity and 6 architecture tests passed. Exact previous 1.0.0 source and release evidence archived; six live French source references relocated to the identical archived blob. Disposable canonical promotion rehearsal (synthetic authorization ONLY, never committed) passed repository validation, deterministic ZIP build, all seven catalogue release-plan coverage checks and local release plan verification; French package SHA-256 unchanged. Candidate ZIP SHA-256 1464544bbd81204689d9c5570c1efcffc8a27e038a07374a5525bbbf7e1cbf1f, 2,782,689 bytes. Successful run https://github.com/icfmp/Bible-Resources/actions/runs/46683468305. The earlier rehearsal failed on a tuple-reading mistake in the coverage report; fixed and rerun successfully. Pending promotion manifests and receipts retained; active 1.0.0 metadata, source, payload, plan and catalogue remain untouched on main. Next: explicit owner editorial/rights/publication authorization, canonical promotion without staged duplicates or branch-only workflows, full PR CI, review and standard Pages publication, then independent public download verification. No publication or new independent historical certification claimed.",
+      "created_at": "2026-12-01T15:49:50Z",
+      "updated_at": "2026-12-01T15:49:50Z",
+      "author": "icfmp"
+    },
+    {
+      "id": 7316733785,
+      "html_url": "https://github.com/icfmp/Bible-Resources/issues/596#issuecomment-7316733785",
+      "body": "Owner release authorization recorded 2026-12-01: following the completed integration rehearsal and explicit request for authorization to publish HMCC Modern 1.1.0, the project owner replied “vas y” in the project conversation. This authorizes promotion, merge after successful final review/CI, and publication of the exact reviewed candidate (OSIS SHA-256 a7bf458e04181258060ac866bdf95f53ffcad8c6d55ce50b9dea6dd292b39489; ZIP SHA-256 1464544bbd81204689d9c5570c1efcffc8a27e038a07374a5525bbbf7e1cbf1f). Retain the previously approved rights basis (CrossWire public-domain underlying text; owner-authorized derivative distribution; inherited secondary-witness provenance only), the 24 accepted provisional historical readings and disclosed reader limits (no packaged Flatpak/link-click certification). No new editorial or source changes authorized. Publication remains conditional on complete final checks.",
+      "created_at": "2026-12-01T15:55:13Z",
+      "updated_at": "2026-12-01T15:55:13Z",
+      "author": "icfmp"
+    },
+    {
+      "id": 7316859960,
+      "html_url": "https://github.com/icfmp/Bible-Resources/issues/596#issuecomment-7316859960",
+      "body": "Owner-authorized integration completed in commit 0768d171f764d03a87c85c1e3ddbe50114b7d171, PR #611. The exact source/payload was promoted without byte changes; staging and temporary write workflows removed. All seven release plans passed local release verification; six OSIS resources passed official XSD/BRNP with zero findings (run 46685174499). PR architecture, registry and advisory BRNP checks passed; comprehensive Validate run 46685463664 must succeed before merge. No publication claimed at this checkpoint.",
+      "created_at": "2026-12-01T15:59:43Z",
+      "updated_at": "2026-12-01T15:59:43Z",
+      "author": "icfmp"
+    },
+    {
+      "id": 7317002147,
+      "html_url": "https://github.com/icfmp/Bible-Resources/issues/596#issuecomment-7317002147",
+      "body": "Owner-authorized PR #611 merged after all four PR checks passed, including 605 full repository tests and exact validation of all seven release plans. Main commit 1baa2600f637d852a24b7b8eed85d73267ebbe49. Standard release-before-Pages workflow is running: https://github.com/icfmp/Bible-Resources/actions/runs/46686729215. Publication is not yet asserted; final checkpoint requires the GitHub Release and independently verified live Pages catalogue/ZIP.",
+      "created_at": "2026-12-01T16:04:52Z",
+      "updated_at": "2026-12-01T16:04:52Z",
+      "author": "icfmp"
+    },
+    {
+      "id": 7317066707,
+      "html_url": "https://github.com/icfmp/Bible-Resources/issues/596#issuecomment-7317066707",
+      "body": "Final publication verified on 2026-12-01: PR #611 merged (1baa2600f637d852a24b7b8eed85d73267ebbe49); all 605 repository tests passed. Official release https://github.com/icfmp/Bible-Resources/releases/tag/hmcc-modern-1.1.0 is public, with exact approved ZIP SHA-256 1464544bbd81204689d9c5570c1efcffc8a27e038a07374a5525bbbf7e1cbf1f (2,782,689 bytes). The standard GitHub Releases-before-Pages workflow completed successfully, including independent release download verification and live HTTPS catalogue/ZIP checksum validation: https://github.com/icfmp/Bible-Resources/actions/runs/46686729215. Release 1.1.0 publication task is complete. Historical source investigations and untested manual link-click/packaged Flatpak behavior remain distinct; no new certification claimed.",
+      "created_at": "2026-12-01T16:07:12Z",
+      "updated_at": "2026-12-01T16:07:12Z",
+      "author": "icfmp"
+    },
+    {
+      "id": 7317148059,
+      "html_url": "https://github.com/icfmp/Bible-Resources/issues/596#issuecomment-7317148059",
+      "body": "Released in [HMCC Modern 1.1.0](https://github.com/icfmp/Bible-Resources/releases/tag/hmcc-modern-1.1.0) via #611 (main 1baa2600f637d852a24b7b8eed85d73267ebbe49). 225 exact reversible source edits assigned to this issue; cohort evidence: [7](https://github.com/icfmp/Bible-Resources/blob/1baa2600f637d852a24b7b8eed85d73267ebbe49/sources/cleaned/commentaries/en/hmcc-modern/editorial/evidence/modern-reconciliation/COHORT_007.json), [8](https://github.com/icfmp/Bible-Resources/blob/1baa2600f637d852a24b7b8eed85d73267ebbe49/sources/cleaned/commentaries/en/hmcc-modern/editorial/evidence/modern-reconciliation/COHORT_008.json), [17](https://github.com/icfmp/Bible-Resources/blob/1baa2600f637d852a24b7b8eed85d73267ebbe49/sources/cleaned/commentaries/en/hmcc-modern/editorial/evidence/modern-reconciliation/COHORT_017.json), [18](https://github.com/icfmp/Bible-Resources/blob/1baa2600f637d852a24b7b8eed85d73267ebbe49/sources/cleaned/commentaries/en/hmcc-modern/editorial/evidence/modern-reconciliation/COHORT_018.json), [19](https://github.com/icfmp/Bible-Resources/blob/1baa2600f637d852a24b7b8eed85d73267ebbe49/sources/cleaned/commentaries/en/hmcc-modern/editorial/evidence/modern-reconciliation/COHORT_019.json), [20](https://github.com/icfmp/Bible-Resources/blob/1baa2600f637d852a24b7b8eed85d73267ebbe49/sources/cleaned/commentaries/en/hmcc-modern/editorial/evidence/modern-reconciliation/COHORT_020.json), [21](https://github.com/icfmp/Bible-Resources/blob/1baa2600f637d852a24b7b8eed85d73267ebbe49/sources/cleaned/commentaries/en/hmcc-modern/editorial/evidence/modern-reconciliation/COHORT_021.json), [22](https://github.com/icfmp/Bible-Resources/blob/1baa2600f637d852a24b7b8eed85d73267ebbe49/sources/cleaned/commentaries/en/hmcc-modern/editorial/evidence/modern-reconciliation/COHORT_022.json), [23](https://github.com/icfmp/Bible-Resources/blob/1baa2600f637d852a24b7b8eed85d73267ebbe49/sources/cleaned/commentaries/en/hmcc-modern/editorial/evidence/modern-reconciliation/COHORT_023.json), [24](https://github.com/icfmp/Bible-Resources/blob/1baa2600f637d852a24b7b8eed85d73267ebbe49/sources/cleaned/commentaries/en/hmcc-modern/editorial/evidence/modern-reconciliation/COHORT_024.json), [25](https://github.com/icfmp/Bible-Resources/blob/1baa2600f637d852a24b7b8eed85d73267ebbe49/sources/cleaned/commentaries/en/hmcc-modern/editorial/evidence/modern-reconciliation/COHORT_025.json), [26](https://github.com/icfmp/Bible-Resources/blob/1baa2600f637d852a24b7b8eed85d73267ebbe49/sources/cleaned/commentaries/en/hmcc-modern/editorial/evidence/modern-reconciliation/COHORT_026.json), [27](https://github.com/icfmp/Bible-Resources/blob/1baa2600f637d852a24b7b8eed85d73267ebbe49/sources/cleaned/commentaries/en/hmcc-modern/editorial/evidence/modern-reconciliation/COHORT_027.json).\n\nAll 95 recorded French carry-forward dispositions documented; broader targeted review and 46 editorial annotation transfers published. Historical investigations separated into #608–#610.\n\n[Final live publication verification](https://github.com/icfmp/Bible-Resources/actions/runs/46686729215): 605 tests passed, official OSIS/BRNP and full native readback, public ZIP verified. Closing the accepted 1.1.0 reconciliation scope under the recorded owner authorization (https://github.com/icfmp/Bible-Resources/issues/596#issuecomment-7316733785). This does not claim independent exhaustive clause-by-clause collation or new historical witness certification. See #608–#610 for remaining classic investigations and #612 for actual packaged-reader click verification.",
+      "created_at": "2026-12-01T16:10:06Z",
+      "updated_at": "2026-12-01T16:10:06Z",
+      "author": "icfmp"
+    }
+  ],
+  "shared_central_tooling": false
+}

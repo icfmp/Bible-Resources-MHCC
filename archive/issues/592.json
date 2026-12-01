@@ -1,0 +1,48 @@
+{
+  "number": 592,
+  "title": "HMCC Modern: review classic meaning losses in John 8–21 and Acts 1–19",
+  "body": "Follow-up to #587 and #591. French translation used the frozen HMCC Modern source and compared it with the classic MHCC witness. Review the following passages in Modern English against the classic witness; no English text has been changed. The French candidates restore or retain classic nuances where identified, not an independent audit.\n\n- John 8:21–29: grace and the Spirit's work in believers; 8:41–47: the eternal portion of liars; 9:39–41: judicial blindness; 10:10–18: Christ lays down his life for the sheep, not merely for doctrine; 10:31–38: sanctification, reward and employment.\n- John 11:17–46: sorrow, sympathy, resurrection and the duties of believers; 12:1–33: anointing, grain of wheat and satisfaction of God's offended honour; 13:1–17: washing, justification, sanctification and daily cleansing; 14:12–24: Spirit as divine Person and favour to the chosen; 15:1–17: preservation and union by faith; 16:7–15: conviction, righteousness and judgment.\n- John 17:6–10: particular intercession and election; 18:1–12: sufferings as gifts and substitution; 19:1–30: rejection apart from Christ and abolition of ceremonial law; 20:19–29: declarative authority, forgiveness and consequences of unbelief; 21:20–25: unreliable unwritten tradition and Scripture interpreting Scripture.\n- Acts 1:6–11: forbidden knowledge; 2:14–47: Scripture not superseded, eternal counsel, adoption and effective calling; 3:19–26: necessity of repentance and hatred of sin itself; 4:1–4: eternal grief and salvation; 5:1–33: property, merciful purpose of judgment, repentance and Christ's reign.\n- Acts 6:8–15: fallen heart; 7:51–53: resistance to the Spirit and grace overcoming it in the elect; 8:5–25: ordinary outward operation versus saving grace; 9:1–31: real prayer and divine power producing faith; 10:1–48: Cornelius's faith and prayers accepted through Christ, evidence rather than cause of acceptance, Christ as mediator, outward sign and inward reality.\n- Acts 11:1–18: repentance accepted by free grace and produced by mighty grace; 11:25–30: empty profession brings neither profit nor delight. Acts 12:6–25: real grace before assurance, the Comforter sent by the Father, God's glory and final wrath. Acts 13:38–52: complete justification from guilt and stain, God's honour, Christ the only way, effectual calling and the grace producing faith.\n- Acts 14:8–28: dominion of sinful habits, honour of God, love of truth, perseverance and special grace. Acts 15:7–35: direct guidance by God the Holy Spirit, conscience troubled by carnal ordinances and the historical reason for temporary restrictions. Acts 16:25–34: grace changing both speech and conduct; baptism in Christ's name. Acts 17:10–31: increasing nobility through Scripture, accountability for wasted time, repentance from idolatry. Acts 18:7–28: divine gathering of the chosen flock, Gallio's culpable ignorance, continuing imperfections and work of faith. Acts 19:1–41: sanctifying seal distinct from extraordinary gifts, confession in every prayer, judicial accountability and providence.\n\nSource issues retained rather than guessed: John 15's incomplete outline label (\"foretold.\"); Acts 4:23–31 ambiguous Isaiah citation (\"Is 17\"/\"Isa 17\"). Verify against original/native sources separately. Henry's historical claims and theological positions are retained as commentary, not new editorial doctrine.\n\nAcceptance: compare each identified passage against the frozen classic and modern sources, document actual differences and proposed corrections, preserve OSIS structure and references, and obtain editorial review before any release. This is a review queue, not proof that every listed nuance is absent or that every French rendering is correct.",
+  "html_url": "https://github.com/icfmp/Bible-Resources/issues/592",
+  "state": "closed",
+  "state_reason": "completed",
+  "created_at": "2026-11-27T08:28:17Z",
+  "updated_at": "2026-12-01T16:10:19Z",
+  "closed_at": "2026-12-01T16:10:19Z",
+  "author": "icfmp",
+  "labels": [],
+  "comments": [
+    {
+      "id": 7293995927,
+      "html_url": "https://github.com/icfmp/Bible-Resources/issues/592#issuecomment-7293995927",
+      "body": "Additional targeted classic comparisons from #587: John.9.1–7 many good works remain forever undone, not merely may accomplish nothing; 9.18–23 fear often leads to denial of Christ, his truths and ways and action against conscience. John.20.26–29 duty to believe and embrace Christ's doctrine and testimony, not only receive testimony. Acts.12.1–5 Christ addressed both sons of Zebedee, then fulfilled his words in James. French already retains these nuances.",
+      "created_at": "2026-11-30T22:33:10Z",
+      "updated_at": "2026-11-30T22:33:10Z",
+      "author": "icfmp"
+    },
+    {
+      "id": 7303136673,
+      "html_url": "https://github.com/icfmp/Bible-Resources/issues/592#issuecomment-7303136673",
+      "body": "Six targeted revisions addressing exact follow-up examples John 9, John 20 and Acts 12.\n\nCohort 006: https://github.com/icfmp/Bible-Resources/commit/4043db0a93a5a85723d52aad8bff4a39977857bd. Cumulative validation pending https://github.com/icfmp/Bible-Resources/actions/runs/46592167748. Partial review, not exhaustive issue completion; no English published master or CCMH change.",
+      "created_at": "2026-12-01T06:40:13Z",
+      "updated_at": "2026-12-01T06:40:13Z",
+      "author": "icfmp"
+    },
+    {
+      "id": 7303649193,
+      "html_url": "https://github.com/icfmp/Bible-Resources/issues/592#issuecomment-7303649193",
+      "body": "Cohort 009 adds 73 source-bound wording revisions across 32 chapters of John 8–21 and Acts 2–19; Acts 1 forbidden-knowledge warning was reviewed and retained. Commit https://github.com/icfmp/Bible-Resources/commit/bf171bd458d91d680db1aeac1ab6317ffa99f54a contains exact before/after records, classic witnesses, review dispositions and receipt for the preceding 233-edit successful validation. Candidate total 306 edits; cumulative verification https://github.com/icfmp/Bible-Resources/actions/runs/46595613347 pending. Historical John 15 heading / Acts 4 ambiguous reference tracked in classic #608/#610. This is a targeted comparison, not exhaustive closure of all #592 details; no independent audit or publication.",
+      "created_at": "2026-12-01T07:06:16Z",
+      "updated_at": "2026-12-01T07:06:16Z",
+      "author": "icfmp"
+    },
+    {
+      "id": 7317143501,
+      "html_url": "https://github.com/icfmp/Bible-Resources/issues/592#issuecomment-7317143501",
+      "body": "Released in [HMCC Modern 1.1.0](https://github.com/icfmp/Bible-Resources/releases/tag/hmcc-modern-1.1.0) via #611 (main 1baa2600f637d852a24b7b8eed85d73267ebbe49). 79 exact reversible source edits assigned to this issue; cohort evidence: [6](https://github.com/icfmp/Bible-Resources/blob/1baa2600f637d852a24b7b8eed85d73267ebbe49/sources/cleaned/commentaries/en/hmcc-modern/editorial/evidence/modern-reconciliation/COHORT_006.json), [9](https://github.com/icfmp/Bible-Resources/blob/1baa2600f637d852a24b7b8eed85d73267ebbe49/sources/cleaned/commentaries/en/hmcc-modern/editorial/evidence/modern-reconciliation/COHORT_009.json).\n\nTargeted review of John 8–Acts 19; inherited John 15 heading and Acts 4 ambiguous citation remain tracked in #610 and #608, respectively.\n\n[Final live publication verification](https://github.com/icfmp/Bible-Resources/actions/runs/46686729215): 605 tests passed, official OSIS/BRNP and full native readback, public ZIP verified. Closing the accepted 1.1.0 reconciliation scope under the recorded owner authorization (https://github.com/icfmp/Bible-Resources/issues/596#issuecomment-7316733785). This does not claim independent exhaustive clause-by-clause collation or new historical witness certification. See #608–#610 for remaining classic investigations and #612 for actual packaged-reader click verification.",
+      "created_at": "2026-12-01T16:09:56Z",
+      "updated_at": "2026-12-01T16:09:56Z",
+      "author": "icfmp"
+    }
+  ],
+  "shared_central_tooling": false
+}

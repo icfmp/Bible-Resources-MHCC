@@ -1,0 +1,48 @@
+{
+  "number": 605,
+  "title": "[HMCC Modern QA] Restore classic wording in Joshua 15–Haggai 1 reference contexts",
+  "body": "Follow-up to #559 and #587, distinct from reference markup work #602–604. Targeted comparison of pinned classic reading and modern OSIS during French reconciliation identified the following English wording differences. Verify the exact frozen masters (baseline c157b1d; chapter packets 354b145) before modifying the maintained candidate; compare existing review decisions and avoid duplicate changes.\n\n- [x] Josh.15.20–63 — retain the exception for Bethlehem's honor through Christ's birth and the classic biblical expression thousands of Judah.\n- [x] Ruth.3.14–18 — restore the direct assertion about strength in sitting still; classic does not add \"may sometimes\"; preserve the context of patient waiting.\n- [x] 1Sam.3.1–10 — retain explicit teaching of successors, including those soon preferred before us.\n- [x] 1Sam.19.1–10 — restore incurable hatred of the serpent's seed against the woman's seed, rather than merely deeply rooted hatred of the serpent.\n- [x] 2Sam.10.6–14 — classic explicitly refers to divine wrath rather than merely judgment.\n- [x] Neh.13.23–31 — restore explicit agency of Nehemiah and comparative stubbornness, retaining explanation of lawful officers.\n- [x] Job.4.12–21 — classic directly affirms quiet communion with the heart as a time for the Spirit to commune; modern weakens modality.\n- [x] Job.25.1 — retain repeated washing in Christ's blood rather than merely continually turning to it.\n- [x] Job.26.5–14 — retain breath of his mouth as apposition to the eternal Spirit; avoid recasting it as a separate means or breath of his word.\n- [x] Job.34.1–9 — retain both gratifying God's enemies and speaking as they do.\n- [x] Job.39.1 — retain direct divine quotation in Jeremiah 49:16 context and the force of inability to make hardened sinners fear.\n- [x] Ps.2.10–12 — restore explicit love of Christ above all.\n- [x] Prov.23.6–8 — restore general warning against making oneself burdensome to anyone, especially insincere hosts.\n- [x] Hos.14.4–8 — classic describes actual fruit of sanctified affliction, removal of sin, not merely intended fruit.\n- [x] Jonah.3.5–10 — restore explicit relation of abandoning cherished iniquity to success of prayer (Ps.66.18), not merely sincerity.\n- [x] Mic.5.1–6 — restore universal knowledge among Jews of Messiah's birthplace.\n- [x] Nah.1.9–15 — retain everlasting gospel.\n- [x] Hag.1.1–11 — classic has comfort and continuance of temporal enjoyments, without modern's explicit qualification about duration while good for us.\n\nRecord exact witnesses and justified decisions, preserve references and structure, independently review and validate the resulting candidate. No release without approval. Matthew 3 Isaiah 21:10 anchor and missing threshing-floor clause belong to #603; do not duplicate that work.",
+  "html_url": "https://github.com/icfmp/Bible-Resources/issues/605",
+  "state": "closed",
+  "state_reason": "completed",
+  "created_at": "2026-11-30T22:23:31Z",
+  "updated_at": "2026-12-01T16:11:49Z",
+  "closed_at": "2026-12-01T16:11:48Z",
+  "author": "icfmp",
+  "labels": [],
+  "comments": [
+    {
+      "id": 7293994767,
+      "html_url": "https://github.com/icfmp/Bible-Resources/issues/605#issuecomment-7293994767",
+      "body": "Additional confirmed classic wording follow-up from the final French reference-context cohort (#587): Matt.22.1–14, classic explicitly says the design of the gospel is to gather all the scattered children of God to Christ; Modern has souls from across the world. French already retains the classic specificity. Please include this additional Matthew case in this wording review queue.",
+      "created_at": "2026-11-30T22:33:06Z",
+      "updated_at": "2026-11-30T22:33:06Z",
+      "author": "icfmp"
+    },
+    {
+      "id": 7302701243,
+      "html_url": "https://github.com/icfmp/Bible-Resources/issues/605#issuecomment-7302701243",
+      "body": "Compared all 18 original checklist cases plus the Matthew 22 follow-up directly in the pinned paired chapter packets. Recorded 21 exact proposed wording edits across 19 chapters (two changes each in Job 39 and Hosea 14) in https://github.com/icfmp/Bible-Resources/commit/68ab2d86c9c9eddcaa9b6ee3804fc69a841fdf1f. Exact source/native validation underway in https://github.com/icfmp/Bible-Resources/actions/runs/46589162078, cumulative with cohort 001. All original references and inline structures intended unchanged; no release or independent review claim.",
+      "created_at": "2026-12-01T06:17:18Z",
+      "updated_at": "2026-12-01T06:17:18Z",
+      "author": "icfmp"
+    },
+    {
+      "id": 7302715812,
+      "html_url": "https://github.com/icfmp/Bible-Resources/issues/605#issuecomment-7302715812",
+      "body": "Cumulative exact source and native validation passed in https://github.com/icfmp/Bible-Resources/actions/runs/46589162078; 45 edits across 40 chapters, including all 21 #605 edits. Candidate SHA-256 75ca2d477adb59f0b5b8bc4feb35ffb434004fb489ecc798c6efc9977059cc09; BRNP zero findings, 28,792/28,792 native verse addresses, all 4,049 sections and 1,250 intro/outline blocks passed text/reference/note containment. Receipt https://github.com/icfmp/Bible-Resources/commit/807db7054c27ccbc4b71fe150d18d74a07d918a7. No public source or payload changed. Independent editorial review and GUI checks not claimed; keep issue open until reviewed integration.",
+      "created_at": "2026-12-01T06:18:04Z",
+      "updated_at": "2026-12-01T06:18:04Z",
+      "author": "icfmp"
+    },
+    {
+      "id": 7317174189,
+      "html_url": "https://github.com/icfmp/Bible-Resources/issues/605#issuecomment-7317174189",
+      "body": "Released in [HMCC Modern 1.1.0](https://github.com/icfmp/Bible-Resources/releases/tag/hmcc-modern-1.1.0) via #611 (main 1baa2600f637d852a24b7b8eed85d73267ebbe49). 21 exact reversible source edits assigned to this issue; cohort evidence: [2](https://github.com/icfmp/Bible-Resources/blob/1baa2600f637d852a24b7b8eed85d73267ebbe49/sources/cleaned/commentaries/en/hmcc-modern/editorial/evidence/modern-reconciliation/COHORT_002.json).\n\nTargeted source-bound wording corrections recorded R025–R045.\n\n[Final live publication verification](https://github.com/icfmp/Bible-Resources/actions/runs/46686729215): 605 tests passed, official OSIS/BRNP and full native readback, public ZIP verified. Closing the accepted 1.1.0 reconciliation scope under the recorded owner authorization (https://github.com/icfmp/Bible-Resources/issues/596#issuecomment-7316733785). This does not claim independent exhaustive clause-by-clause collation or new historical witness certification. See #608–#610 for remaining classic investigations and #612 for actual packaged-reader click verification.",
+      "created_at": "2026-12-01T16:11:02Z",
+      "updated_at": "2026-12-01T16:11:02Z",
+      "author": "icfmp"
+    }
+  ],
+  "shared_central_tooling": false
+}

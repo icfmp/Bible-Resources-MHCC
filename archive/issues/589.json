@@ -1,0 +1,32 @@
+{
+  "number": 589,
+  "title": "HMCC Modern: review classic meaning losses in Luke 6–7",
+  "body": "Found during the French edition comparison (#587). Compare the pinned HMCC Modern 1.0.0 against classic MHCC 1.0.0. Do not edit the frozen sources.\n\n- Luke 6:12–19: classic describes the healing virtue as ready to go out from Christ, and contrasts diseases of bodies and souls; preserve the force of the apostolic privilege.\n- Luke 6:20–26: restore the explicit dreadful misery of those under Christ's woe and curse, rather than only danger. Luke 6:27–36: retain Christ's love as well as mercy.\n- Luke 6:37–49: preserve the effort in religion and secure provision for the soul and eternity.\n- Luke 7:19–35: retain adoration of gospel mysteries and the derision/blasphemy distinction.\n- Luke 7:36–50: retain self-abhorrence on account of sin, coming wrath, free bestowal, the application of the parable to the woman's own love for Christ, the Spirit's sealing of pardon, and rejoicing in Christ alone. Ensure the closing sentence retains the full forgiveness of sins through faith in Jesus Christ.\n\nThe French edition should retain these classic meaning details under the owner's clarification. Review the English revision separately before any publication.",
+  "html_url": "https://github.com/icfmp/Bible-Resources/issues/589",
+  "state": "closed",
+  "state_reason": "completed",
+  "created_at": "2026-11-26T22:23:55Z",
+  "updated_at": "2026-12-01T16:10:11Z",
+  "closed_at": "2026-12-01T16:10:11Z",
+  "author": "icfmp",
+  "labels": [],
+  "comments": [
+    {
+      "id": 7302964139,
+      "html_url": "https://github.com/icfmp/Bible-Resources/issues/589#issuecomment-7302964139",
+      "body": "All listed Luke 6–7 points compared directly; 17 targeted English revisions restore classic sense and force.\n\nExact source-bound candidate cohort https://github.com/icfmp/Bible-Resources/commit/8cea524f55055389f4839bbe9daab7836075f3e7. Full cumulative validation succeeded: https://github.com/icfmp/Bible-Resources/actions/runs/46590678128; 83 reversible edits in 45 chapters; both pinned masters verified; BRNP zero findings; 28,792 native verse addresses, all 4,049 sections and 1,250 introduction/outline blocks pass source text/reference/note containment; original note identities and annotation scopes unchanged. Receipt in https://github.com/icfmp/Bible-Resources/commit/d84eefdfe118c2bb48d067e9dbab11b813f0c7c8. Same-editor review, no independent certification, GUI click verification or release. Keep open until reviewed integration.",
+      "created_at": "2026-12-01T06:31:04Z",
+      "updated_at": "2026-12-01T06:31:04Z",
+      "author": "icfmp"
+    },
+    {
+      "id": 7317140181,
+      "html_url": "https://github.com/icfmp/Bible-Resources/issues/589#issuecomment-7317140181",
+      "body": "Released in [HMCC Modern 1.1.0](https://github.com/icfmp/Bible-Resources/releases/tag/hmcc-modern-1.1.0) via #611 (main 1baa2600f637d852a24b7b8eed85d73267ebbe49). 17 exact reversible source edits assigned to this issue; cohort evidence: [3](https://github.com/icfmp/Bible-Resources/blob/1baa2600f637d852a24b7b8eed85d73267ebbe49/sources/cleaned/commentaries/en/hmcc-modern/editorial/evidence/modern-reconciliation/COHORT_003.json).\n\nLuke 6–7 targeted review and corrections completed.\n\n[Final live publication verification](https://github.com/icfmp/Bible-Resources/actions/runs/46686729215): 605 tests passed, official OSIS/BRNP and full native readback, public ZIP verified. Closing the accepted 1.1.0 reconciliation scope under the recorded owner authorization (https://github.com/icfmp/Bible-Resources/issues/596#issuecomment-7316733785). This does not claim independent exhaustive clause-by-clause collation or new historical witness certification. See #608–#610 for remaining classic investigations and #612 for actual packaged-reader click verification.",
+      "created_at": "2026-12-01T16:09:50Z",
+      "updated_at": "2026-12-01T16:09:50Z",
+      "author": "icfmp"
+    }
+  ],
+  "shared_central_tooling": false
+}
