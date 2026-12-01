@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "prior_commit": "64c42550df6fd3928fdf27a7c1ffa38bdc4543d9",
+  "retired_path": "editions/fr/editorial/manuscripts",
+  "retired_tree_sha": "46049736ca73dd8d9d0ebfd6bbe090a68cf87e12",
+  "files": 1189,
+  "bytes": 6521756,
+  "retention": "immutable Git snapshot; no history rewrite",
+  "active_master": "editions/fr/hmcc-french.osis.xml",
+  "active_chapters": "editions/fr/*.md",
+  "publication": false
+}

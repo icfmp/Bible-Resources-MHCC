@@ -1,6 +1,8 @@
 # Bounded French commentary production — issue #587
 
-**Completed translation case study, not the current generic procedure.** For the next language or larger commentary use the [maintained translation workflow](../../../../../../docs/workflows/COMMENTARY_TRANSLATION_FROM_CLEAN_SOURCE.md). Historical starting positions and initial test states below describe the initial setup only; the final receipts and release status are in the edition-local records and issue #587.
+**Historical reproduction:** the retired 1,189 XML manuscripts are retained at [the immutable pre-cleanup snapshot](https://github.com/icfmp/Bible-Resources-MHCC/tree/64c42550df6fd3928fdf27a7c1ffa38bdc4543d9/editions/fr/editorial/manuscripts). The commands below refer to the former workflow and paths; they are not the current translation procedure.
+
+**Completed translation case study, not the current generic procedure.** For the next language or larger commentary use the [maintained translation workflow](../../../docs/TRANSLATION_WORKFLOW.md). Historical starting positions and initial test states below describe the initial setup only; the final receipts and release status are in the edition-local records and issue #587.
 
 The source and review policy in [TRANSLATION_HANDOFF.json](TRANSLATION_HANDOFF.json) remains binding. Existing manuscripts are unchanged. Use `progress.json` as the compact task ledger; update it only after saving the matching manuscript and completing the relevant editorial pass. The issue is a human-facing mirror, not input for the language model.
 
