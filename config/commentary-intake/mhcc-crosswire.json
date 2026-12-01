@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "resource_id": "mhcc-crosswire",
+  "category": "commentary",
+  "module_id": "MHCC",
+  "title": "Matthew Henry's Concise Commentary on the Whole Bible",
+  "language": "en",
+  "version": "2.0",
+  "provider": "crosswire",
+  "source_page_url": "https://crosswire.org/sword/modules/ModInfo.jsp?modName=MHCC",
+  "sword_zip_url": "https://crosswire.org/ftpmirror/pub/sword/packages/rawzip/MHCC.zip",
+  "authorial_witness_url": "https://ccel.org/ccel/h/henry/mhcc/cache/mhcc.txt",
+  "reference_edition": "Moody Press, 28th printing, ISBN 0-8024-5190-X (CrossWire declaration; independently unverified)",
+  "archive_sha256": "5599108faf01753864d51136a87f120d022e70867cc9df70206a0af3c3a5ef7d",
+  "sample_references": [
+    "Gen 1:1",
+    "Ps 23:1",
+    "Matt 5:1",
+    "John 3:16",
+    "Rev 22:21"
+  ],
+  "rights": {
+    "status": "research_only",
+    "upstream_license_claim": "Public Domain--Copy Freely",
+    "evidence_url": "https://crosswire.org/sword/modules/ModInfo.jsp?modName=MHCC",
+    "digital_corrections_and_derivatives_reviewed": false,
+    "owner_approved": false
+  },
+  "commentary_source": {
+    "format": "compiled_SWORD_SourceType_OSIS_without_original_osis",
+    "authored_source_sha256": "7af7f0feef2a8522263d48825a170125f4c421d14250212d83db6aef6d4f5269",
+    "ccel_witness_edition_equivalence": "unverified",
+    "sword_conf_text_source": "https://ccel.org/ccel/h/henry/mhcc/cache/mhcc.txt",
+    "ccel_witness_redistribution_rights": "needs_independent_review",
+    "observed_size_bytes": 5661067,
+    "observation_action": "https://github.com/icfmp/Bible-Resources/actions/runs/43269575913",
+    "xml_witness_url": "https://www.ccel.org/ccel/h/henry/mhcc.xml",
+    "xml_witness_sha256": "4a5509ba5064b54572397ae1a796561ff6ce4a1e18f366af0141a09c5d06fcd6",
+    "xml_witness_identity": "CCEL Theological Markup Language digital source; not yet proven edition-equivalent to stock SWORD or the CCEL plaintext",
+    "xml_observed_bytes": 7952268,
+    "xml_observation_action": "https://github.com/icfmp/Bible-Resources/actions/runs/43272728270"
+  },
+  "authorial_witness_info_url": "https://www.ccel.org/ccel/henry/mhcc/mhcc",
+  "stock_conf_sha256": "2762a04757ec3ee14bcf5d442fedcd47d2b938d573de4e9100a31aa073bc5863",
+  "native_raw_corpus_sha256": "8abd8bedb4eb0ff425999a9435e18d3c302d3a4f47863e3af5b1de36dfd538e6"
+}
