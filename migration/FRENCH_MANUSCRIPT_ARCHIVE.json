@@ -6,7 +6,7 @@
   "files": 1189,
   "bytes": 6521756,
   "retention": "immutable Git snapshot; no history rewrite",
-  "active_master": "editions/fr/hmcc-french.osis.xml",
+  "active_master": "sources/derived/mhcc-fr.osis.xml",
   "active_chapters": "editions/fr/*.md",
   "publication": false
 }

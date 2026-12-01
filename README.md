@@ -26,3 +26,7 @@ The maintained classic reconstructed OSIS is in `sources/cleaned/`. The current 
 ## Compiled modules
 
 `modules/mhcc/`, `modules/mhcc-modern/` and `modules/mhcc-fr/` retain module metadata and release evidence. Compiled binaries are retrieved from the pinned public releases on the central repository, verified against the exact ZIP and member hashes in [release payload receipt](migration/RELEASE_PAYLOAD_RECEIPT.json). Previous committed payloads remain in Git history. Published SWORD IDs and central catalogue resource identifiers are unchanged. Standalone publication integration remains pending.
+
+## Repository integrity
+
+`python scripts/check_repository_layout.py --receipt /tmp/layout-receipt.json` checks the frozen published source and manuscript hashes, active configuration paths, source/module layout and actual live central catalogue downloads. It is read-only and does not authorize publication. The original source status and historical witness rights remain separate concerns. Update the baseline pins only as part of an approved edition transition.

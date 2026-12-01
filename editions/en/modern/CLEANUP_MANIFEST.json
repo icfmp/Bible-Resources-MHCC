@@ -23,5 +23,6 @@
   "source_bytes": 5624238,
   "source_edits": 761,
   "status": "exact_owner_authorized_editorial_revision_master",
-  "type": "commentary"
+  "type": "commentary",
+  "current_master_path": "sources/derived/mhcc-modern.osis.xml"
 }
