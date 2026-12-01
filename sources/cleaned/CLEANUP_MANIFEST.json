@@ -31,12 +31,13 @@
     "K": 28742,
     "TOP": 2
   },
-  "source_native_published_module": "modules/mhcc/payload",
+  "source_native_published_module": "https://github.com/icfmp/Bible-Resources/releases/download/mhcc-1.1.0/MHCC-1.1.0.zip",
   "source_to_compiled_intro_and_opaque_top_passed": true,
   "source_to_compiled_nondiv_xml_attributes_references_preserved": true,
   "source_to_compiled_original_section_reference_index_passed": true,
   "source_to_compiled_reader_whitespace_normalized_unicode_punctuation_order_preserved": true,
   "status": "owner_authorized_for_release",
   "structural_normalization_evidence": "sources/cleaned/editorial/evidence/release-1.1.0/SOURCE_LEDGER.json",
-  "type": "commentary"
+  "type": "commentary",
+  "source_native_published_module_receipt": "migration/RELEASE_PAYLOAD_RECEIPT.json"
 }
