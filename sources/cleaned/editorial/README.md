@@ -21,7 +21,7 @@
 | Reconstructed master, exact claims and SHA | [Cleaned source manifest](../CLEANUP_MANIFEST.json) |
 | Approved corrections and alias list | [Rebuild manifest](../../../config/commentary-rebuilds/mhcc-crosswire.json) |
 | Release, rights and reader limitations | [1.1.0 release record](releases/MHCC-1.1.0.md) |
-| Native-entry evidence | [Native source audit](../../../modules/mhcc-crosswire/SOURCE_AUDIT.json) |
+| Native-entry evidence | [Native source audit](../../../modules/mhcc/SOURCE_AUDIT.json) |
 | Historical why/alternatives | [Editorial disposition](evidence/release-0.1.1/0.1.1-editorial-disposition.md), only when investigating a disputed decision |
 | Earlier untouched stock edition | [0.1.0 release](releases/MHCC-0.1.0.md) |
 

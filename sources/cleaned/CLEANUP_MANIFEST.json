@@ -23,7 +23,7 @@
   "source_header_title": "Matthew Henry's Concise Commentary on the Whole Bible",
   "source_header_work_id": "MHCC",
   "source_kind": "native_source_attested_reconstructed_osis_not_original_authoring_osis",
-  "source_native_audit": "modules/mhcc-crosswire/SOURCE_AUDIT.json",
+  "source_native_audit": "modules/mhcc/SOURCE_AUDIT.json",
   "source_native_corpus_sha256": "bd057906b228d95872c7c49edcaee6c9076b872482c9a9b276ebebe0e1467114",
   "source_native_edition_version": "1.1.0",
   "source_native_key_counts": {
@@ -31,7 +31,7 @@
     "K": 28742,
     "TOP": 2
   },
-  "source_native_published_module": "modules/mhcc-crosswire/payload",
+  "source_native_published_module": "modules/mhcc/payload",
   "source_to_compiled_intro_and_opaque_top_passed": true,
   "source_to_compiled_nondiv_xml_attributes_references_preserved": true,
   "source_to_compiled_original_section_reference_index_passed": true,

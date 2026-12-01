@@ -5,8 +5,8 @@
     "reviewed_by": "Bible Resources project owner",
     "source_rights": "CrossWire Public Domain; exact recorded derivative candidate; no new secondary text adopted."
   },
-  "editorial_path": "modules/mhcc-crosswire/EDITORIAL.md",
-  "evidence_path": "modules/mhcc-crosswire/SOURCE_VALIDATION.json",
+  "editorial_path": "modules/mhcc/EDITORIAL.md",
+  "evidence_path": "modules/mhcc/SOURCE_VALIDATION.json",
   "module_id": "mhcc-crosswire",
   "notes_path": "sources/cleaned/editorial/releases/MHCC-1.1.0.md",
   "package_sha256": "b00fa7aab49dba32797ceedd0c022e9aaf8000153e9252f18560f715419a16b5",
